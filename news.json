@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-29T07:42:15.884Z",
+    "lastUpdated": "2026-11-29T16:59:52.593Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -131,9 +131,9 @@
           "titleZh": "前交叉韧带重建术后 12 和 18 个月心理准备、主动膝关节屈曲和患者报告的膝关节功能：一项回顾性队列研究"
         }
       ],
-      "heat": 5.06,
-      "themeZh": "运动康复中伤病预防与运动表现评估",
-      "themeEn": "Sports injury prevention and performance assessment"
+      "heat": 4.43,
+      "themeZh": "运动康复中损伤预测、负荷分析及神经运动表现",
+      "themeEn": "Sports injury prediction, load, neuromotor performance"
     },
     {
       "id": "news-1795750982377-19",
@@ -201,9 +201,9 @@
           "titleZh": "图表衍生衰弱指数与老年髋部骨折术后长期死亡率和纵向健康相关生活质量相关：一项前瞻性队列研究的二次分析"
         }
       ],
-      "heat": 3.8,
-      "themeZh": "老年人运动干预改善身体功能与代谢健康",
-      "themeEn": "Exercise for older adults' function and health"
+      "heat": 3.32,
+      "themeZh": "老年人骨密度、身体成分和心肺功能的运动干预",
+      "themeEn": "Exercise for older adults' BMD, body composition"
     },
     {
       "id": "news-1795919002487-12",
@@ -211,13 +211,14 @@
       "sourceUrl": "https://link.springer.com/article/10.1186/s12891-026-10803-2",
       "category": "orthopedic",
       "publishedAt": "2026-11-28T00:00:00.000Z",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "sources": [
         "BMC Musculoskeletal Disorders",
         "European Spine Journal",
         "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
         "Physiotherapy theory and practice",
-        "BMC musculoskeletal disorders"
+        "BMC musculoskeletal disorders",
+        "The Journal of manual & manipulative therapy"
       ],
       "tag": "spine",
       "kind": "theme",
@@ -251,11 +252,17 @@
           "journal": "BMC musculoskeletal disorders",
           "title": "What do physiotherapists need to effectively integrate a biopsychosocial approach in treatment of patients with non-specific low back pain? A qualitative analysis.",
           "titleZh": "物理治疗师需要什么才能有效整合生物心理社会方法治疗非特异性腰痛？一项定性分析"
+        },
+        {
+          "source": "PubMed",
+          "journal": "The Journal of manual & manipulative therapy",
+          "title": "Manual techniques for headache: who delivers what and where? A systematic review of randomized controlled trials with a practice-mapping analysis.",
+          "titleZh": "头痛的手法技术：谁在何处提供何种服务？一项带有实践映射分析的随机对照试验系统综述"
         }
       ],
-      "heat": 3.16,
-      "themeZh": "慢性非特异性下腰痛的诊断与康复治疗",
-      "themeEn": "Diagnosis and rehab for chronic low back pain"
+      "heat": 3.32,
+      "themeZh": "非特异性慢性腰痛的运动控制与生物心理社会管理",
+      "themeEn": "Motor control, biopsychosocial for chronic low back pain"
     },
     {
       "id": "news-1795836247090-13",
@@ -355,9 +362,9 @@
           "titleZh": "卒中康复中器械步态评估的当前临床实践与障碍：一项横断面调查"
         }
       ],
-      "heat": 3.13,
-      "themeZh": "神经康复中机器人与虚拟现实应用",
-      "themeEn": "Robotics and VR in neurorehabilitation"
+      "heat": 2.74,
+      "themeZh": "卒中与多发性硬化症的虚拟现实与机器人康复",
+      "themeEn": "VR and robotics for stroke, MS rehabilitation"
     },
     {
       "id": "news-1795885132337-0",
@@ -405,12 +412,66 @@
           "titleZh": "新的“身体即机器”观：回应 Breedt, Tichenor 和 Barlott 的《物理治疗中的身体诊断》"
         }
       ],
-      "heat": 1.9,
-      "themeZh": "肌肉骨骼物理治疗的临床实践与能力发展",
-      "themeEn": "Musculoskeletal physiotherapy practice and competency"
+      "heat": 1.66,
+      "themeZh": "物理治疗师在肌肉骨骼康复中的临床实践与角色",
+      "themeEn": "Physiotherapists' clinical practice in musculoskeletal rehab"
     }
   ],
   "items": [
+    {
+      "id": "news-1795574187728-0",
+      "title": "The effect of music therapy on function in people with Parkinson's disease or parkinsonism: A systematic review and meta-analysis.",
+      "summary": "A systematic review and meta-analysis of 3635 patients found music therapy significantly improved athletic function (SMD = -0.53), balance (SMD = 0.45), gait (SMD = 0.59), depression (SMD = -0.76), anxiety (SMD = -0.59), sleep quality (SMD = -0.76), cognitive function (SMD = -0.90), swallowing function (SMD = -1.35), daily living activities (SMD = 0.53), and quality of life (SMD = -0.56) in individuals with Parkinson's disease or parkinsonism.",
+      "category": "neurological",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43076026/",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "firstSeen": "2026-11-25T02:36:27.728Z",
+      "curatedScore": 90,
+      "curatedReason": "音乐疗法对帕金森病患者的运动、平衡、步态、情绪、睡眠和吞咽功能有显著改善。这些广泛的效应让它成为物理治疗中值得整合的辅助干预手段。",
+      "titleZh": "音乐疗法对帕金森病或帕金森综合征患者功能的影响：系统综述和荟萃分析",
+      "summaryZh": "一项包含 3635 名患者的系统综述和荟萃分析发现，音乐疗法显著改善了帕金森病或帕金森综合征患者的运动功能 (SMD = -0.53)、平衡 (SMD = 0.45)、步态 (SMD = 0.59)、抑郁 (SMD = -0.76)、焦虑 (SMD = -0.59)、睡眠质量 (SMD = -0.76)、认知功能 (SMD = -0.90)、吞咽功能 (SMD = -1.35)、日常活动能力 (SMD = 0.53) 和生活质量 (SMD = -0.56)。",
+      "curatedReasonEn": "Music therapy significantly improves motor function, balance, gait, mood, sleep, and swallowing in people with Parkinson's disease. These broad effects make it a valuable adjunctive intervention worth integrating into physical therapy protocols.",
+      "limitation": "虽然纳入研究质量普遍良好，但具体偏倚风险细节未披露，可能影响证据强度。",
+      "limitationEn": "While studies were generally of good quality, specific risk of bias details were not fully disclosed, which may impact the strength of evidence.",
+      "tags": [
+        "research",
+        "parkinson"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "Clinical rehabilitation"
+    },
+    {
+      "id": "news-1795919002487-12",
+      "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties",
+      "summary": "A systematic review and meta-analysis of 10 RCTs found that motor control exercises (MCE) favored transversus abdominis activation capacity (MD = 3.41 mmHg) and trunk flexor endurance (MD = 8.83 s) over general strength training (GST) for non-specific chronic low back pain, though pooled findings were not robust across sensitivity analyses and certainty of evidence was very low.",
+      "category": "orthopedic",
+      "source": "BMC Musculoskelet Disord",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s12891-026-10803-2",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "firstSeen": "2026-11-29T02:23:22.487Z",
+      "curatedScore": 75,
+      "curatedReason": "这篇高质量系统综述提示，尽管运动控制训练（MCE）在某些腰盆神经肌肉属性（如腹横肌激活容量、躯干屈肌耐力）上优于全身力量训练（GST），但证据确定性极低。在临床上，你仍需根据患者个体情况选择，不可盲目认为 MCE 优于 GST。",
+      "titleZh": "运动控制训练与全身力量训练对非特异性慢性下腰痛腰盆神经肌肉属性的影响：系统综述与荟萃分析",
+      "summaryZh": "一项纳入 10 项随机对照试验的系统综述和荟萃分析发现，对于非特异性慢性下腰痛，运动控制训练（MCE）在腹横肌激活容量（MD = 3.41 mmHg）和躯干屈肌耐力（MD = 8.83 s）方面优于全身力量训练（GST），但汇总结果在敏感性分析中不稳健，且证据确定性极低。",
+      "curatedReasonEn": "This high-quality systematic review suggests that while motor control exercises (MCE) may show advantages over general strength training (GST) for certain lumbopelvic neuromuscular properties (e.g., transversus abdominis activation capacity, trunk flexor endurance), the certainty of evidence is very low. Clinically, you should still individualize treatment and avoid presuming MCE is superior to GST.",
+      "limitation": "由于存在偏倚风险、不一致性、间接性和不精确性，所有结局的证据确定性被评为极低。",
+      "limitationEn": "The certainty of evidence was rated as very low across all outcomes due to risk of bias, inconsistency, indirectness, and imprecision.",
+      "tags": [
+        "research",
+        "spine",
+        "knee"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "BMC Musculoskeletal Disorders",
+      "related": [
+        {
+          "source": "PubMed",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43106617/",
+          "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties."
+        }
+      ]
+    },
     {
       "id": "news-1795543036588-2",
       "title": "Effects of Functional Visuo-Proprioceptive Stimulation on Upper- and Lower-Limb Motor Impairment After Stroke: A Randomized Controlled Crossover Trial.",
@@ -550,30 +611,6 @@
       ],
       "studyDesign": "系统综述",
       "journal": "BMC Sports Science, Medicine and Rehabilitation"
-    },
-    {
-      "id": "news-1795919002487-12",
-      "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties",
-      "summary": "A systematic review and meta-analysis of 10 RCTs found that motor control exercises (MCE) favored transversus abdominis activation capacity (MD = 3.41 mmHg) and trunk flexor endurance (MD = 8.83 s) over general strength training (GST) for non-specific chronic low back pain, though pooled findings were not robust across sensitivity analyses and certainty of evidence was very low.",
-      "category": "orthopedic",
-      "source": "BMC Musculoskelet Disord",
-      "sourceUrl": "https://link.springer.com/article/10.1186/s12891-026-10803-2",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "firstSeen": "2026-11-29T02:23:22.487Z",
-      "curatedScore": 75,
-      "curatedReason": "这篇高质量系统综述提示，尽管运动控制训练（MCE）在某些腰盆神经肌肉属性（如腹横肌激活容量、躯干屈肌耐力）上优于全身力量训练（GST），但证据确定性极低。在临床上，你仍需根据患者个体情况选择，不可盲目认为 MCE 优于 GST。",
-      "titleZh": "运动控制训练与全身力量训练对非特异性慢性下腰痛腰盆神经肌肉属性的影响：系统综述与荟萃分析",
-      "summaryZh": "一项纳入 10 项随机对照试验的系统综述和荟萃分析发现，对于非特异性慢性下腰痛，运动控制训练（MCE）在腹横肌激活容量（MD = 3.41 mmHg）和躯干屈肌耐力（MD = 8.83 s）方面优于全身力量训练（GST），但汇总结果在敏感性分析中不稳健，且证据确定性极低。",
-      "curatedReasonEn": "This high-quality systematic review suggests that while motor control exercises (MCE) may show advantages over general strength training (GST) for certain lumbopelvic neuromuscular properties (e.g., transversus abdominis activation capacity, trunk flexor endurance), the certainty of evidence is very low. Clinically, you should still individualize treatment and avoid presuming MCE is superior to GST.",
-      "limitation": "由于存在偏倚风险、不一致性、间接性和不精确性，所有结局的证据确定性被评为极低。",
-      "limitationEn": "The certainty of evidence was rated as very low across all outcomes due to risk of bias, inconsistency, indirectness, and imprecision.",
-      "tags": [
-        "research",
-        "spine",
-        "knee"
-      ],
-      "studyDesign": "系统综述",
-      "journal": "BMC Musculoskeletal Disorders"
     },
     {
       "id": "news-1795497934982-17",
@@ -2120,30 +2157,6 @@
       ],
       "studyDesign": "观察研究",
       "journal": "BMC Sports Science, Medicine and Rehabilitation"
-    },
-    {
-      "id": "news-1795580654809-26",
-      "title": "A robotic neck exoskeleton for children with poor head control: a feasibility study",
-      "summary": "A feasibility study (n=5 children with poor head control) evaluated a robotic neck exoskeleton in a school setting. The system was well-tolerated, improved head control and task performance, and increased the contribution of head twist to overall rotation (from 40.4% to 65.3-66.7%) while maintaining substantial sternocleidomastoid activation.",
-      "category": "pediatric",
-      "source": "J NeuroEng Rehabil",
-      "sourceUrl": "https://link.springer.com/article/10.1186/s12984-026-02219-9",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "firstSeen": "2026-11-25T04:24:14.809Z",
-      "curatedScore": 70,
-      "curatedReason": "儿童颈部外骨骼机器人初步验证了其在改善头部控制方面的可行性和即时生物力学效果。这为未来针对严重运动障碍儿童的康复干预提供了新的技术方向，尤其值得你在技术辅助康复领域关注。",
-      "titleZh": "一种用于头部控制能力差儿童的机器人颈部外骨骼：一项可行性研究",
-      "summaryZh": "一项可行性研究（n=5 名头部控制能力差的儿童）评估了在学校环境中使用机器人颈部外骨骼。该系统耐受性良好，改善了头部控制和任务表现，并增加了头部扭转对总体旋转的贡献（从 40.4% 增至 65.3-66.7%），同时保持胸锁乳突肌的显著激活。",
-      "curatedReasonEn": "This preliminary study validates the feasibility and immediate biomechanical effects of a robotic neck exoskeleton in improving head control in children. This offers a new technological direction for rehabilitation interventions targeting children with severe motor disabilities, particularly relevant for those focused on technology-assisted rehabilitation.",
-      "limitation": "本研究样本量极小（N=5），且仅评估了短期即时效果，未能探讨长期使用对发育和功能的全面影响。",
-      "limitationEn": "This study had an extremely small sample size (N=5) and only evaluated immediate short-term effects, without exploring the comprehensive long-term impact on development and function.",
-      "tags": [
-        "research",
-        "assistive-technology"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "Journal of NeuroEngineering and Rehabilitation",
-      "tech": true
     }
   ]
 }
