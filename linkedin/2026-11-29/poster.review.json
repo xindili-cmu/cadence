@@ -1,0 +1,33 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-11-29T02:23:29.048Z",
+  "provider": "gemini",
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>`, then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Prognostic accuracy of the Functional Movement Screen for subsequent musculoskeletal injuries in tactical personnel: a systematic review and meta-analysis",
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02260-0"
+    },
+    {
+      "slide": 2,
+      "title": "Decoding the mechanical signature: a systems-based framework for athlete profiling in sports rehabilitation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103325/"
+    },
+    {
+      "slide": 3,
+      "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties",
+      "url": "https://link.springer.com/article/10.1186/s12891-026-10803-2"
+    },
+    {
+      "slide": 4,
+      "title": "Implementation science in musculoskeletal care and rehabilitation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103197/"
+    },
+    {
+      "slide": 5,
+      "title": "The effect of different footwork patterns on lower limb load in racket sports: a systematic review and meta-analysis",
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02279-3"
+    }
+  ]
+}
