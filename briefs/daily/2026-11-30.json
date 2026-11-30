@@ -1,0 +1,84 @@
+{
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T02:48:39.244Z",
+ "windowHours": 26,
+ "windowStart": "2026-11-29T02:23:24.806Z",
+ "windowEnd": "2026-11-30T02:48:37.997Z",
+ "lead": {
+  "titleZh": "缺血预处理能否改善运动后损伤生物标志物和 DOMS：系统综述",
+  "titleEn": "Can Ischemic Preconditioning Improve Post-exercise Injury Biomarkers and DOMS: Systematic Review",
+  "paragraphZh": "今日两项研究，一项是运动康复领域，另一项关注老年康复。其中，针对缺血预处理对运动后损伤生物标志物、DOMS 和内皮功能影响的系统综述，curatedScore 为 75 分，最值得临床 PT 关注。",
+  "paragraphEn": "Today's two studies include one in sports rehabilitation and another in geriatric rehabilitation. The systematic review on the effects of ischemic preconditioning on post-exercise injury biomarkers, DOMS, and endothelial function, with a curatedScore of 75, is the most noteworthy for clinicians."
+ },
+ "stats": {
+  "events": 2,
+  "specialties": 2,
+  "multiSource": 0,
+  "sources": 2,
+  "topScore": 75
+ },
+ "sections": [
+  {
+   "category": "sports",
+   "label": "运动康复",
+   "items": [
+    {
+     "id": "news-1796006915725-12",
+     "title": "Effects of Ischemic Preconditioning on Post-exercise Injury Biomarkers, DOMS, and Endothelial Function: A Systematic Review and Meta-analysis",
+     "summary": "A systematic review and meta-analysis of 13 studies (263 participants) found that pre-exercise local ischemic preconditioning (LIPC) significantly reduced delayed-onset muscle soreness (DOMS) up to 48 hours post-exercise (ES = − 1.16, 95% CI − 1.82, − 0.50, p < 0.01) and showed a favorable effect on flow-mediated dilation (ES = 0.98, p = 0.03), but no significant effects on creatine kinase or cardiac troponin.",
+     "category": "sports",
+     "source": "Sports Medicine",
+     "sourceUrl": "https://link.springer.com/article/10.1007/s40279-026-02554-w",
+     "publishedAt": "2026-11-25T00:00:00.000Z",
+     "firstSeen": "2026-11-30T02:48:35.725Z",
+     "curatedScore": 75,
+     "curatedReason": "运动前局部缺血预处理（LIPC）有助于减轻高强度离心运动后的迟发性肌肉酸痛（DOMS）长达 48 小时。在运动康复中，可将其作为辅助策略以提升患者依从性和恢复效率。",
+     "titleZh": "缺血预处理对运动后损伤生物标志物、迟发性肌肉酸痛和内皮功能的影响：系统综述和 Meta 分析",
+     "summaryZh": "一项包含 13 项研究（263 名参与者）的系统综述和 Meta 分析发现，运动前局部缺血预处理（LIPC）显著减轻运动后 48 小时内的迟发性肌肉酸痛（ES = − 1.16, 95% CI − 1.82, − 0.50, p < 0.01），并对血流介导的血管扩张有益（ES = 0.98, p = 0.03），但对肌酸激酶或心脏肌钙蛋白无显著影响。",
+     "curatedReasonEn": "Local ischemic preconditioning (LIPC) before exercise helps reduce delayed-onset muscle soreness (DOMS) for up to 48 hours after high-intensity eccentric exercise. It can be used as an adjunct strategy in sports rehabilitation to improve patient adherence and recovery efficiency.",
+     "limitation": "纳入研究存在设计异质性（包括 3 个 RCT、9 个交叉研究和 1 个横断面研究），且主要受试者为男性，可能限制结果的外推性。",
+     "limitationEn": "The included studies exhibit design heterogeneity (including 3 RCTs, 9 crossover, and 1 cross-sectional study), and primarily involved male participants, which may limit the generalizability of the findings.",
+     "tags": [
+      "research",
+      "doms",
+      "recovery"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "Sports Medicine"
+    }
+   ]
+  },
+  {
+   "category": "geriatric",
+   "label": "老年康复",
+   "items": [
+    {
+     "id": "news-1796006915725-13",
+     "title": "Maintaining treatment gains after hospitalization: study protocol for the longitudinal observational SAFRAN study",
+     "summary": "The SAFRAN study is a prospective, longitudinal observational study protocol enrolling 160 older adults (≥ 70 years with multimorbidity, or >80 years) and their caregivers across four hospital units, aiming to identify trajectories of physical and social activity and their influencing factors post-hospitalization, using sensor-based activity and self-reported outcomes.",
+     "category": "geriatric",
+     "source": "BMC Geriatrics",
+     "sourceUrl": "https://link.springer.com/article/10.1186/s12877-026-08747-2",
+     "publishedAt": "2026-11-27T00:00:00.000Z",
+     "firstSeen": "2026-11-30T02:48:35.725Z",
+     "curatedScore": 70,
+     "curatedReason": "SAFRAN 研究是一项前瞻性、纵向观察性研究，旨在描绘老年患者住院后身体和社会活动轨迹及其影响因素。它有望为物理治疗师提供关于出院后功能恢复和维持的关键信息，并指导未来干预措施的制定。",
+     "titleZh": "维持住院治疗效果：SAFRAN 纵向观察性研究方案",
+     "summaryZh": "SAFRAN 研究是一项前瞻性、纵向观察性研究方案，旨在招募 160 名老年患者（70 岁以上且有多重合并症，或 80 岁以上）及其照护者，通过传感器数据和自报结果，识别住院后身体和社会活动的轨迹及其影响因素。",
+     "curatedReasonEn": "The SAFRAN study is a prospective, longitudinal observational study aiming to delineate trajectories of physical and social activity in older adults after hospitalization and their influencing factors. It is expected to provide physical therapists with crucial information on post-discharge functional recovery and maintenance, guiding the development of future interventions.",
+     "limitation": "研究设计为观察性研究方案，不涉及干预，因此无法建立因果关系，其结果需通过后续干预研究进行验证。",
+     "limitationEn": "As an observational study protocol without intervention, it cannot establish causality, and its findings will require validation through subsequent intervention studies.",
+     "tags": [
+      "research",
+      "frailty",
+      "hospital-discharge"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "BMC Geriatrics",
+     "tech": true
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}
