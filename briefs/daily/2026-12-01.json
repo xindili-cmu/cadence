@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T10:02:26.453Z",
+ "windowHours": 26,
+ "windowStart": "2026-11-30T08:02:25.087Z",
+ "windowEnd": "2026-12-01T10:02:25.087Z",
+ "lead": {
+  "titleZh": "缺氧重复冲刺训练：系统综述、荟萃分析与剂量-反应模型",
+  "titleEn": "Repeated-Sprint Training in Hypoxia: Systemic Review and Dose-Response",
+  "paragraphZh": "今日10条信号，覆盖5个专业方向。其中心肺康复的1项系统综述，以85分居首，对缺氧重复冲刺训练进行了系统性评估和剂量-反应模型探索，值得关注。",
+  "paragraphEn": "Today's 10 signals span 5 specialties. A systematic review in cardiopulmonary rehabilitation, scoring 85, leads, providing a comprehensive assessment and dose-response modeling for repeated-sprint training in hypoxia."
+ },
+ "stats": {
+  "events": 10,
+  "specialties": 5,
+  "multiSource": 0,
+  "sources": 3,
+  "topScore": 85
+ },
+ "sections": [
+  {
+   "category": "orthopedic",
+   "label": "骨科与肌骨",
+   "items": [
+    {
+     "id": "news-1796039595050-0",
+     "title": "Scoliosis and kyphosis management: current strategies and a proposed closed-loop intelligent wearable system.",
+     "summary": "A narrative review of current scoliosis and kyphosis management strategies identifies limitations in addressing structural correction and neuromuscular rehabilitation separately without real-time adaptation. It proposes a novel closed-loop hybrid neuromuscular electrical stimulation (NMES)-brace system as a conceptual framework for future design, integrating multimodal sensing and coordinated actuation.",
+     "category": "orthopedic",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43108119/",
+     "publishedAt": "2026-11-30T00:00:00.000Z",
+     "firstSeen": "2026-11-30T11:53:15.050Z",
+     "curatedScore": 75,
+     "curatedReason": "当前的脊柱侧弯和后凸管理策略在结构矫正与神经肌肉康复上存在分离、缺乏实时适应性的问题。这份综述提出的闭环混合NMES-支具系统，集成多模态传感与协调驱动，为未来的脊柱康复技术指明了方向，值得我们关注。",
+     "titleZh": "脊柱侧弯与脊柱后凸的管理：现有策略及闭环智能可穿戴系统设想",
+     "summaryZh": "一篇叙述性综述批判了现有脊柱侧弯和脊柱后凸管理策略在结构矫正和神经肌肉康复分离且缺乏实时适应性方面的局限。研究提出了一个新颖的闭环混合神经肌肉电刺激（NMES）-支具系统，作为一个概念性框架，整合多模态传感和协调驱动以应对这些挑战。",
+     "curatedReasonEn": "Current scoliosis and kyphosis management strategies are limited by separate structural correction and neuromuscular rehabilitation, lacking real-time adaptation. This review proposes a closed-loop hybrid NMES-brace system, integrating multimodal sensing and coordinated actuation, charting a clear direction for future spinal rehabilitation technology.",
+     "limitation": "本综述采用非系统性文献检索方法，可能存在选择偏倚，且提出的闭环系统仍处于概念阶段，需要进一步的临床前和临床验证。",
+     "limitationEn": "This non-systematic review may have selection bias, and the proposed closed-loop system is conceptual, requiring further preclinical and clinical validation.",
+     "tags": [
+      "research",
+      "spine",
+      "neuromuscular-stimulation",
+      "wearable-technology"
+     ],
+     "studyDesign": "综述",
+     "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+     "tech": true
+    },
+    {
+     "id": "news-1796092583035-15",
+     "title": "Transtibial Prosthetic Socket Failures in Real-World Use",
+     "summary": "A crowdsourced survey of 57 prosthetists and technicians identified real-world prosthetic socket damage and failure mechanisms, reporting proximal socket damage 1.7 times more frequently than distal failures. Findings suggest laboratory testing and simulations should incorporate residual-limb compliance and additional loading conditions like kneeling to better represent in-service stress concentrations.",
+     "category": "orthopedic",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369153v1?rss=1",
+     "publishedAt": "2026-11-30T00:00:00.000Z",
+     "firstSeen": "2026-12-01T02:36:23.035Z",
+     "curatedScore": 70,
+     "curatedReason": "这项众包调查揭示了假肢接受腔在实际使用中与实验室测试不同的失效模式，尤其是在近端区域。这提示我们在假肢设计、测试和患者教育中应更多地考虑真实世界的使用条件，以提高患者安全和使用寿命。",
+     "titleZh": "胫骨截肢假肢接受腔在真实使用中的失效",
+     "summaryZh": "一项针对57名假肢师和技师的众包调查，识别了假肢接受腔在真实使用中的损伤和失效机制，报告近端接受腔损伤的频率是远端失效的1.7倍。研究结果表明，实验室测试和模拟应纳入残肢依从性和跪姿等额外载荷条件，以更好地代表实际使用中的应力集中。",
+     "curatedReasonEn": "This crowdsourced survey revealed real-world prosthetic socket failure patterns, particularly in proximal areas, which differ from laboratory testing. This suggests a need to incorporate real-world use conditions into prosthetic design, testing, and patient education to improve safety and longevity.",
+     "limitation": "本研究为众包调查，依赖于受访者的主观报告和经验，可能存在回忆偏差和报告不完整。",
+     "limitationEn": "This is a crowdsourced survey relying on subjective reports and experiences, which may be subject to recall bias and incomplete reporting.",
+     "tags": [
+      "research",
+      "prosthetics",
+      "amputee"
+     ],
+     "studyDesign": "观察研究"
+    }
+   ]
+  },
+  {
+   "category": "neurological",
+   "label": "神经康复",
+   "items": [
+    {
+     "id": "news-1796092583032-0",
+     "title": "The use of oral trials in dysphagia management: a qualitative exploration across the UK.",
+     "summary": "A qualitative study with 23 UK speech and language therapists found that oral trials are widely embedded in dysphagia management despite limited empirical evidence. Practice varies widely, influenced by clinician experience, resources, and assessment access, highlighting the need for standardization and further research.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43109540/",
+     "publishedAt": "2026-11-30T00:00:00.000Z",
+     "firstSeen": "2026-12-01T02:36:23.032Z",
+     "curatedScore": 75,
+     "curatedReason": "英国 SLT 的定性研究揭示，尽管口服试验在吞咽困难管理中广泛应用，但其标准化和证据支持仍不足。这项研究提示应推动跨学科协作和标准化方案，以减少对临床经验的依赖。",
+     "titleZh": "口服试验在吞咽困难管理中的应用：英国的定性探索",
+     "summaryZh": "一项针对英国23名言语治疗师的定性研究发现，尽管缺乏实证证据，口服试验在吞咽困难管理中仍被广泛使用。实践差异大，受临床经验、资源和评估可及性影响，亟需标准化和进一步研究。",
+     "curatedReasonEn": "This qualitative study shows that while oral trials are widely used by UK SLTs for dysphagia, standardization and evidence support remain insufficient. It highlights the need for interdisciplinary collaboration and standardized protocols to reduce reliance on clinical experience.",
+     "limitation": "本研究为定性研究，样本量较小（23名SLTs），结果外推性受限。",
+     "limitationEn": "This is a qualitative study with a small sample size (23 SLTs), limiting the generalizability of its findings.",
+     "tags": [
+      "research",
+      "dysphagia"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Disability and rehabilitation"
+    },
+    {
+     "id": "news-1796092583034-1",
+     "title": "Response to the letter to the editor regarding \"Identifying activities and participation domains with severe dependence using the ICF-based LIMOS-Br in chronic stroke\".",
+     "summary": "This response to a letter to the editor clarifies that the ICF and LIMOS-Br offer complementary information on functioning in chronic stroke, with LIMOS-Br adding details on independence and assistance needs. It emphasizes distinguishing between limitation frequency and assistance level for comprehensive rehabilitation planning.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43109433/",
+     "publishedAt": "2026-11-30T00:00:00.000Z",
+     "firstSeen": "2026-12-01T02:36:23.034Z",
+     "curatedScore": 70,
+     "curatedReason": "ICF-based LIMOS-Br 评估工具在慢性卒中患者中的应用，可以提供关于独立性和辅助需求模式的额外信息，这些信息对康复评估和规划很重要。作为临床医师，请务必区分功能限制的频率与所需协助水平。",
+     "titleZh": "关于“使用基于ICF的LIMOS-Br识别慢性卒中患者严重依赖的活动和参与领域”编辑来信的回应",
+     "summaryZh": "这封致编辑的信函回应澄清，ICF和LIMOS-Br为慢性卒中患者的功能提供补充信息，其中LIMOS-Br增加了独立性和辅助需求的详细描述。强调区分功能限制频率和所需协助水平对全面康复规划的重要性。",
+     "curatedReasonEn": "The ICF-based LIMOS-Br assessment tool provides additional insights into independence and assistance needs in chronic stroke, crucial for rehabilitation planning. As clinicians, differentiate between the frequency of limitations and the level of assistance required.",
+     "tags": [
+      "research",
+      "stroke"
+     ],
+     "studyDesign": "述评",
+     "journal": "Disability and rehabilitation"
+    },
+    {
+     "id": "news-1796039595051-1",
+     "title": "Combined high-frequency rTMS over the non-lesional hemisphere and rPMS for severe upper limb hemiparesis in chronic stroke: an OPEN-label case series.",
+     "summary": "An open-label case series (16 patients) with severe chronic stroke evaluated a 4-week combined protocol of high-frequency contralesional rTMS, repetitive peripheral magnetic stimulation, and intensive occupational therapy. Total FMA-UE scores significantly improved from 11.0 to 14.0 (p = 0.005, r = 0.70), primarily in proximal motor function, suggesting feasibility and safety.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43109074/",
+     "publishedAt": "2026-11-30T00:00:00.000Z",
+     "firstSeen": "2026-11-30T11:53:15.051Z",
+     "curatedScore": 70,
+     "curatedReason": "对于慢性卒中上肢严重偏瘫患者，高频rTMS联合重复外周磁刺激与强化作业治疗，在16例患者中显示出改善近端上肢运动功能的潜力，FMA-UE总分从11.0显著提升至14.0。这是一个开放标签的病例系列，提示该方案可行且安全，但我们应等待RCTs进一步验证疗效。",
+     "titleZh": "慢性卒中上肢严重偏瘫患者：对侧半球高频 rTMS 与 rPMS 联合治疗的开放标签病例系列研究",
+     "summaryZh": "一项针对16名慢性卒中重度上肢偏瘫患者的开放标签病例系列研究，评估了为期4周的对侧高频重复经颅磁刺激（rTMS）、重复外周磁刺激和强化作业治疗的联合方案。结果显示，Fugl-Meyer 上肢评估总分从11.0显著提升至14.0（p = 0.005, r = 0.70），主要体现在近端运动功能改善，表明该方案可行且安全。",
+     "curatedReasonEn": "For patients with severe upper limb hemiparesis after chronic stroke, a combined protocol of high-frequency rTMS, repetitive peripheral magnetic stimulation, and intensive occupational therapy showed potential in 16 patients, significantly improving FMA-UE scores from 11.0 to 14.0. This open-label case series suggests feasibility and safety, but we should await RCTs for definitive efficacy.",
+     "limitation": "本研究为开放标签的病例系列，样本量较小（16例），缺乏对照组，结果的外推性有限。",
+     "limitationEn": "This open-label case series involved a small sample size (16 patients) and lacked a control group, limiting generalizability.",
+     "tags": [
+      "research",
+      "stroke",
+      "tms",
+      "occupational-therapy"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Journal of rehabilitation medicine"
+    },
+    {
+     "id": "news-1796039595051-2",
+     "title": "YOGA-FIT: Protocol for a Crossover Trial Investigating the Feasibility and Impact of LoveYourBrain Yoga for People With Stroke.",
+     "summary": "This protocol describes a pilot mixed-methods randomized crossover study (NCT07143162) to determine the feasibility and preliminary effectiveness of a 6-week LoveYourBrain Yoga program, delivered virtually and in-person, for adults with stroke in Nova Scotia. Outcomes include balance, walking, mobility, and mental health, assessed over 24 weeks.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43108861/",
+     "publishedAt": "2026-11-30T00:00:00.000Z",
+     "firstSeen": "2026-11-30T11:53:15.051Z",
+     "curatedScore": 65,
+     "curatedReason": "这项研究是一个试点性质的混合方法随机交叉研究方案（NCT07143162），旨在评估为期6周的LoveYourBrain瑜伽项目对卒中患者的可行性和初步效果。目前仅是研究设计，没有实际结果，我们还不能据此改变临床实践。",
+     "titleZh": "YOGA-FIT：一项评估LoveYourBrain瑜伽对卒中患者可行性与影响的交叉试验方案",
+     "summaryZh": "该研究方案（NCT07143162）描述了一项混合方法随机交叉试点研究，旨在评估为期6周的LoveYourBrain瑜伽项目（线上与线下形式）对加拿大新斯科舍省卒中患者的可行性与初步有效性。研究将评估平衡、步态、移动能力和心理健康等结局，共24周。",
+     "curatedReasonEn": "This is a pilot mixed-methods randomized crossover study protocol (NCT07143162) to assess the feasibility and preliminary effectiveness of a 6-week LoveYourBrain Yoga program for stroke patients. It's important to remember this is only a study design at present, with no actual results, so we cannot yet alter clinical practice based on it.",
+     "limitation": "本研究是一个交叉试验方案，旨在评估可行性和初步有效性，目前尚无最终结果。研究范围限定在加拿大新斯科舍省的卒中患者。",
+     "limitationEn": "This is a crossover trial protocol aiming to assess feasibility and preliminary effectiveness, with no final results yet. The study population is limited to stroke patients in Nova Scotia, Canada.",
+     "tags": [
+      "research",
+      "stroke",
+      "yoga",
+      "mindfulness"
+     ],
+     "studyDesign": "RCT",
+     "journal": "Neurorehabilitation and neural repair"
+    },
+    {
+     "id": "news-1796039595052-15",
+     "title": "Auditory-induced Affective State Modulates Left DLPFC Engagement in Response to iTBS: An fNIRS Study in Healthy People",
+     "summary": "An fNIRS study in 36 healthy participants showed that auditory-induced affective states modulate left DLPFC engagement in response to iTBS. Affective states led to significantly lower oxygenated hemoglobin (HbO) and distinct temporal dynamics for deoxygenated hemoglobin (HbR) during stimulation, suggesting affective state influences neuromodulation responses.",
+     "category": "neurological",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369021v1?rss=1",
+     "publishedAt": "2026-11-29T00:00:00.000Z",
+     "firstSeen": "2026-11-30T11:53:15.052Z",
+     "curatedScore": 65,
+     "curatedReason": "这项研究发现听觉诱发的情绪状态会调节左侧背外侧前额叶皮层（DLPFC）对间歇性θ波爆发刺激（iTBS）的反应。这提示你在使用神经调控技术时，患者的情绪状态可能是影响治疗效果的关键因素，未来或需纳入考量。",
+     "titleZh": "听觉诱发情感状态调节左侧DLPFC对iTBS的反应：一项健康人fNIRS研究",
+     "summaryZh": "一项针对36名健康受试者的fNIRS研究显示，听觉诱发的情感状态会调节左侧背外侧前额叶皮层（DLPFC）对间歇性θ波爆发刺激（iTBS）的反应。情感状态下氧合血红蛋白（HbO）显著降低，去氧合血红蛋白（HbR）在刺激期间呈现独特的时程动态，提示情感状态影响神经调控的反应。",
+     "curatedReasonEn": "This study found that auditory-induced affective states modulate left DLPFC engagement in response to iTBS. This suggests that a patient's emotional state might be a critical factor affecting treatment efficacy when using neuromodulation techniques, potentially requiring future consideration.",
+     "limitation": "本研究为健康人群的功能性近红外光谱（fNIRS）研究，结果的临床转化和在抑郁症患者中的适用性尚不明确。",
+     "limitationEn": "This fNIRS study was conducted in healthy participants, and the clinical translational relevance and applicability to patients with depression are not yet clear.",
+     "tags": [
+      "research",
+      "neuromodulation",
+      "tbs",
+      "affective-state"
+     ],
+     "studyDesign": "观察研究"
+    }
+   ]
+  },
+  {
+   "category": "pediatric",
+   "label": "儿童康复",
+   "items": [
+    {
+     "id": "news-1796092583035-16",
+     "title": "Club BCI: A Social Brain Computer Interface Program for Children with Complex Physical Disabilities",
+     "summary": "The Club BCI program, a novel group-based brain-computer interface (BCI) intervention for children with complex physical disabilities, demonstrated significant improvements in social participation outcomes. Seven participants (8-17 years) showed significant gains in COPM Performance and Satisfaction (both p=0.016), high engagement, and improved psychosocial impact, suggesting group BCI programs can foster social participation.",
+     "category": "pediatric",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.11.30.26366431v1?rss=1",
+     "publishedAt": "2026-11-30T00:00:00.000Z",
+     "firstSeen": "2026-12-01T02:36:23.035Z",
+     "curatedScore": 75,
+     "curatedReason": "Club BCI 项目（共 7 名 8-17 岁参与者）提示，集体式 BCI 训练能显著提高肢体复杂残疾儿童的社交参与度，Canadian Occupational Performance Measure (COPM) 的表现和满意度均有显著改善 (p=0.016)。这表明 BCI 不仅是个技术工具，更可能成为一种促进社交互动、提升生活质量的集体干预模式。",
+     "titleZh": "Club BCI：一项针对复杂肢体残疾儿童的社交脑机接口项目",
+     "summaryZh": "Club BCI 项目是一个针对复杂肢体残疾儿童的新型团体脑机接口（BCI）干预，显著改善了社交参与结果。七名参与者（8-17岁）在COPM表现和满意度上均有显著提升（均p=0.016），参与度高，社会心理影响也得到改善，表明团体BCI项目可以促进社交参与。",
+     "curatedReasonEn": "The Club BCI program, with 7 participants aged 8-17, suggests that group-based BCI training significantly enhances social participation in children with complex physical disabilities, showing marked improvements in both COPM Performance and Satisfaction (p=0.016). This indicates that BCI could be more than just a technological tool; it may also serve as a collective intervention model to foster social interaction and improve quality of life.",
+     "limitation": "本研究为单臂项目评估，缺乏对照组，无法排除安慰剂效应或其他外部因素的影响。",
+     "limitationEn": "This is a single-arm program evaluation without a control group, so it cannot rule out placebo effects or other external factors.",
+     "tags": [
+      "research",
+      "pediatric",
+      "brain-computer-interface"
+     ],
+     "studyDesign": "观察研究",
+     "tech": true
+    }
+   ]
+  },
+  {
+   "category": "geriatric",
+   "label": "老年康复",
+   "items": [
+    {
+     "id": "news-1796092583035-14",
+     "title": "A Relational Framework for Evaluating Comfort, Dignity, and Safety During Technology-Assisted Transfers in Older Adults: Development and Appraisal by Interest Holders",
+     "summary": "A relational framework was developed for evaluating comfort, dignity, and safety during technology-assisted transfers in older adults, integrating these concepts based on input from 30 older adults and healthcare professionals. The framework's three domains and seven sub-dimensions were highly appraised by 14 interest holders, providing a common basis for future interventions and training.",
+     "category": "geriatric",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369155v1?rss=1",
+     "publishedAt": "2026-11-30T00:00:00.000Z",
+     "firstSeen": "2026-12-01T02:36:23.035Z",
+     "curatedScore": 70,
+     "curatedReason": "这项研究基于 30 位老年人和医护人员的意见，首次提出了一个评估老年人技术辅助转移中舒适度、尊严和安全性的关系框架。这并非一个现成的测量工具，但它为我们今后开发更人性化的工具、指导人员培训和优化临床实践提供了全新的共通语言和思考方向。",
+     "titleZh": "老年人技术辅助转移中舒适度、尊严和安全性的关系框架：利益相关者的开发与评估",
+     "summaryZh": "一项研究开发了一个评估老年人技术辅助转移中舒适度、尊严和安全性的关系框架，该框架整合了来自30名老年人及医疗专业人员的反馈。该框架的三个领域和七个子维度获得了14名利益相关者的高度评价，为未来的干预和培训提供了共同基础。",
+     "curatedReasonEn": "This study, drawing on input from 30 older adults and healthcare professionals, introduces a relational framework for evaluating comfort, dignity, and safety during technology-assisted transfers in older adults. While not a ready-to-use measurement tool, it offers a novel common language and conceptual direction for developing more human-centered tools, guiding staff training, and optimizing clinical practice.",
+     "limitation": "本研究框架开发基于定性研究和利益相关者评估，尚未经过实证测量和验证。",
+     "limitationEn": "The framework was developed through qualitative study and stakeholder appraisal, but has not yet undergone empirical measurement and validation.",
+     "tags": [
+      "research",
+      "transfers",
+      "safety"
+     ],
+     "studyDesign": "观察研究"
+    }
+   ]
+  },
+  {
+   "category": "cardiopulmonary",
+   "label": "心肺康复",
+   "items": [
+    {
+     "id": "news-1796119342561-14",
+     "title": "Repeated-Sprint Training in Hypoxia: A Systematic Review and Meta-Analysis with Exploratory Dose–Response Modeling",
+     "summary": "A systematic review and meta-analysis of 21 RCTs found repeated-sprint training in hypoxia (RSH) produced small improvements in best (g = 0.24, 95% CI 0.00–0.48) and mean (g = 0.31, 95% CI 0.09–0.53) repeated-sprint performance, with Bayesian analyses showing probabilities of benefit of 98.4% and 99.9% respectively. Dose-response analyses identified no consistent association between cumulative external hypoxic exposure and outcomes, nor an optimal hypoxic dose.",
+     "category": "cardiopulmonary",
+     "source": "Sports Med - Open",
+     "sourceUrl": "https://link.springer.com/article/10.1186/s40798-026-01156-0",
+     "publishedAt": "2026-11-26T00:00:00.000Z",
+     "firstSeen": "2026-12-01T10:02:22.561Z",
+     "curatedScore": 85,
+     "curatedReason": "缺氧重复冲刺训练（RSH）确实能带来小幅的冲刺表现提升，但别指望效果有多显著——最好和平均冲刺表现的提升量只有 g = 0.24 和 g = 0.31。关键在于，不必过度追求高强度缺氧暴露剂量，目前没有证据表明更高的剂量会带来更好的效果。",
+     "titleZh": "缺氧重复冲刺训练：一项系统综述、荟萃分析及探索性剂量-反应模型",
+     "summaryZh": "一项包含 21 项随机对照试验的系统综述和荟萃分析发现，缺氧重复冲刺训练（RSH）对最佳冲刺表现（g = 0.24, 95% CI 0.00–0.48）和平均冲刺表现（g = 0.31, 95% CI 0.09–0.53）均有小幅改善，贝叶斯分析显示受益概率分别为 98.4% 和 99.9%。剂量-反应分析未能发现累计外部缺氧暴露与效果之间存在一致关联，也未确定最佳缺氧剂量。",
+     "curatedReasonEn": "RSH does offer small improvements in sprint performance, but don't expect massive gains—only g = 0.24 and g = 0.31 for best and mean sprint performance, respectively. Crucially, there's no need to chase extreme hypoxic exposure doses, as current evidence shows no clear dose-response relationship or optimal dose.",
+     "limitation": "研究间存在异质性，且剂量-效应模型未能识别出最佳缺氧剂量或一致的线性/非线性关联。",
+     "limitationEn": "There was heterogeneity between studies, and dose-response modeling failed to identify an optimal hypoxic dose or consistent linear/nonlinear associations.",
+     "tags": [
+      "research",
+      "performance-training",
+      "hypoxia"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "Sports Medicine - Open"
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}

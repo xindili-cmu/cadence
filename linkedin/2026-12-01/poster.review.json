@@ -1,0 +1,33 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-01T10:02:29.028Z",
+  "provider": "gemini",
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>`, then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Repeated-Sprint Training in Hypoxia: A Systematic Review and Meta-Analysis with Exploratory Dose–Response Modeling",
+      "url": "https://link.springer.com/article/10.1186/s40798-026-01156-0"
+    },
+    {
+      "slide": 2,
+      "title": "Scoliosis and kyphosis management: current strategies and a proposed closed-loop intelligent wearable system.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108119/"
+    },
+    {
+      "slide": 3,
+      "title": "The use of oral trials in dysphagia management: a qualitative exploration across the UK.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109540/"
+    },
+    {
+      "slide": 4,
+      "title": "Club BCI: A Social Brain Computer Interface Program for Children with Complex Physical Disabilities",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26366431v1?rss=1"
+    },
+    {
+      "slide": 5,
+      "title": "Transtibial Prosthetic Socket Failures in Real-World Use",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369153v1?rss=1"
+    }
+  ]
+}
