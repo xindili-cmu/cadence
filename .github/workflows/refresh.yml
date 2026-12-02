@@ -2,13 +2,13 @@ name: PT News Refresh
 
 on:
   schedule:
-    # Daily FULL sweep (Exa + PubMed + RSS) at 21:30 UTC (= 05:30 Beijing).
-    # Mainland-first rhythm: the site's 今日信号 and the WeChat brief are fresh
-    # before the Chinese morning peak, and the XHS digest cron (22:40 UTC =
-    # 06:40 Beijing, xhs-digest.yml) runs right after this sweep. The US/UK
-    # publishing day is long over by 21:30 UTC, so nothing is missed vs the
-    # old 07:00 UTC slot.
-    - cron: '30 21 * * *'
+    # The daily FULL sweep (Exa + PubMed + RSS, 21:30 UTC = 05:30 Beijing) is no
+    # longer scheduled here (2026-12-02): GitHub's schedule trigger ran it 12.5h
+    # late on 12-01 and not at all for 12-02, so the morning LinkedIn task found
+    # no edition. cron-worker/ (a Cloudflare Worker with Cron Triggers) now starts
+    # it on time via workflow_dispatch (mode=full), plus a 23:30 UTC retry if the
+    # day's edition is still missing. Don't re-add '30 21 * * *' here: a late
+    # GitHub run would regenerate the edition after it had been posted.
     # AIHOT-style high-frequency polling: PubMed + RSS only (the free legs),
     # every 2h at :25. The script exits before the LLM call when nothing new
     # arrived, so quiet runs cost nothing and write nothing.

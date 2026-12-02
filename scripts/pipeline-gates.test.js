@@ -920,7 +920,7 @@ async function run() {
       .split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
     const MUST_IGNORE = ['*.md', 'briefs/email/', 'briefs/weekly/', '_design-review/', 'handoff/',
       'linkedin/', 'linkedin-card-redesign/', 'x/', 'xhs/', 'inject/', '.cadence-backup/',
-      'embeddings.json', 'scripts/', '.github/', 'worker.js', 'wrangler.jsonc'];
+      'embeddings.json', 'scripts/', '.github/', 'worker.js', 'wrangler.jsonc', 'cron-worker/'];
     for (const pat of MUST_IGNORE) ok(ig.includes(pat), `T1: .assetsignore 含 ${pat}`);
     // app.data.jsx / app.main.jsx / worker.js / index.html 的 fetch 与资源路径——
     // 任何一条被整目录排除，站点就静默白屏（Workers 404）。

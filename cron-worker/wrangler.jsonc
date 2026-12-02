@@ -1,0 +1,14 @@
+{
+  // Cadence cron worker — see cron-worker/index.js for why it exists.
+  // Separate from the site worker (../wrangler.jsonc): it has no routes and no
+  // public URL; it only runs on the schedule below. Deploy by hand once:
+  //   npx wrangler deploy --config cron-worker/wrangler.jsonc
+  "name": "cadence-cron",
+  "main": "index.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": false,
+  "triggers": {
+    // UTC. 21:30 = daily full refresh; 23:30 = retry only if the edition is missing.
+    "crons": ["30 21 * * *", "30 23 * * *"]
+  }
+}
