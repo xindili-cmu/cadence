@@ -256,6 +256,125 @@
       ],
       "studyDesign": "系统综述",
       "journal": "Archives of physiotherapy"
+    },
+    {
+      "id": "news-1796226852305-21",
+      "title": "Risk factors for falls in older people: an umbrella review of systematic reviews with meta-analysis",
+      "summary": "An umbrella review of 23 systematic reviews identified depression, Parkinson's disease, cognitive impairment, and medication use as critical predictors of falls among adults aged 65 and older.",
+      "category": "geriatric",
+      "source": "BMC Geriatrics",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s12877-026-08764-1",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "firstSeen": "2026-12-02T15:54:12.305Z",
+      "curatedScore": 85,
+      "curatedReason": "老年人跌倒是由多重可控与不可控因素交织导致的，抑郁、帕金森病和认知障碍是核心疾病预测因子。临床筛查应重点针对用药、功能及心理损伤等多维可干预风险。",
+      "titleZh": "老年人跌倒危险因素的系统综述伞状评价",
+      "summaryZh": "一项涵盖23篇系统综述的伞状评价指出，抑郁症、帕金森病、认知障碍及药物使用是65岁及以上老年人发生跌倒的关键预测因素。",
+      "curatedReasonEn": "Falls in older adults stem from multifactorial modifiable and non-modifiable risks, with depression, Parkinson's disease, and cognitive impairment serving as key disease-specific predictors. Prioritize multifactorial screening targeting medication use and functional impairments.",
+      "limitation": "由于纳入的系统评价方案注册有限且发表偏倚报告不一致，伞形综述的质量存在差异。",
+      "limitationEn": "Umbrella review quality varied due to limited protocol registration and inconsistent reporting of publication bias across included systematic reviews.",
+      "tags": [
+        "research",
+        "fall-prevention"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "BMC Geriatrics"
+    },
+    {
+      "id": "news-1796226852305-20",
+      "title": "Task-based fMRI neural correlates of gait in people with Parkinson’s disease and healthy controls: a review and ALE meta-analysis\n\t\t\t\t\t\t\t| Archives of Physiotherapy",
+      "summary": "An activation likelihood estimation meta-analysis of 33 experiments demonstrated that Parkinson's disease patients show restricted motor network recruitment and posterior activation shifts during gait-related fMRI tasks compared to healthy controls.",
+      "category": "neurological",
+      "source": "Arch Physiother",
+      "sourceUrl": "https://www.archivesofphysiotherapy.com/index.php/aop/article/view/3925",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeen": "2026-12-01T22:50:22.037Z",
+      "curatedScore": 82,
+      "curatedReason": "帕金森病患者在步态相关 fMRI 任务中表现出广泛的脑网络激活改变及后移现象。这为运动想象与动作观察等康复干预提供了神经生理学支持。",
+      "titleZh": "帕金森病患者与健康对照者步态任务态 fMRI 神经相关性的系统综述与 ALE Meta 分析",
+      "summaryZh": "一项纳入33项实验的 ALE 元分析表明，与健康对照者相比，帕金森病患者在步态相关 fMRI 任务中表现出运动网络激活受限及向后移位的现象。",
+      "curatedReasonEn": "Patients with Parkinson's disease exhibit widespread alterations and posterior shifts in brain network activation during gait-related fMRI tasks. These findings provide neurophysiological support for action observation and motor imagery rehabilitation.",
+      "limitation": "Meta分析纳入了33个实验，健康对照组与帕金森病队列之间的任务范式存在异质性。",
+      "limitationEn": "Meta-analysis included 33 experiments with heterogeneity in task paradigms between healthy controls and Parkinson's disease cohorts.",
+      "tags": [
+        "research",
+        "parkinson"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "Archives of Physiotherapy",
+      "related": [
+        {
+          "source": "PubMed",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43116065/",
+          "title": "Task-based fMRI neural correlates of gait in people with Parkinson's disease and healthy controls: a review and ALE meta-analysis."
+        }
+      ]
+    },
+    {
+      "id": "news-1796226852305-19",
+      "title": "Association between cervical imaging features and physiotherapy treatment outcome in non-specific neck pain. A secondary analysis of a randomized controlled trial\n\t\t\t\t\t\t\t| Archives of Physiotherapy",
+      "summary": "A secondary analysis of an RCT involving 55 participants with non-specific neck pain demonstrated that greater baseline T1 slope and cervical degeneration features were associated with poorer post-treatment physical and mental quality of life outcomes.",
+      "category": "orthopedic",
+      "source": "Arch Physiother",
+      "sourceUrl": "https://www.archivesofphysiotherapy.com/index.php/aop/article/view/3894",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeen": "2026-12-02T15:54:12.305Z",
+      "curatedScore": 78,
+      "curatedReason": "基线颈椎影像学特征（如较高 T1 倾斜角与较大的 C2-7 Cobb 角）与非特异性颈痛患者术后生活质量改善较少相关。临床评估时应将脊柱矢状位参数纳为预后参考。",
+      "titleZh": "非特异性颈痛患者颈椎影像学特征与物理治疗疗效的相关性：随机对照试验的二次分析",
+      "summaryZh": "一项随机对照试验的二次分析显示，非特异性颈痛患者较高的基线 T1 倾斜角及颈椎退变特征与治疗后较低的身心生活质量改善相关。",
+      "curatedReasonEn": "Baseline cervical imaging features such as higher T1 slope and larger C2-7 Cobb angle are associated with lesser post-treatment quality of life improvements in non-specific neck pain. Integrate sagittal alignment parameters into prognostic clinical evaluations.",
+      "limitation": "对RCT进行的二次分析，其队列受限，仅评估了55名X光和49名MRI受试者。",
+      "limitationEn": "Secondary analysis of a randomized controlled trial with a restricted cohort of 55 X-ray and 49 MRI evaluated participants.",
+      "tags": [
+        "research",
+        "spine"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Archives of Physiotherapy"
+    },
+    {
+      "id": "news-1796226852303-0",
+      "title": "UHC Rural Health Initiative Adds Prior Authorization Relief for PT Services",
+      "summary": "UnitedHealthcare's rural health initiative adds prior authorization relief for physical therapy services to streamline administrative processes.",
+      "category": "practice",
+      "source": "APTA",
+      "sourceUrl": "https://www.apta.org/article/2026/12/02/uhc-rural-health-initiative-adds-prior-authorization-relief-for-pt-services",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "firstSeen": "2026-12-02T15:54:12.303Z",
+      "curatedScore": 75,
+      "curatedReason": "这项联合健保乡村卫生计划为物理治疗服务增加了优先授权豁免，有助于减少诊所行政负担。关注相关地区报销与转诊流程的合规要求。",
+      "titleZh": "联合健保乡村卫生计划为物理治疗服务提供优先授权豁免",
+      "summaryZh": "联合健保的乡村卫生计划为物理治疗服务增加了优先授权豁免，旨在简化行政审批流程。",
+      "curatedReasonEn": "This rural health initiative adds prior authorization relief for physical therapy services, helping reduce administrative burdens. Monitor compliance requirements for reimbursement and referral workflows in covered areas.",
+      "tags": [
+        "policy",
+        "reimbursement",
+        "telehealth"
+      ]
+    },
+    {
+      "id": "news-1796226852305-22",
+      "title": "Insights into the mechanisms and context of real-world falls: a framework analysis",
+      "summary": "A framework analysis of 270 real-world fall short narrative reports revealed that 82% involved object interactions and frequently occurred during postural transitions like sit-to-stand.",
+      "category": "geriatric",
+      "source": "BMC Geriatrics",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s12877-026-08623-z",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "firstSeen": "2026-12-02T15:54:12.305Z",
+      "curatedScore": 75,
+      "curatedReason": "真实世界跌倒常发生于坐站转换等日常动作并涉及环境物体交互。社区居住与老年康复人群的跌倒情境存在差异，需采取针对性的预防策略。",
+      "titleZh": "真实世界跌倒机制与情境的洞察：框架分析",
+      "summaryZh": "对270份真实世界跌倒短篇叙事报告的框架分析显示，82%的跌倒涉及物体交互，且多发生于坐到站等姿势转换过程中。",
+      "curatedReasonEn": "Real-world falls frequently occur during daily transitions and involve object interactions, with distinct scenarios between community-dwelling and rehabilitation settings. Tailor balance training to specific movement contexts.",
+      "limitation": "分析依赖于简短的叙述性报告，且回顾性描述固有限制可能带来报告偏倚。",
+      "limitationEn": "Analysis relied on short narrative reports with potential reporting bias inherent to retrospective accounts.",
+      "tags": [
+        "research",
+        "fall-prevention"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "BMC Geriatrics"
     }
   ]
 }

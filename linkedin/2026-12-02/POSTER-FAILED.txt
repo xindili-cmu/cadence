@@ -1,0 +1,6 @@
+linkedin-poster-claims.js failed at 2026-12-02T15:54:26.641Z
+
+Unterminated string in JSON at position 1013 (line 1 column 1014) on all 4 attempts; last reply began: "{\"papers\":[{\"i\":1,\"claim\":\"Screen older adults for depression, cognition and medication use.\",\"context\":\"*This umbrella review explored critical disease-specific predictors of falls among adults aged 65 and older.*\"},{\"i\":2,\"claim\":\"Dry needling helps musculoskeletal pain short term.\",\"context\":\"*Th"
+
+The carousel for 2026-12-02 was NOT drafted. Fix the cause, then run:
+  node scripts/linkedin-poster-claims.js 2026-12-02 && node scripts/linkedin-poster.js 2026-12-02
