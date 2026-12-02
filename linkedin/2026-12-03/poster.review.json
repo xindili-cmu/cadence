@@ -1,0 +1,13 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-02T16:54:34.849Z",
+  "provider": "gemini",
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>`, then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Distal Hand Motor Reserve at Rehabilitation Discharge and Five-Year Independence from Daily Physical Assistance After Cervical Traumatic Spinal Cord Injury.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122485/"
+    }
+  ]
+}
