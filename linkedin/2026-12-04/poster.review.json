@@ -1,0 +1,28 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-03T21:32:30.415Z",
+  "provider": "gemini",
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>`, then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Gait speed influences knee contact force asymmetries in patients with ACL reconstruction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126072/"
+    },
+    {
+      "slide": 2,
+      "title": "Preserved-ratio impaired spirometry during stroke recovery: associated factors and an exploratory prediction model.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128274/"
+    },
+    {
+      "slide": 3,
+      "title": "Learning rehabilitation through practice: student volunteers' experiences of supporting a community-based stroke rehabilitation programme.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123910/"
+    },
+    {
+      "slide": 4,
+      "title": "Lower-Limb Electromyography as a Robust Hands-Free Wheelchair Interface Across Indoor and Outdoor Environments",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369066v1?rss=1"
+    }
+  ]
+}
