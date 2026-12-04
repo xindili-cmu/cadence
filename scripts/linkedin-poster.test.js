@@ -11,13 +11,18 @@
  * P4  the PDF writer produces a structurally valid N-page PDF (LinkedIn document
  *     post = the only swipeable carousel).
  * P5  both scripts are actually run by the daily cron (written ≠ wired — 5 times).
+ * P6  illustration library (2026-12-04): every motif's file exists and is a single-
+ *     colour #FFFFFF vector (the renderer recolours by replacing that one value —
+ *     a second colour would stay white on every pigment); every specialty has a
+ *     default; an unknown motif is rejected by the validator and replaced by the
+ *     default in the draft; markdown markers are stripped / rejected.
  *
  * Pure node: no satori/resvg, no network — safe in every workflow.
  */
 const fs = require('fs');
 const path = require('path');
-const { loadTaxonomy, validateDay, contrast, buildPdf } = require('./linkedin-poster');
-const { checkAgainstSource, alignCopies, duplicateErrors } = require('./linkedin-poster-claims');
+const { loadTaxonomy, validateDay, contrast, buildPdf, loadMotifs, motifIdFor } = require('./linkedin-poster');
+const { checkAgainstSource, alignCopies, duplicateErrors, buildDay, cleanCopy } = require('./linkedin-poster-claims');
 
 let fail = 0;
 const ok = (cond, msg) => { console.log(`${cond ? '  ✓' : '  ✗'} ${msg}`); if (!cond) fail++; };
@@ -80,6 +85,40 @@ console.log('\nP5. wired into the daily cron');
 const wf = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'refresh.yml'), 'utf8');
 ok(/node scripts\/linkedin-poster-claims\.js/.test(wf), 'refresh.yml runs linkedin-poster-claims.js');
 ok(/node scripts\/linkedin-poster\.js/.test(wf), 'refresh.yml runs linkedin-poster.js');
+
+console.log('\nP6. illustration library');
+const MOT = loadMotifs();
+const ILLUS = path.join(__dirname, '..', 'vendor', 'illustrations', 'poster');
+const ids = Object.keys(MOT.motifs);
+ok(ids.length >= 20, `${ids.length} motifs in motifs.json`);
+let badFiles = [];
+for (const id of ids) {
+  const m = MOT.motifs[id], f = path.join(ILLUS, m.file);
+  if (!fs.existsSync(f)) { badFiles.push(`${id}: ${m.file} missing`); continue; }
+  const svg = fs.readFileSync(f, 'utf8');
+  const colours = new Set((svg.match(/#[0-9A-Fa-f]{6}\b/g) || []).map((c) => c.toUpperCase()));
+  if (colours.size !== 1 || !colours.has('#FFFFFF')) badFiles.push(`${id}: colours ${[...colours].join(',') || 'none'} (must be #FFFFFF only)`);
+  if (/<(image|text|script)\b|rgb\(|currentColor/i.test(svg)) badFiles.push(`${id}: contains raster/text/script or a non-hex colour`);
+  if (!/viewBox="/.test(svg)) badFiles.push(`${id}: no viewBox to replace`);
+  if (!(Array.isArray(m.viewBox) && m.viewBox.length === 4 && m.viewBox.every(Number.isFinite) && m.viewBox[2] > 0)) badFiles.push(`${id}: bad viewBox in motifs.json`);
+  if (!m.use || !m.use.trim()) badFiles.push(`${id}: empty "use" (the LLM picks from it)`);
+}
+ok(badFiles.length === 0, `every motif file exists, is single-colour #FFFFFF, and has a usable viewBox${badFiles.length ? ':\n      ' + badFiles.join('\n      ') : ''}`);
+const noDefault = Object.keys(TAX).filter((c) => !MOT.motifs[MOT.categoryDefault[c]]);
+ok(noDefault.length === 0, `every specialty has a default motif${noDefault.length ? ' (missing: ' + noDefault.join(', ') + ')' : ''}`);
+ok(validateDay(day(paper({ motif: 'knee' })), TAX).length === 0, 'a known motif passes the validator');
+ok(validateDay(day(paper({ motif: 'unicorn' })), TAX).some((e) => /motif "unicorn"/.test(e)), 'an unknown motif is rejected by the validator');
+ok(motifIdFor({ categoryId: 'geriatric' }) === MOT.categoryDefault.geriatric, 'a day without motif renders its specialty default (old / hand-edited days)');
+const item = (o) => ({ category: 'orthopedic', journal: 'Clinical Rehabilitation', title: 't', ...o });
+const built = buildDay('2026-12-04', [item(), item({ category: 'geriatric' })], [
+  { claim: 'a', context: '_Why this matters: b._', motif: 'spine' },
+  { claim: '*c*', context: 'd', motif: 'unicorn' },
+]);
+ok(built.lead.motif === 'spine', 'the model\'s valid pick is kept');
+ok(built.supporting[0].motif === MOT.categoryDefault.geriatric, 'an unknown pick falls back to the specialty default (no retry, no failure)');
+ok(built.lead.context === 'Why this matters: b.' && built.supporting[0].claim === 'c', 'markdown markers are stripped from drafted copy (12-03 "_…_", 10-22 "*…*")');
+ok(cleanCopy('don\u2019t stop') === 'don\u2019t stop', 'apostrophes survive the markdown strip');
+ok(validateDay(day(paper({ context: '*Why this matters*: x' })), TAX).some((e) => /markdown/.test(e)), 'markdown in a hand-edited day is rejected by the validator');
 
 if (fail) { console.error(`\n✗ linkedin-poster.test: ${fail} failure(s)`); process.exit(1); }
 console.log('\n✓ linkedin-poster.test: all passed');

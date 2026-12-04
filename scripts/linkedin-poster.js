@@ -23,6 +23,17 @@
  * Every tint/white pair is contrast-checked at render time (≥4.5:1) and the
  * render aborts if one fails.
  *
+ * Layout "E" (2026-12-04, Cindy picked it from five layout explorations in
+ * _design-review/poster-layouts-2026-12-04/): each slide's top half is an
+ * unframed editorial illustration, the claim/context sit at the bottom of the
+ * pigment plate. Slide 01 keeps the full ALSO TODAY list (she chose not to
+ * compress it), so its illustration is smaller. The big index-number watermark
+ * of the original handoff is gone — the illustration replaced it.
+ * Illustrations: vendor/illustrations/poster/ — 30 single-colour vectors, picked
+ * per paper by the claims LLM from a closed list (poster.day.json `motif`),
+ * recoloured to the on-pigment tint here. Missing/unknown motif on a hand-edited
+ * day → the specialty's default motif (motifs.json categoryDefault).
+ *
  * Fewer than 5 papers: the handoff leaves this open. We render 1 + N slides
  * (N = supporting count, 0–4); slide 01's list shortens to match, the last
  * slide carries the closing CTA band, and slide counters read "02 / 04".
@@ -89,6 +100,27 @@ function loadTaxonomy() {
     out[c.id] = { ...c, idx: String(i + 1).padStart(2, '0'), pigment, tint };
   });
   return out;
+}
+
+// ── illustrations: vendor/illustrations/poster/motifs.json ─────────────────
+const ILLUS = path.join(ROOT, 'vendor', 'illustrations', 'poster');
+let _motifs = null;
+function loadMotifs() {
+  if (!_motifs) _motifs = JSON.parse(fs.readFileSync(path.join(ILLUS, 'motifs.json'), 'utf8'));
+  return _motifs;
+}
+/** The motif a paper renders with: its own valid pick, else its specialty's default. */
+function motifIdFor(p) {
+  const M = loadMotifs();
+  return (p && M.motifs[p.motif]) ? p.motif : M.categoryDefault[p && p.categoryId];
+}
+const _svg = {};
+function motifImg(id, color, size, style = {}) {
+  const m = loadMotifs().motifs[id];
+  if (!m) throw new Error(`no illustration for motif "${id}" (vendor/illustrations/poster/motifs.json)`);
+  if (!_svg[id]) _svg[id] = fs.readFileSync(path.join(ILLUS, m.file), 'utf8');
+  const svg = _svg[id].replace(/#FFFFFF/gi, color).replace(/viewBox="[^"]*"/, `viewBox="${m.viewBox.join(' ')}"`);
+  return { type: 'img', props: { src: 'data:image/svg+xml;base64,' + Buffer.from(svg).toString('base64'), width: size, height: size, style } };
 }
 
 // WCAG relative-luminance contrast. The handoff verified its tints against
@@ -168,13 +200,16 @@ function validateDay(day, TAX) {
       if (typeof v !== 'string' || !v.trim()) errs.push(`${where}.${k} is empty`);
       else if (v.length > maxFor(k, where)) errs.push(`${where}.${k} is ${v.length} chars (max ${maxFor(k, where)}) — overflows the fixed canvas`);
       if (typeof v === 'string' && v.includes('·')) errs.push(`${where}.${k} contains a middot (·) — banned by the handoff content rules`);
+      // 2026-12-03 / 10-22 shipped "_Why this matters: …_" and "*Why this matters*:" — markdown the canvas prints literally
+      if (typeof v === 'string' && k !== 'journal' && /[*_]/.test(v)) errs.push(`${where}.${k} contains markdown markers (* or _) — the canvas prints them literally; plain text only`);
       if (typeof v === 'string') {
         const miss = missingGlyphs(v, FIELD_FONT[k]);
         if (miss.length) errs.push(`${where}.${k} has characters the font can't draw (would render as blank boxes): ${miss.map((c) => `"${c}" U+${c.codePointAt(0).toString(16).toUpperCase()}`).join(', ')}`);
       }
     }
     if (p.signal != null && !(Number.isInteger(p.signal) && p.signal >= 0 && p.signal <= 100)) errs.push(`${where}.signal "${p.signal}" is not an integer 0–100`);
-    const allowed = new Set(['categoryId', 'tech', 'claim', 'context', 'journal', 'signal', 'url']);
+    if (p.motif != null && !loadMotifs().motifs[p.motif]) errs.push(`${where}.motif "${p.motif}" is not in vendor/illustrations/poster/motifs.json`);
+    const allowed = new Set(['categoryId', 'tech', 'claim', 'context', 'journal', 'signal', 'url', 'motif']);
     for (const k of Object.keys(p)) if (!allowed.has(k)) errs.push(`${where}.${k} is not in the schema`);
   }
   return errs;
@@ -233,12 +268,6 @@ const arrow = (color) => ({
   ] },
 });
 
-const watermark = (idx, opacity) => txt({
-  position: 'absolute', right: -30, bottom: -116,
-  fontFamily: MONO, fontWeight: 500, fontSize: 440, lineHeight: 0.78, letterSpacing: em(440, -0.05),
-  color: `rgba(255,255,255,${opacity})`,
-}, idx);
-
 const eyebrow = (cat) => row({ alignItems: 'baseline', gap: 13 },
   txt(mono(500, 17, 0.22, cat.tint), cat.idx),
   txt(mono(500, 17, 0.22, '#fff'), cat.label.toUpperCase()),
@@ -246,32 +275,40 @@ const eyebrow = (cat) => row({ alignItems: 'baseline', gap: 13 },
 const signalText = (p) => `SIGNAL ${p.signal}`;
 const hasSignal = (p, opts) => opts.showSignal && Number.isInteger(p.signal);
 
+// ── layout E: illustration up top, copy anchored to the bottom of the plate ──
+const plateStyle = { position: 'relative', flexGrow: 1, paddingTop: 64, paddingLeft: PAD_X, paddingRight: PAD_X, overflow: 'hidden', color: '#fff' };
+const rule = { paddingBottom: 26, borderBottom: '1px solid rgba(255,255,255,0.3)', flexShrink: 0 };
+// the illustration row takes whatever height the copy leaves; long copy shrinks it, never the text
+const artRow = (p, cat, size) => row({ flexGrow: 1, flexShrink: 1, minHeight: 0, justifyContent: 'center', alignItems: 'center', overflow: 'hidden' },
+  motifImg(motifIdFor(p), cat.tint, size));
+const claimTxt = (s, size) => txt({ fontFamily: SERIF, fontWeight: 600, fontSize: size, lineHeight: 1.1, letterSpacing: em(size, -0.02), color: '#fff', textWrap: 'balance', flexShrink: 0 }, s);
+const contextTxt = (s, size, cat, extra = {}) => txt({ fontFamily: SERIF, fontStyle: 'italic', fontWeight: 400, fontSize: size, lineHeight: 1.42, color: cat.tint, maxWidth: 900, flexShrink: 0, ...extra }, s);
+
 // ── slide 01 — the hook ─────────────────────────────────────────────────────
 function slideLead(day, TAX, opts) {
   const p = day.lead, cat = TAX[p.categoryId];
   const sup = day.supporting;
   const isLast = sup.length === 0;
-  const plate = col(
-    { position: 'relative', flexGrow: 1, paddingTop: 64, paddingLeft: PAD_X, paddingRight: PAD_X, overflow: 'hidden', color: '#fff' },
-    watermark(cat.idx, opts.watermark),
-    row({ alignItems: 'center', justifyContent: 'space-between', paddingBottom: 26, borderBottom: '1px solid rgba(255,255,255,0.3)' },
+  const plate = col(plateStyle,
+    row({ alignItems: 'center', justifyContent: 'space-between', ...rule },
       row({ alignItems: 'center', gap: 16 }, mark(40, 35, true), wordmark(26, true)),
       txt(mono(400, 16, 0.16, cat.tint), day.date),
     ),
-    row({ alignItems: 'baseline', marginTop: 44 },
+    artRow(p, cat, isLast ? 470 : 300),
+    row({ alignItems: 'baseline', flexShrink: 0 },
       eyebrow(cat),
       hasSignal(p, opts) ? txt(mono(500, 17, 0.14, cat.tint, { marginLeft: 'auto' }), signalText(p)) : null,
     ),
-    txt({ fontFamily: SERIF, fontWeight: 600, fontSize: 76, lineHeight: 1.1, letterSpacing: em(76, -0.02), marginTop: 26, color: '#fff', textWrap: 'balance' }, p.claim),
-    txt({ fontFamily: SERIF, fontStyle: 'italic', fontWeight: 400, fontSize: 26, lineHeight: 1.45, color: cat.tint, marginTop: 30, maxWidth: 820 }, p.context),
-    txt(mono(400, 19, 0, cat.tint, { marginTop: 'auto', paddingBottom: 54 }), p.journal),
+    h('div', { display: 'flex', marginTop: 18, flexShrink: 0 }, claimTxt(p.claim, isLast ? 60 : 54)),
+    contextTxt(p.context, 21, cat, { marginTop: 16 }),
+    txt(mono(400, 18, 0, cat.tint, { marginTop: 20, paddingBottom: 40, flexShrink: 0 }), p.journal),
   );
 
   const list = opts.showAlsoToday && sup.length ? col({},
     txt(mono(500, 16, 0.24, N.muted), 'ALSO TODAY'),
-    col({ marginTop: 16 }, ...sup.map((s, i) => {
+    col({ marginTop: 14 }, ...sup.map((s, i) => {
       const c = TAX[s.categoryId];
-      return row({ alignItems: 'baseline', gap: 18, paddingTop: 13, paddingBottom: 13, borderBottom: i < sup.length - 1 ? `1px solid ${N.hair}` : 'none' },
+      return row({ alignItems: 'baseline', gap: 18, paddingTop: 11, paddingBottom: 11, borderBottom: i < sup.length - 1 ? `1px solid ${N.hair}` : 'none' },
         txt(mono(500, 17, 0, N.faint, { width: 30, flexShrink: 0 }), c.idx),
         txt(mono(500, 19, 0.14, c.pigment, { flexGrow: 1 }), c.short.toUpperCase()),
         txt(mono(400, 18, 0, N.muted), s.journal),
@@ -279,10 +316,10 @@ function slideLead(day, TAX, opts) {
     })),
   ) : null;
 
-  const band = col({ backgroundColor: N.cream, color: N.ink, paddingTop: 34, paddingBottom: 44, paddingLeft: PAD_X, paddingRight: PAD_X, flexShrink: 0 },
+  const band = col({ backgroundColor: N.cream, color: N.ink, paddingTop: 30, paddingBottom: 40, paddingLeft: PAD_X, paddingRight: PAD_X, flexShrink: 0 },
     list,
-    row({ marginTop: list ? 26 : 0 }, cadenceRule()),
-    row({ alignItems: 'center', justifyContent: 'space-between', paddingTop: 20 },
+    row({ marginTop: list ? 22 : 0 }, cadenceRule()),
+    row({ alignItems: 'center', justifyContent: 'space-between', paddingTop: 18 },
       txt(mono(400, 18, 0.18, N.ink3), 'KEEPING PACE WITH THE EVIDENCE'),
       isLast ? txt(mono(400, 18, 0.06, N.link), SITE)
         : row({ alignItems: 'center', gap: 10 }, txt(mono(400, 18, 0.06, N.muted), 'SWIPE'), arrow(N.muted)),
@@ -295,18 +332,17 @@ function slideLead(day, TAX, opts) {
 function slidePaper(p, pos, total, TAX, opts) {
   const cat = TAX[p.categoryId];
   const isLast = pos === total;
-  const plate = col(
-    { position: 'relative', flexGrow: 1, paddingTop: 64, paddingLeft: PAD_X, paddingRight: PAD_X, overflow: 'hidden', color: '#fff' },
-    watermark(cat.idx, opts.watermark),
-    row({ alignItems: 'baseline', justifyContent: 'space-between', paddingBottom: 26, borderBottom: '1px solid rgba(255,255,255,0.3)' },
+  const plate = col(plateStyle,
+    row({ alignItems: 'baseline', justifyContent: 'space-between', ...rule },
       eyebrow(cat),
       txt(mono(400, 16, 0.16, cat.tint), `${String(pos).padStart(2, '0')} / ${String(total).padStart(2, '0')}`),
     ),
-    txt({ fontFamily: SERIF, fontWeight: 600, fontSize: 64, lineHeight: 1.13, letterSpacing: em(64, -0.02), marginTop: 50, color: '#fff', textWrap: 'balance' }, p.claim),
-    txt({ fontFamily: SERIF, fontStyle: 'italic', fontWeight: 400, fontSize: 25, lineHeight: 1.45, color: cat.tint, marginTop: 30, maxWidth: 800 }, p.context),
-    col({ marginTop: 'auto', paddingBottom: 54 },
-      hasSignal(p, opts) ? txt(mono(500, 17, 0.14, cat.tint, { marginBottom: 14 }), signalText(p)) : null,
+    artRow(p, cat, 520),
+    claimTxt(p.claim, 58),
+    contextTxt(p.context, 23, cat, { marginTop: 22 }),
+    row({ marginTop: 26, paddingBottom: 48, justifyContent: 'space-between', alignItems: 'baseline', flexShrink: 0 },
       txt(mono(400, 19, 0, cat.tint), p.journal),
+      hasSignal(p, opts) ? txt(mono(500, 17, 0.14, cat.tint), signalText(p)) : null,
     ),
   );
   const lockup = row({ alignItems: 'center', gap: 16 }, mark(34, 30, false), wordmark(22, false));
@@ -391,7 +427,6 @@ async function main() {
   const opts = {
     showSignal: process.env.SHOW_SIGNAL !== '0',
     showAlsoToday: true,
-    watermark: 0.12,
   };
   const total = 1 + day.supporting.length;
   const trees = [slideLead(day, TAX, opts), ...day.supporting.map((p, i) => slidePaper(p, i + 2, total, TAX, opts))];
@@ -427,7 +462,7 @@ async function main() {
   }
 }
 
-module.exports = { loadTaxonomy, validateDay, contrast, missingGlyphs, LIMITS, buildPdf };
+module.exports = { loadTaxonomy, validateDay, contrast, missingGlyphs, LIMITS, buildPdf, loadMotifs, motifIdFor };
 
 if (require.main === module) main().catch((e) => {
   console.error('✗ linkedin-poster:', e.message);
