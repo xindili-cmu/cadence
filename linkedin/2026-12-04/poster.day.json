@@ -3,35 +3,39 @@
   "lead": {
     "categoryId": "sports",
     "claim": "Control walking speed during gait tests to prevent misinterpreting load symmetry.",
-    "context": "_Why this matters: It examined how knee contact force asymmetry during walking changes across different speeds after anterior cruciate ligament reconstruction._",
+    "context": "Why this matters: It examined how knee contact force asymmetry during walking changes across different speeds after anterior cruciate ligament reconstruction.",
     "journal": "J Electromyogr Kinesiol",
     "signal": 82,
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43126072/"
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126072/",
+    "motif": "walker"
   },
   "supporting": [
     {
       "categoryId": "neurological",
       "claim": "Remain vigilant for ventilatory impairment during inpatient stroke recovery.",
-      "context": "_Why this matters: It looked at the prevalence and associated factors of preserved-ratio impaired spirometry among adult stroke rehabilitation inpatients._",
+      "context": "Why this matters: It looked at the prevalence and associated factors of preserved-ratio impaired spirometry among adult stroke rehabilitation inpatients.",
       "journal": "Topics in stroke rehabilitation",
       "signal": 72,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43128274/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128274/",
+      "motif": "lungs"
     },
     {
       "categoryId": "neurological",
       "claim": "Community volunteering helps students transition to person-centered practice.",
-      "context": "_Why this matters: It explored student volunteer experiences and perceived learning benefits while supporting a community-based stroke rehabilitation programme._",
+      "context": "Why this matters: It explored student volunteer experiences and perceived learning benefits while supporting a community-based stroke rehabilitation programme.",
       "journal": "Disability and rehabilitation",
       "signal": 70,
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43123910/"
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123910/",
+      "motif": "clinician"
     },
     {
       "categoryId": "neurological",
       "claim": "Do not rush to adopt this lower-leg EMG wheelchair interface yet.",
-      "context": "_Why this matters: It tested a hands-free powered wheelchair interface controlled by lower-leg electromyography across different indoor and outdoor environments._",
+      "context": "Why this matters: It tested a hands-free powered wheelchair interface controlled by lower-leg electromyography across different indoor and outdoor environments.",
       "journal": "medRxiv",
       "signal": 70,
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369066v1?rss=1"
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369066v1?rss=1",
+      "motif": "wheelchair"
     }
   ]
 }
