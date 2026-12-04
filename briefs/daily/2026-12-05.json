@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-04T21:33:57.471Z",
+ "windowHours": 50,
+ "windowStart": "2026-12-03T21:32:23.554Z",
+ "windowEnd": "2026-12-04T21:33:56.339Z",
+ "lead": {
+  "titleZh": "老年康复运动干预系统综述领衔，共计8条文献更新",
+  "titleEn": "Systematic reviews on exercise interventions in geriatric rehabilitation lead today's 8 updates",
+  "paragraphZh": "今日共纳入8条文献，覆盖5个专科领域。最高分92分的系统综述聚焦运动对肌少症患者肌肉力量、质量与功能的干预效果，另有一篇关于老年人低负荷血流限制抗阻训练的系统综述值得临床关注。整体证据流向集中于老年康复与神经康复的循证更新。",
+  "paragraphEn": "A total of 8 items across 5 specialties are included today. The highest-scoring systematic review at 92 evaluates the effects of exercise on muscle strength, mass, and function in sarcopenia, accompanied by another systematic review on low-load blood flow-restricted resistance training in older adults. The overall evidence flow focuses on geriatric and neurological rehabilitation."
+ },
+ "stats": {
+  "events": 8,
+  "specialties": 5,
+  "multiSource": 0,
+  "sources": 4,
+  "topScore": 92
+ },
+ "sections": [
+  {
+   "category": "orthopedic",
+   "label": "骨科与肌骨",
+   "items": [
+    {
+     "id": "news-1796419950419-0",
+     "title": "Step-Width Gait Retraining for Persistent Iliotibial Band Syndrome in a Recreational Runner: A Prospective Case Report.",
+     "summary": "An 8-week step-width gait retraining program in a 24-year-old runner with persistent iliotibial band syndrome increased step width from 7.99 cm to 13.93 cm, reduced pain (NPRS from 4.75 to 0/10), and improved function (LEFS from 66.25 to 78/80).",
+     "category": "orthopedic",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43134407/",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "firstSeen": "2026-12-04T21:32:30.419Z",
+     "curatedScore": 72,
+     "curatedReason": "步态重训增加步宽可降低跑者膝关节外侧的峰值髋内收角，并显著改善持续性髂胫束综合征的疼痛与功能。这提示对于顽固性ITBS患者，调整步态参数是值得尝试的生物力学干预手段。",
+     "titleZh": "针对持续性髂胫束综合征 recreational 跑者的步宽步态重训：前瞻性病例报告",
+     "summaryZh": "一项针对一名24岁持续性髂胫束综合征跑者的8周步宽步态重训显示，步宽从7.99厘米增加至13.93厘米，NPRS疼痛评分从4.75降至0/10，LEFS功能评分从66.25提升至78/80。",
+     "curatedReasonEn": "Increasing step width through gait retraining reduces peak hip adduction and improves pain and function in a runner with persistent iliotibial band syndrome. This suggests gait parameter modification is a viable biomechanical intervention for refractory ITBS.",
+     "limitation": "本研究为单例病例报告，样本量极小，外推性非常有限。",
+     "limitationEn": "This is a single-subject case report with extremely limited generalizability.",
+     "tags": [
+      "research",
+      "knee",
+      "foot-ankle"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "International journal of sports physical therapy"
+    }
+   ]
+  },
+  {
+   "category": "neurological",
+   "label": "神经康复",
+   "items": [
+    {
+     "id": "news-1796382362817-0",
+     "title": "Cognitive Orientation to daily Occupational Performance versus Motivational Interviewing for Occupational Performance after stroke: a randomized controlled trial.",
+     "summary": "An assessor-blinded RCT of 60 chronic stroke participants compared Motivational Interviewing (MI) and Cognitive Orientation to Daily Occupational Performance (CO-OP), finding both significantly improved occupational performance and self-efficacy with no significant difference between groups.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133798/",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "firstSeen": "2026-12-04T11:06:02.817Z",
+     "curatedScore": 85,
+     "curatedReason": "两种干预在改善慢性卒中患者的日常职业表现和独立性上效果相当。根据患者偏好选择结构化策略训练或动机访谈，不必纠结哪种绝对占优。",
+     "titleZh": "每日职业表现的认知导向与动机访谈对卒中后职业表现的影响：一项随机对照试验",
+     "summaryZh": "一项针对 60 名慢性卒中患者的盲法随机对照试验比较了动机访谈（MI）与每日职业表现认知导向（CO-OP），发现两者均显著改善了职业表现和自我效能，组间无统计学显著差异。",
+     "curatedReasonEn": "Both interventions deliver comparable improvements in occupational performance for chronic stroke survivors. Match the approach to the patient's preference for structure versus autonomy rather than seeking a single superior modality.",
+     "limitation": "样本量为 60 名慢性卒中患者且随访期仅维持 1 个月。",
+     "limitationEn": "Sample size is limited to 60 chronic stroke participants with a short 1-month follow-up.",
+     "tags": [
+      "research",
+      "stroke"
+     ],
+     "studyDesign": "RCT",
+     "journal": "Disability and rehabilitation"
+    },
+    {
+     "id": "news-1796382362818-1",
+     "title": "Limitations in the evidence on the use of ankle-foot orthoses (AFOs) following stroke: a systematic review.",
+     "summary": "A systematic review of 60 studies evaluating ankle-foot orthoses (AFOs) following stroke found widespread underreporting of participant muscle strength, AFO specifications, and high risk of bias across the literature.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43131131/",
+     "publishedAt": "2026-12-03T00:00:00.000Z",
+     "firstSeen": "2026-12-04T11:06:02.818Z",
+     "curatedScore": 82,
+     "curatedReason": "绝大多数卒中踝足矫形器研究存在严重的肌肉力量与器械参数漏报，文献证据可信度远低于预期。在制定临床方案时，别盲目套用现有文献中的矫形器适配标准。",
+     "titleZh": "卒中后使用踝足矫形器（AFOs）证据的局限性：一项系统综述",
+     "summaryZh": "一项评估卒中后使用踝足矫形器（AFO）的系统综述纳入 60 项研究，发现普遍存在受试者肌力与矫形器参数报告不足的问题，且文献偏倚风险严重。",
+     "curatedReasonEn": "Widespread underreporting of muscle strength and device specifications severely undermines the reliability of existing AFO literature. Stop blindly applying published orthotic protocols until reporting standards improve.",
+     "limitation": "纳入的 60 项研究普遍存在踝关节肌力及矫形器参数报告缺失，非随机研究中 89% 存在严重偏倚风险。",
+     "limitationEn": "The review highlights critical underreporting across 60 studies, with 89% of non-randomized trials carrying serious risk of bias.",
+     "tags": [
+      "research",
+      "stroke"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "Topics in stroke rehabilitation"
+    }
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "运动康复",
+   "items": [
+    {
+     "id": "news-1796382362819-2",
+     "title": "Return to high-demand occupations after meniscal repair: A retrospective cohort study on efficacy, rehabilitation compliance, and occupational impact in tactical athletes.",
+     "summary": "A retrospective cohort study of 48 male tactical athletes following arthroscopic meniscal repair found a 5.3-month gap between returning to daily life and high-intensity training, with 64.6% requiring duty changes.",
+     "category": "sports",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133782/",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "firstSeen": "2026-12-04T11:06:02.819Z",
+     "curatedScore": 75,
+     "curatedReason": "半月板缝合后恢复日常活动远不等于能应付高强度勤务，特勤人员重返岗位前存在长达 5.3 个月的体能真空期，高达 64.6% 的人最终需要调整岗位。在看到更多前瞻性数据前，别把日常功能独立作为放行高强度训练的唯一标准。",
+     "titleZh": "半月板修复术后重返高要求职业：特勤人员疗效、康复依从性及职业影响的回顾性队列研究",
+     "summaryZh": "一项针对 48 名接受关节镜下半月板缝合的男性特勤人员的回顾性队列研究发现，恢复日常生活与高强度训练之间存在 5.3 个月的差距，64.6% 的人员最终改变了岗位。",
+     "curatedReasonEn": "Returning to daily life after meniscal repair is a false dawn for tactical athletes, who face a 5.3-month gap before high-intensity readiness and a 64.6% duty change rate. Don't use daily functional milestones alone to clear high-demand personnel for full duty.",
+     "limitation": "回顾性设计且队列仅包含 48 名男性特勤人员，限制了外推性。",
+     "limitationEn": "Retrospective design with a small cohort of 48 male tactical athletes limits generalizability.",
+     "tags": [
+      "research",
+      "knee"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Physiotherapy theory and practice"
+    },
+    {
+     "id": "news-1796419950421-3",
+     "title": "Reference Values of the Closed Kinetic Chain Upper Extremity Stability Test (CKCUEST) for National-Level Handball Players.",
+     "summary": "A retrospective observational study of 156 national-level handball players established CKCUEST reference values, demonstrating significant differences across sex, age, and playing position (p < 0.001).",
+     "category": "sports",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43134898/",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "firstSeen": "2026-12-04T21:32:30.421Z",
+     "curatedScore": 72,
+     "curatedReason": "这些CKCUEST参考值提示我们，手球运动员的上肢稳定性标准必须区分性别、年龄与场上位置。别拿同一套标准去筛查所有队员的上肢损伤或重返赛场风险。",
+     "titleZh": "法国国家级手球运动员闭链上肢稳定性测试（CKCUEST）参考值研究",
+     "summaryZh": "一项对156名法国国家级手球运动员的回顾性观察研究建立了CKCUEST的参考值，发现其表现随性别、年龄段和场上位置存在显著差异（p < 0.001）。",
+     "curatedReasonEn": "These CKCUEST reference values remind you that upper-limb stability norms in handball demand stratification by sex, age, and position. Stop applying a one-size-fits-all threshold when evaluating return-to-play readiness.",
+     "limitation": "研究对象局限于法国国家级手球运动员，外推至其他运动项目或普通人群时需谨慎。",
+     "limitationEn": "The cohort is restricted to French national-level handball players, limiting generalizability to other sports or general populations.",
+     "tags": [
+      "research",
+      "shoulder"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "International journal of sports physical therapy"
+    }
+   ]
+  },
+  {
+   "category": "geriatric",
+   "label": "老年康复",
+   "items": [
+    {
+     "id": "news-1796419950421-28",
+     "title": "Effects of exercise on muscle strength, mass, and function in sarcopenia: a systematic review and meta-analysis",
+     "summary": "A systematic review and meta-analysis of 43 RCTs in older adults with sarcopenia found that exercise significantly improved knee extension strength (SMD = 0.50) and gait speed (SMD = 0.23), but yielded inconsistent muscle mass gains.",
+     "category": "geriatric",
+     "source": "BMC Geriatrics",
+     "sourceUrl": "https://link.springer.com/article/10.1186/s12877-026-08778-9",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "firstSeen": "2026-12-04T21:32:30.421Z",
+     "curatedScore": 92,
+     "curatedReason": "运动能切实提升老年肌少症患者的肌力与步速，但别指望单靠运动就能显著逆转肌肉萎缩。处方必须聚焦于中高强度抗阻，而非追求虚幻的肌肉体积增长。",
+     "titleZh": "运动对肌少症患者肌肉力量、质量与功能影响的系统评价与Meta分析",
+     "summaryZh": "一项纳入43项RCT的系统评价与Meta分析显示，运动可显著提升肌少症老年人的膝伸肌力量（SMD = 0.50）与步速（SMD = 0.23），但对肌肉质量的增加效果不一。",
+     "curatedReasonEn": "Exercise reliably boosts strength and gait speed in older adults with sarcopenia, but don't expect it to reliably pack on muscle mass. Build your prescriptions around high-load resistance rather than chasing hypertrophy.",
+     "limitation": "纳入的原始随机对照试验在运动处方剂量和受试者基线特征上存在异质性。",
+     "limitationEn": "Included RCTs exhibit clinical heterogeneity in exercise dosage and baseline participant characteristics.",
+     "tags": [
+      "research",
+      "geriatric"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "BMC Geriatrics"
+    },
+    {
+     "id": "news-1796419950421-29",
+     "title": "Training and cuff parameters in low-load blood flow-restricted resistance training for older adults: a systematic review and meta-analysis",
+     "summary": "A systematic review and meta-analysis of 8 trials in adults aged 50+ found that high-load resistance training produced greater lower-limb strength gains than low-load BFR-RT (SMD = -0.32), though BFR-RT remains a viable lower-load alternative.",
+     "category": "geriatric",
+     "source": "Eur Rev Aging Phys Act",
+     "sourceUrl": "https://link.springer.com/article/10.1186/s11556-026-00446-6",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "firstSeen": "2026-12-04T21:32:30.421Z",
+     "curatedScore": 88,
+     "curatedReason": "高载荷抗阻的下肢增肌效果依然优于低负荷血流限制训练。但在关节高负荷受限的老年人中，低负荷BFR-RT完全可以作为安全且有效的替代选择。",
+     "titleZh": "老年人低负荷血流限制抗阻训练中训练与袖带参数的系统评价与Meta分析",
+     "summaryZh": "一项针对50岁以上人群的8项试验系统评价与Meta分析显示，高载荷抗阻训练带来的下肢力量增益优于低负荷BFR-RT（SMD = -0.32），但后者仍可作为耐受受限时的替代选择。",
+     "curatedReasonEn": "High-load resistance still beats low-load BFR-RT for raw strength gains. However, when joint loads are contraindicated, BFR-RT stands as a legitimate and effective alternative to keep older adults progressing.",
+     "limitation": "纳入的合格比较试验数量较少（8项试验），且参数亚组样本稀疏，未能确立最优加压处方。",
+     "limitationEn": "Small number of eligible trials and sparse parameter strata preclude definitive optimization of prescription variables.",
+     "tags": [
+      "research",
+      "geriatric",
+      "manual-modality",
+      "electro"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "European Review of Aging and Physical Activity"
+    }
+   ]
+  },
+  {
+   "category": "practice",
+   "label": "行业与执业",
+   "items": [
+    {
+     "id": "news-1796419950421-30",
+     "title": "The Many Dimensions of Improving Payment",
+     "summary": "APTA's Payment Advocacy Summit brought together over 450 leaders to address the multi-dimensional challenges of advancing physical therapy payment and expanding patient access across the healthcare system.",
+     "category": "practice",
+     "source": "APTA",
+     "sourceUrl": "https://www.apta.org/apta-magazine/archive/2026/12/01/the-many-dimensions-of-improving-payment",
+     "publishedAt": "2026-12-01T00:00:00.000Z",
+     "firstSeen": "2026-12-04T21:32:30.421Z",
+     "curatedScore": 72,
+     "curatedReason": "支付政策和报销机制正直接决定物理治疗的执业边界。别埋头临床忽视行业博弈，洞察APTA的政策动向才能看清诊所生存与患者可及性的真实底牌。",
+     "titleZh": "改善支付的多维度探讨",
+     "summaryZh": "APTA支付倡导峰会汇聚了450多名领导者与倡导者，共同探讨推动物理治疗支付改革及扩大医疗系统中服务可及性的多维策略。",
+     "curatedReasonEn": "Payment policies and reimbursement structures dictate the boundaries of physical therapy practice. Stop burying your head in clinical work and track these advocacy shifts if you want to understand your clinic's survival.",
+     "tags": [
+      "news",
+      "reimbursement",
+      "workforce"
+     ]
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}

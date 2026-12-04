@@ -1,0 +1,38 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-04T21:33:59.742Z",
+  "provider": "gemini",
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>`, then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Effects of exercise on muscle strength, mass, and function in sarcopenia: a systematic review and meta-analysis",
+      "url": "https://link.springer.com/article/10.1186/s12877-026-08778-9",
+      "motif": "cane"
+    },
+    {
+      "slide": 2,
+      "title": "Training and cuff parameters in low-load blood flow-restricted resistance training for older adults: a systematic review and meta-analysis",
+      "url": "https://link.springer.com/article/10.1186/s11556-026-00446-6",
+      "motif": "strength"
+    },
+    {
+      "slide": 3,
+      "title": "Cognitive Orientation to daily Occupational Performance versus Motivational Interviewing for Occupational Performance after stroke: a randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133798/",
+      "motif": "brain"
+    },
+    {
+      "slide": 4,
+      "title": "Limitations in the evidence on the use of ankle-foot orthoses (AFOs) following stroke: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131131/",
+      "motif": "foot"
+    },
+    {
+      "slide": 5,
+      "title": "Return to high-demand occupations after meniscal repair: A retrospective cohort study on efficacy, rehabilitation compliance, and occupational impact in tactical athletes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133782/",
+      "motif": "knee"
+    }
+  ]
+}
