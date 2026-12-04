@@ -25,6 +25,13 @@
  * linkedin/<date>/POSTER-FAILED.txt so the morning task sees it (a non-blocking
  * CI step must not mean a silent one).
  *
+ * Illustration (2026-12-04): the same reply also picks one `motif` per paper
+ * from the closed list in vendor/illustrations/poster/motifs.json. It travels
+ * in the same object as that paper's claim (aligned by "i", like the copy), so
+ * it can't drift onto another slide. An unknown/missing pick is NOT a rule
+ * violation worth a retry — it falls back to the specialty's default motif and
+ * poster.review.json marks it `motifFallback: true` for the morning review.
+ *
  * Review state lives in linkedin/<date>/poster.review.json (the day.json itself
  * must stay schema-exact): status "draft" | "approved". An approved day is never
  * overwritten by a re-run (manual dispatch) unless FORCE=1.
@@ -43,7 +50,7 @@ const N_PAPERS = 5;
 
 const { topItems } = require('./linkedin-brief');
 const { shortJournal } = require('./journal-short');
-const { loadTaxonomy, validateDay } = require('./linkedin-poster');
+const { loadTaxonomy, validateDay, loadMotifs } = require('./linkedin-poster');
 
 const JOURNAL_AGGREGATORS = new Set(['pubmed', 'exa', 'google scholar']);
 
@@ -72,6 +79,11 @@ const decode = (s) => String(s == null ? '' : s)
   .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<')
   .replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'")
   .replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
+
+// Models sometimes wrap copy in markdown ("_Why this matters: …_", "*Why this
+// matters*:" — 2026-10-13/10-22/12-03 shipped them). The canvas prints them
+// literally, and neither character belongs in poster copy, so drop them.
+const cleanCopy = (s) => decode(s).replace(/[*_]+/g, '').replace(/\s+/g, ' ').trim();
 
 const sourceText = (it) => decode([it.title, it.summary, it.curatedReasonEn, it.limitationEn].filter(Boolean).join(' '));
 const words = (s) => new Set(String(s).toLowerCase().replace(/[^a-z0-9\s-]/g, ' ').split(/\s+/).filter((w) => w.length > 2));
@@ -160,17 +172,21 @@ function resolveJournal(it) {
   return r.short;
 }
 
+const motifMenu = () => Object.entries(loadMotifs().motifs).map(([id, m]) => `  ${id}: ${m.use}`).join('\n');
+
 const SYSTEM = `You write the copy for a daily LinkedIn poster that summarises physical-therapy / rehabilitation research for practising clinicians.
 For each paper you get its raw title, summary and curator note. Write:
 - "claim": ONE sentence (paper 1: AT MOST 80 characters; papers 2-5: AT MOST 90 characters; spaces count, hard limit, count them, shorter is better) a clinician can act on or would stop scrolling for. Plain language, lead with the clinical point, not the jargon. It must NOT restate the title. It may be a question if the paper asks one and does not answer it.
 - "context": ONE sentence (max 200 characters), italic "why this matters": what the study actually looked at.
+- "motif": the id of ONE illustration from the list below that best matches what THIS paper is about (body region, intervention or population). Pick by the paper's main topic, not its specialty label. The picture must never misstate the intervention: if no illustration shows it applied where it really is (e.g. ear / vagus nerve stimulation, an upper-limb robot, an arm prosthesis), pick the body region, condition or population instead (e.g. brain for stroke, hand for arm function).
+${motifMenu()}
 HARD RULES:
 1. Use ONLY facts stated in the provided text. Never add numbers, sample sizes, effect sizes, percentages, durations or study designs that are not written there. When unsure, leave the detail out.
 2. Name a study design (RCT, cohort, systematic review, …) only if the text states it.
 3. Do not overstate: a feasibility or observational study does not "prove" or "show that X works".
 4. Never use the middot character "·". Plain ASCII punctuation plus the em dash "—" and curly apostrophe are fine; no arrows, no ≥/≤, no emoji.
 5. Sentence case. No hashtags. No trailing ellipsis.
-Return JSON only: {"papers":[{"i":1,"claim":"...","context":"..."}, ...]} with one entry per paper, same order.`;
+Return JSON only: {"papers":[{"i":1,"claim":"...","context":"...","motif":"..."}, ...]} with one entry per paper, same order.`;
 
 function userPrompt(items, feedback) {
   const blocks = items.map((it, k) => [
@@ -198,10 +214,12 @@ function buildDay(date, items, copies) {
   const paper = (it, c) => {
     const p = {
       categoryId: it.category,
-      claim: decode(c.claim),
-      context: decode(c.context),
+      claim: cleanCopy(c.claim),
+      context: cleanCopy(c.context),
       journal: resolveJournal(it),
     };
+    const M = loadMotifs();
+    p.motif = M.motifs[c.motif] ? c.motif : M.categoryDefault[it.category];
     if (it.tech === true) p.tech = true;
     if (Number.isInteger(it.curatedScore)) p.signal = it.curatedScore;
     if (it.sourceUrl) p.url = it.sourceUrl;
@@ -282,7 +300,13 @@ async function main() {
       draftedAt: new Date().toISOString(),
       provider: LLM_PROVIDER,
       note: 'Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>`, then set status to "approved".',
-      sources: items.map((it, k) => ({ slide: k + 1, title: decode(it.title), url: it.sourceUrl || null })),
+      sources: items.map((it, k) => {
+        const p = k ? day.supporting[k - 1] : day.lead;
+        const picked = (copies[k] || {}).motif;
+        const s = { slide: k + 1, title: decode(it.title), url: it.sourceUrl || null, motif: p.motif };
+        if (picked !== p.motif) s.motifFallback = true;     // model's pick missing/unknown → specialty default
+        return s;
+      }),
     }, null, 2) + '\n');
     if (fs.existsSync(failFile)) fs.unlinkSync(failFile);
     console.log(`✓ linkedin/${ed.date}/poster.day.json — ${items.length} papers drafted (${LLM_PROVIDER}), status: draft`);
@@ -293,6 +317,6 @@ async function main() {
   }
 }
 
-module.exports = { checkAgainstSource, resolveJournal, buildDay, parseJson, alignCopies, duplicateErrors, relevance };
+module.exports = { checkAgainstSource, resolveJournal, buildDay, parseJson, alignCopies, duplicateErrors, relevance, cleanCopy };
 
 if (require.main === module) main().catch((e) => { console.error('✗ linkedin-poster-claims:', e.message); process.exit(1); });
