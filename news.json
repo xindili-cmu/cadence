@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-04T21:33:49.390Z",
+    "lastUpdated": "2026-12-05T03:42:00.274Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -135,9 +135,9 @@
           "titleZh": "法国国家级手球运动员闭链上肢稳定性测试（CKCUEST）参考值研究"
         }
       ],
-      "heat": 8.79,
-      "themeZh": "ACL重建后运动能力与康复效果",
-      "themeEn": "ACL reconstruction recovery outcomes and performance"
+      "heat": 8.04,
+      "themeZh": "前交叉韧带重建术后生物力学与康复评估",
+      "themeEn": "Biomechanical and Rehabilitative Outcomes After ACLR"
     },
     {
       "id": "news-1796382362817-0",
@@ -191,6 +191,12 @@
         },
         {
           "source": "PubMed",
+          "journal": "Disability and rehabilitation",
+          "title": "Self-guided home-based rehabilitation for upper limb motor recovery in people with stroke.",
+          "titleZh": "中风患者上肢运动恢复的自主居家康复方案"
+        },
+        {
+          "source": "PubMed",
           "journal": "NeuroRehabilitation",
           "title": "Augmenting Conventional Rehabilitation with Virtual Reality or Aerobic Exercise in Multiple Sclerosis: A Three-Arm Parallel-Group Superiority Randomized Controlled Trial.",
           "titleZh": "多发性硬化症患者常规康复中加入虚拟现实或有氧运动：一项三臂平行优效性随机对照试验"
@@ -238,9 +244,9 @@
           "titleZh": "卒中后使用踝足矫形器（AFOs）证据的局限性：一项系统综述"
         }
       ],
-      "heat": 5.86,
-      "themeZh": "卒中后神经康复干预与功能恢复",
-      "themeEn": "Stroke neurorehabilitation interventions and recovery"
+      "heat": 5.36,
+      "themeZh": "卒中后功能恢复与居家康复策略",
+      "themeEn": "Functional Recovery and Home-based Stroke Rehabilitation"
     },
     {
       "id": "news-1796419950421-28",
@@ -304,71 +310,70 @@
           "titleZh": "缺血预处理对运动后损伤生物标志物、迟发性肌肉酸痛和内皮功能的影响：系统综述和 Meta 分析"
         }
       ],
-      "heat": 5.13,
-      "themeZh": "老年人肌肉减少症的运动干预与身体成分",
-      "themeEn": "Exercise interventions for sarcopenia in older adults"
+      "heat": 4.69,
+      "themeZh": "老年肌少症运动干预与肌肉功能重塑",
+      "themeEn": "Exercise Interventions and Muscle Remodeling in Sarcopenia"
     },
     {
-      "id": "news-1796226852305-19",
-      "title": "Association between cervical imaging features and physiotherapy treatment outcome in non-specific neck pain. A secondary analysis of a randomized controlled trial\n\t\t\t\t\t\t\t| Archives of Physiotherapy",
-      "sourceUrl": "https://www.archivesofphysiotherapy.com/index.php/aop/article/view/3894",
-      "category": "orthopedic",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "sourceCount": 7,
+      "id": "news-1796230465260-0",
+      "title": "Distal Hand Motor Reserve at Rehabilitation Discharge and Five-Year Independence from Daily Physical Assistance After Cervical Traumatic Spinal Cord Injury.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43122485/",
+      "category": "neurological",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "sourceCount": 4,
       "sources": [
-        "Archives of Physiotherapy",
-        "Physiotherapy theory and practice",
-        "BMC musculoskeletal disorders",
-        "BMC Musculoskeletal Disorders",
-        "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+        "NeuroRehabilitation",
+        "Neurorehabilitation and neural repair",
+        "American journal of physical medicine & rehabilitation",
+        "Archives of Physical Medicine and Rehabilitation"
+      ],
+      "tag": "spinal-cord",
+      "kind": "theme",
+      "members": [
+        {
+          "source": "PubMed",
+          "journal": "NeuroRehabilitation",
+          "title": "Distal Hand Motor Reserve at Rehabilitation Discharge and Five-Year Independence from Daily Physical Assistance After Cervical Traumatic Spinal Cord Injury.",
+          "titleZh": "颈椎创伤性脊髓损伤患者康复出院时的远端手部运动储备与术后五年免于日常体力协助的独立性相关性研究"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Neurorehabilitation and neural repair",
+          "title": "Compensatory Trunk Neuromuscular Control During Early Rehabilitation After Motor Incomplete Spinal Cord Injury.",
+          "titleZh": "运动不完全性脊髓损伤早期康复中躯干神经肌肉控制的代偿性变化"
+        },
+        {
+          "source": "PubMed",
+          "journal": "American journal of physical medicine & rehabilitation",
+          "title": "Should Nerve Transfer Surgery be the Standard of Care for Cervical Spinal Cord Injury?",
+          "titleZh": "神经转位手术应成为颈脊髓损伤的标准治疗方案吗？"
+        },
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "Post-Acute Care Transitions Among Older Adults with Traumatic Brain Injury Receiving Fee-for-Service Medicare",
+          "titleZh": "老年创伤性脑损伤患者医疗保险急性期后护理转换研究"
+        }
+      ],
+      "heat": 2.68,
+      "themeZh": "脊髓损伤后运动功能恢复与康复管理",
+      "themeEn": "Motor Recovery and Rehabilitation Management in Spinal Cord Injury"
+    },
+    {
+      "id": "news-1795885132337-0",
+      "title": "Implementation science in musculoskeletal care and rehabilitation.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43103197/",
+      "category": "orthopedic",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "sourceCount": 3,
+      "sources": [
         "Musculoskeletal science & practice",
-        "Physiotherapy"
+        "Physiotherapy",
+        "Archives of Physical Medicine and Rehabilitation"
       ],
       "tag": "spine",
       "kind": "theme",
       "members": [
-        {
-          "source": "Arch Physiother",
-          "journal": "Archives of Physiotherapy",
-          "title": "Association between cervical imaging features and physiotherapy treatment outcome in non-specific neck pain. A secondary analysis of a randomized controlled trial\n\t\t\t\t\t\t\t| Archives of Physiotherapy",
-          "titleZh": "非特异性颈痛患者颈椎影像学特征与物理治疗疗效的相关性：随机对照试验的二次分析"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Physiotherapy theory and practice",
-          "title": "Association of outpatient waiting time with pain intensity and coping strategies in patients with nonspecific chronic low back pain scheduled for physiotherapy.",
-          "titleZh": "门诊候诊时间与非特异性慢性腰痛患者疼痛强度及应对策略的相关性"
-        },
-        {
-          "source": "PubMed",
-          "journal": "BMC musculoskeletal disorders",
-          "title": "What do physiotherapists need to effectively integrate a biopsychosocial approach in treatment of patients with non-specific low back pain? A qualitative analysis.",
-          "titleZh": "物理治疗师在腰痛治疗中有效整合生物心理社会模式之需求的质性分析"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Physiotherapy theory and practice",
-          "title": "Abdominal Muscle Responses During Stabilization Exercises With and Without Pelvic Floor Muscle Co-contraction Cues: A Cross-Sectional Ultrasound and Surface Electromyography Study in Adults With Chronic Low Back Pain and Healthy Controls.",
-          "titleZh": "伴或不伴盆底肌共同收缩提示的稳定训练中腹肌反应：一项针对慢性下腰痛成人和健康对照的超声与表面肌电图横断面研究"
-        },
-        {
-          "source": "BMC Musculoskelet Disord",
-          "journal": "BMC Musculoskeletal Disorders",
-          "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties",
-          "titleZh": "运动控制训练与全身力量训练对非特异性慢性下腰痛腰盆神经肌肉属性的影响：系统综述与荟萃分析"
-        },
-        {
-          "source": "PubMed",
-          "journal": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
-          "title": "Scoliosis and kyphosis management: current strategies and a proposed closed-loop intelligent wearable system.",
-          "titleZh": "脊柱侧弯与脊柱后凸的管理：现有策略及闭环智能可穿戴系统设想"
-        },
-        {
-          "source": "PubMed",
-          "journal": "BMC musculoskeletal disorders",
-          "title": "Video-based assessment of functional movement quality in female adults with surgical and non-surgical scoliosis and controls: a rater-blinded observational study.",
-          "titleZh": "女性成人脊柱侧凸患者（手术及非手术）与对照组功能性运动质量的视频评估：一项评估者盲法观察性研究"
-        },
         {
           "source": "PubMed",
           "journal": "Musculoskeletal science & practice",
@@ -380,14 +385,112 @@
           "journal": "Physiotherapy",
           "title": "Physiatry-physiotherapy interdisciplinary project (PHY 2 ): Service evaluation of a new caregiving model for musculoskeletal pain by advanced practice physiotherapists in the physiatry department.",
           "titleZh": "物理治疗师高级实践协作护理模式在骨科门诊中的服务评估"
+        },
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "Known-Groups Validity of Standardized Rehabilitation Intervention Categories Across Disease and Functional Status in Inpatient Care",
+          "titleZh": "住院护理中标准化康复干预类别跨疾病与功能状态的已知组效度研究"
         }
       ],
-      "heat": 1.81,
-      "themeZh": "非特异性疼痛的物理治疗与生物心理社会模式",
-      "themeEn": "Physiotherapy for non-specific pain biopsychosocial"
+      "heat": 1.42,
+      "themeZh": "肌肉骨骼康复模式与服务评估创新",
+      "themeEn": "Musculoskeletal Care Models and Service Evaluation"
     }
   ],
   "items": [
+    {
+      "id": "news-1796442095944-0",
+      "title": "Self-guided home-based rehabilitation for upper limb motor recovery in people with stroke.",
+      "summary": "This study evaluates self-guided home-based rehabilitation for upper limb motor recovery in patients following stroke.",
+      "category": "neurological",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136374/",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "firstSeen": "2026-12-05T03:41:35.944Z",
+      "curatedScore": 68,
+      "curatedReason": "别对自助居家方案抱太大期望。这只是一项观察研究，在缺乏具体疗效数据支撑前，别擅自减少门诊监督，老老实实盯着患者的动作质量才是正事。",
+      "titleZh": "中风患者上肢运动恢复的自主居家康复方案",
+      "summaryZh": "本研究评估了中风后患者进行上肢运动恢复的自主居家康复方案。",
+      "curatedReasonEn": "Don't pin too much hope on self-guided home protocols yet. As an observational study lacking hard efficacy data, keep supervised clinic sessions in place and don't drop in-person oversight.",
+      "limitation": "摘要未提供详细的干预时长与随访结局。",
+      "limitationEn": "The abstract lacks detailed intervention duration and follow-up outcomes.",
+      "tags": [
+        "research",
+        "stroke"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Disability and rehabilitation"
+    },
+    {
+      "id": "news-1796442095946-17",
+      "title": "Post-Acute Care Transitions Among Older Adults with Traumatic Brain Injury Receiving Fee-for-Service Medicare",
+      "summary": "This study describes post-acute care transitions within 90 days following index hospitalization for traumatic brain injury in older adults and identifies associated factors.",
+      "category": "neurological",
+      "source": "Archives of PM&R",
+      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01027-0/fulltext?rss=yes",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "firstSeen": "2026-12-05T03:41:35.946Z",
+      "curatedScore": 68,
+      "curatedReason": "这项研究描述了老年创伤性脑损伤患者在医疗保险下的90天急性期后护理转换路径，有助于了解患者出院去向的分布，但属于回顾性描述，不直接改变院内康复计划。",
+      "titleZh": "老年创伤性脑损伤患者医疗保险急性期后护理转换研究",
+      "summaryZh": "本研究描述了老年创伤性脑损伤患者住院后90天内的急性期后护理转换情况并识别相关影响因素。",
+      "curatedReasonEn": "This study describes post-acute care transitions within 90 days for older adults with traumatic brain injury under Medicare, outlining discharge disposition patterns without altering acute inpatient rehabilitation protocols.",
+      "limitation": "基于特定医疗保险数据库的回顾性分析，外推性受限。",
+      "limitationEn": "Retrospective analysis based on a specific Medicare database with limited generalizability.",
+      "tags": [
+        "research",
+        "brain-injury"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Archives of Physical Medicine and Rehabilitation"
+    },
+    {
+      "id": "news-1796442095946-18",
+      "title": "Known-Groups Validity of Standardized Rehabilitation Intervention Categories Across Disease and Functional Status in Inpatient Care",
+      "summary": "This study examines whether standardized rehabilitation intervention categories can distinguish clinically expected differences in delivered rehabilitation content across disease groups and functional status in inpatient care.",
+      "category": "practice",
+      "source": "Archives of PM&R",
+      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01021-X/fulltext?rss=yes",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "firstSeen": "2026-12-05T03:41:35.946Z",
+      "curatedScore": 68,
+      "curatedReason": "标准化干预分类只能粗略反映资源分配，别指望它能指导你的具体手法。由于证据级别局限于观察层面，你的临床决策依然得靠功能评估，而不是这些大而化之的分类标签。",
+      "titleZh": "住院护理中标准化康复干预类别跨疾病与功能状态的已知组效度研究",
+      "summaryZh": "本研究探讨了标准化康复干预类别在住院护理中是否能区分不同疾病与功能状态下交付的康复内容差异。",
+      "curatedReasonEn": "Standardized intervention categories only broadly reflect resource allocation, so don't expect them to guide your hands-on techniques. Your clinical decisions must still rely on functional assessments, not these broad classification labels.",
+      "limitation": "侧重于分类标准的效度检验，未直接评估患者的长期功能疗效。",
+      "limitationEn": "Focuses on the validity testing of classification standards without directly assessing long-term functional efficacy.",
+      "tags": [
+        "research",
+        "workforce"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Archives of Physical Medicine and Rehabilitation"
+    },
+    {
+      "id": "news-1795231041058-7",
+      "title": "Response to letter to the editor regarding 'barriers and facilitators of decision-making in home-based rehabilitation exercise among older adults following total knee arthroplasty: A qualitative study'.",
+      "summary": "This response discusses barriers and facilitators of decision-making in home-based rehabilitation exercise among older adults following total knee arthroplasty.",
+      "category": "geriatric",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43061950/",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "firstSeen": "2026-11-21T03:17:21.058Z",
+      "curatedScore": 65,
+      "curatedReason": "文章围绕全膝关节置换术后老年人居家康复锻炼决策障碍的质性研究展开回应，可了解患者依从性背后的真实顾虑，但属于质性讨论，不直接指导术后运动处方。",
+      "titleZh": "全膝关节置换术后老年人居家康复锻炼决策障碍质性研究的回应",
+      "summaryZh": "本文针对全膝关节置换术后老年人居家康复锻炼决策障碍的质性研究进行了学术回应。",
+      "curatedReasonEn": "This response addresses qualitative findings on barriers to home exercise following total knee arthroplasty, highlighting patient adherence concerns without directly altering post-op exercise prescriptions.",
+      "limitation": "质性研究设计，缺乏定量功能结局。",
+      "limitationEn": "Qualitative study design lacking quantitative functional outcomes.",
+      "tags": [
+        "research",
+        "knee"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Clinical rehabilitation"
+    },
     {
       "id": "news-1796419950421-28",
       "title": "Effects of exercise on muscle strength, mass, and function in sarcopenia: a systematic review and meta-analysis",
@@ -878,29 +981,6 @@
       "journal": "Physiotherapy"
     },
     {
-      "id": "news-1795231041058-9",
-      "title": "Effect of the timing and setting of pulmonary rehabilitation on functional recovery after lung cancer surgery: A systematic review and meta-analysis.",
-      "summary": "A systematic review and meta-analysis found that late-phase pulmonary rehabilitation significantly improved 6MWD (mean difference = 68.86 m, 95% CI 53.46-84.26) and peak oxygen uptake after lung cancer surgery, while early in-hospital rehabilitation did not significantly reduce complications or hospital stay.",
-      "category": "cardiopulmonary",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43061927/",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "firstSeen": "2026-11-21T03:17:21.058Z",
-      "curatedScore": 85,
-      "curatedReason": "肺癌术后晚期肺康复能显著改善运动耐量和肺功能，而早期住院内康复未显示明确的短期效益。在临床安排中，应当将康复重点放在术后出院后的晚期肺康复阶段。",
-      "titleZh": "肺康复的时机和设定对肺癌手术后功能恢复影响的系统评价与Meta分析",
-      "summaryZh": "一项系统评价与Meta分析发现，肺癌术后晚期肺康复显著改善了6分钟步行距离（均数差=68.86米，95% CI 53.46-84.26）和峰值摄氧量，而早期住院内康复未显示出明确的短期效益。",
-      "curatedReasonEn": "Late-phase pulmonary rehabilitation significantly improved 6-minute walk distance (mean difference = 68.86 m, 95% CI 53.46-84.26) and peak oxygen uptake after lung cancer surgery, whereas early in-hospital rehabilitation showed no significant short-term benefits. Prioritize outpatient or late-phase structured pulmonary rehabilitation over early in-hospital interventions.",
-      "limitation": "纳入的RCT样本量普遍较小且异质性较高。",
-      "limitationEn": "Included RCTs had relatively small sample sizes and notable heterogeneity.",
-      "tags": [
-        "research",
-        "cardiopulmonary"
-      ],
-      "studyDesign": "系统综述",
-      "journal": "Clinical rehabilitation"
-    },
-    {
       "id": "news-1795617454424-10",
       "title": "Improvement in functional movement, landing mechanics, and dynamic balance following TRX training in physically active athletes after ACL reconstruction: a randomized controlled trial.",
       "summary": "A parallel-group randomized controlled trial of male athletes following ACL reconstruction demonstrated that a six-week TRX suspension training program resulted in significantly greater improvements in dynamic balance, FMS scores (F = 251.994, p < 0.001), and landing mechanics compared with traditional rehabilitation.",
@@ -1275,30 +1355,6 @@
       ],
       "studyDesign": "系统综述",
       "journal": "Sports Medicine - Open"
-    },
-    {
-      "id": "news-1795211584938-7",
-      "title": "Manual techniques for headache: who delivers what and where? A systematic review of randomized controlled trials with a practice-mapping analysis.",
-      "summary": "A systematic review of 35 RCTs found manual techniques for headache were most often applied to tension-type (40%) and cervicogenic (29%) headaches, with high-velocity, low-amplitude spinal manipulation being predominant (60%). Practice-mapping showed no significant association between technique and headache type (p = 0.453), but strong associations with professional background (Cramér's V = 0.54, p = 0.044), departmental setting (V = 0.77, p = 0.0012), and geographic localization (V = 0.853, p < 0.001).",
-      "category": "manual-modality",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43062012/",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "firstSeen": "2026-11-20T21:53:04.938Z",
-      "curatedScore": 75,
-      "curatedReason": "这篇系统综述揭示了手法治疗头痛的实践模式，强调了临床实践与现有证据之间脱节的问题。了解这些模式有助于你反思自己的手法应用是否基于诊断驱动的标准化协议，而不是训练背景或地域传统。",
-      "titleZh": "头痛的手法技术：谁在何处提供何种治疗？一项包含实践图谱分析的随机对照试验系统综述",
-      "summaryZh": "一项包含 35 项随机对照试验的系统综述发现，手法技术主要应用于紧张性头痛（40%）和颈源性头痛（29%），其中高速低幅脊柱关节松动术占比最高（60%）。实践图谱分析显示，手法技术与头痛类型无显著关联（p = 0.453），但与专业背景（Cramér's V = 0.54, p = 0.044）、科室设置（V = 0.77, p = 0.0012）和地理位置（V = 0.853, p < 0.001）显著相关。",
-      "curatedReasonEn": "This systematic review reveals patterns in manual therapy for headache, highlighting a disconnect between clinical practice and existing evidence. Understanding these patterns helps you reflect on whether your manual therapy applications are based on diagnosis-driven standardized protocols rather than training background or regional traditions.",
-      "limitation": "该综述排除了非随机对照试验，可能未能完全反映临床实践中的手法技术应用情况。",
-      "limitationEn": "The review excluded non-randomized controlled trials, which may not fully reflect the application of manual techniques in clinical practice.",
-      "tags": [
-        "research",
-        "spine",
-        "headache"
-      ],
-      "studyDesign": "系统综述",
-      "journal": "The Journal of manual & manipulative therapy"
     },
     {
       "id": "news-1795580654808-24",
@@ -2110,50 +2166,6 @@
       "studyDesign": "RCT",
       "journal": "NeuroRehabilitation",
       "tech": true
-    },
-    {
-      "id": "news-1795819594114-12",
-      "title": "[Correspondence] Urgent Medicaid exceptions for refugees in the USA",
-      "summary": "US Public Law 119-21, effective October 1, 2026, removes refugee status as an independent basis for Medicaid coverage, threatening to interrupt essential medical treatment and rehabilitation for refugees with disabilities and chronic illnesses.",
-      "category": "practice",
-      "source": "The Lancet",
-      "sourceUrl": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02161-6/fulltext?rss=yes",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "firstSeen": "2026-11-27T22:46:34.114Z",
-      "curatedScore": 75,
-      "curatedReason": "自 2026 年 1 日起，美国实施的公共法案 119-21 取消了难民身份作为 Medicaid 覆盖的独立依据，这直接影响了美国境内难民患者的康复服务可及性。你应留意患者的医保状态，及时调整转诊和治疗方案，避免服务中断。",
-      "titleZh": "美国紧急 Medicaid 豁免对难民的影响",
-      "summaryZh": "美国公共法案 119-21 已于 2026 年 1 日生效，取消了难民身份作为 Medicaid 覆盖的独立依据，这可能导致残疾和慢性病难民的必要医疗和康复治疗中断。",
-      "curatedReasonEn": "Effective October 1, 2026, US Public Law 119-21 removes refugee status as an independent basis for Medicaid coverage, directly impacting access to rehabilitation services for refugee patients in the US. You should be aware of patients' insurance status and adjust referral and treatment plans promptly to avoid service disruptions.",
-      "tags": [
-        "policy",
-        "reimbursement",
-        "regulation"
-      ],
-      "journal": "The Lancet"
-    },
-    {
-      "id": "news-1795787994726-0",
-      "title": "Video-based assessment of functional movement quality in female adults with surgical and non-surgical scoliosis and controls: a rater-blinded observational study.",
-      "summary": "An observational study with 30 female adults found that long spinal fusion for scoliosis may have minimal measurable effect on some movement tasks, but could be associated with greater deviation scores in others, with task-specific deficits potentially appearing at later follow-up (exploratory n=4 at 2 years).",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43099509/",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "firstSeen": "2026-11-27T13:59:54.726Z",
-      "curatedScore": 75,
-      "curatedReason": "这项观察性研究提示，长节段脊柱融合术对某些运动任务的影响可能要到术后更长时间才会显现。在与患者讨论手术利弊时，这能帮你从功能角度更好地权衡。",
-      "titleZh": "女性成人脊柱侧凸患者（手术及非手术）与对照组功能性运动质量的视频评估：一项评估者盲法观察性研究",
-      "summaryZh": "一项对30名女性成人进行的观察性研究发现，脊柱侧凸长节段融合术对部分运动任务的影响可能不明显，但在其他任务中可能导致更大的偏离分数，且特定任务的功能缺陷可能在后期随访（2年时探索性n=4）才显现。",
-      "curatedReasonEn": "This observational study suggests that the impact of long spinal fusion on some movement tasks may only become apparent at later follow-ups. This helps you to better weigh functional trade-offs when discussing surgical pros and cons with patients.",
-      "limitation": "研究样本量较小（n=30），且术后2年随访仅包含探索性n=4的数据，结果外推性有限。",
-      "limitationEn": "The study has a small sample size (n=30), and the 2-year post-surgical follow-up included an exploratory n=4, limiting the generalizability of the findings.",
-      "tags": [
-        "research",
-        "spine"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "BMC musculoskeletal disorders"
     }
   ]
 }
