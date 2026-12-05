@@ -102,9 +102,12 @@ for (const id of ids) {
   if (!/viewBox="/.test(svg)) badFiles.push(`${id}: no viewBox to replace`);
   if (!(Array.isArray(m.ink) && m.ink.length === 4 && m.ink.every(Number.isFinite) && m.ink[2] > 0 && m.ink[3] > 0)) badFiles.push(`${id}: bad ink box in motifs.json`);
   if (!m.use || !m.use.trim()) badFiles.push(`${id}: empty "use" (the LLM picks from it)`);
+  if (m.focusY != null && !(m.focusY >= 0 && m.focusY <= 1)) badFiles.push(`${id}: focusY ${m.focusY} outside 0..1`);
+  if (m.wide != null && (m.wide !== true || !m.fullFrame)) badFiles.push(`${id}: wide must be true and only on fullFrame motifs`);
   // 2026-12-05: tall thin drawings (full-length standing figures, a lone spine) never sat well in
   // any layout. New art is either a full-frame close-up (fullFrame: ink = whole canvas) or roughly square.
-  if (m.fullFrame && !(m.ink[0] === 0 && m.ink[1] === 0 && m.ink[2] === m.ink[3])) badFiles.push(`${id}: fullFrame but ink is not the whole square canvas`);
+  const vb = ((svg.match(/viewBox="([^"]*)"/) || [])[1] || '').split(/[\s,]+/).map(Number);
+  if (m.fullFrame && !(m.ink.join(' ') === vb.join(' ') && m.ink[2] === m.ink[3])) badFiles.push(`${id}: fullFrame but ink [${m.ink}] is not the file's square viewBox [${vb}]`);
   if (!m.fullFrame && m.ink[2] / m.ink[3] < 0.65) badFiles.push(`${id}: ink aspect ${(m.ink[2] / m.ink[3]).toFixed(2)} < 0.65 — redraw as a full-frame close-up`);
 }
 ok(badFiles.length === 0, `every motif file exists, is single-colour #FFFFFF, and has a usable viewBox${badFiles.length ? ':\n      ' + badFiles.join('\n      ') : ''}`);

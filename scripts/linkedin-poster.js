@@ -34,7 +34,8 @@
  * Full-frame drawings (motifs.json fullFrame, 2026-12-05 close-ups that fill
  * their square and are cut on every side) instead run off the TOP and RIGHT
  * edges of the slide, with their left and bottom cuts faded into the pigment —
- * a poster-style bleed with no hard edge inside the slide. The header is drawn
+ * a poster-style bleed with no hard edge inside the slide. Motifs marked `wide`
+ * (centred subjects) span the full width instead. The header is drawn
  * after the art so it stays on top. Slide 01 keeps the full ALSO TODAY list (she chose not to
  * compress it), so its illustration is smaller. The big index-number watermark
  * of the original handoff is gone — the illustration replaced it.
@@ -309,6 +310,19 @@ function artHang(p, cat, { plateH, copyH, maxH, area }) {
 // Full-frame close-ups: a square anchored to the slide's top-right corner. Its top
 // and right cuts coincide with the slide edges; the left and bottom ones fade out.
 // The opaque part (top ~68%) is kept above the copy block.
+// Where to cut a W×W drawing shown in a band bandH tall: put its focus point ~42% down the
+// band, never leaving a gap above or below the drawing.
+const cropTop = (m, bandH) => Math.round(Math.min(0, Math.max(bandH - W, bandH * 0.42 - (m.focusY ?? 0.35) * W)));
+// motifs.json `wide`: centred subjects (hand, brain, two faces) lost their left half in the
+// top-right square, so they span the full slide width instead, both ends faded, cropped around focusY.
+function artWide(p, cat, { plateH, copyH }) {
+  const id = motifIdFor(p);
+  const TOP = 70;
+  const bandH = Math.round(Math.max(360, Math.min(W, plateH - copyH + 60 - TOP)));
+  return h('div', { position: 'absolute', top: TOP, left: 0, width: W, height: bandH, display: 'flex', overflow: 'hidden',
+      maskImage: 'linear-gradient(to bottom, transparent 0%, black 12%, black 70%, transparent 100%)' },
+    motifImg(id, cat.tint, W, W, { position: 'absolute', top: cropTop(loadMotifs().motifs[id], bandH), left: 0 }));
+}
 function artBleed(p, cat, { plateH, copyH }) {
   const id = motifIdFor(p);
   const side = Math.round(Math.max(300, Math.min(plateH * 0.66, W * 0.78, (plateH - copyH - 20) / 0.72)));
@@ -317,7 +331,10 @@ function artBleed(p, cat, { plateH, copyH }) {
     h('div', { display: 'flex', width: side, height: side, maskImage: 'linear-gradient(to top, transparent 0%, black 32%)' },
       motifImg(id, cat.tint, side, side)));
 }
-const artFor = (p, cat, fit) => (loadMotifs().motifs[motifIdFor(p)].fullFrame ? artBleed(p, cat, fit) : artHang(p, cat, fit));
+const artFor = (p, cat, fit) => {
+  const m = loadMotifs().motifs[motifIdFor(p)];
+  return m.wide ? artWide(p, cat, fit) : m.fullFrame ? artBleed(p, cat, fit) : artHang(p, cat, fit);
+};
 const claimTxt = (s, size) => txt({ fontFamily: SERIF, fontWeight: 600, fontSize: size, lineHeight: 1.1, letterSpacing: em(size, -0.02), color: '#fff', textWrap: 'balance', flexShrink: 0 }, s);
 const contextTxt = (s, size, cat, extra = {}) => txt({ fontFamily: SERIF, fontStyle: 'italic', fontWeight: 400, fontSize: size, lineHeight: 1.42, color: cat.tint, maxWidth: 900, flexShrink: 0, ...extra }, s);
 
