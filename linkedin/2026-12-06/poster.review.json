@@ -1,0 +1,38 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-05T21:31:56.090Z",
+  "provider": "gemini",
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>`, then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Effectiveness of Office-Based Vergence/Accommodative Therapy with Movement for Accommodative Dysfunction in Concussion-Related Convergence Insufficiency: CONCUSS Randomized Clinical Trial - BJSM blog - social media's leading SEM voice",
+      "url": "https://blogs.bmj.com/bjsm/2026/12/01/effectiveness-of-office-based-vergence-accommodative-therapy-with-movement-for-accommodative-dysfunction-in-concussion-related-convergence-insufficiency-concuss-randomized-clinical-trial/",
+      "motif": "brain"
+    },
+    {
+      "slide": 2,
+      "title": "Spectral analysis of sensory system contributions to postural control in children with Charcot-Marie-Tooth disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138901/",
+      "motif": "child"
+    },
+    {
+      "slide": 3,
+      "title": "Development and implementation of an individually tailored strengthening programme, including progressive resistance exercises and advice, compared to usual care for ambulant adolescents with spastic cerebral palsy: the ROBUST trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138747/",
+      "motif": "app"
+    },
+    {
+      "slide": 4,
+      "title": "Self-guided home-based rehabilitation for upper limb motor recovery in people with stroke.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136374/",
+      "motif": "hand"
+    },
+    {
+      "slide": 5,
+      "title": "Post-Acute Care Transitions Among Older Adults with Traumatic Brain Injury Receiving Fee-for-Service Medicare",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01027-0/fulltext?rss=yes",
+      "motif": "cane"
+    }
+  ]
+}

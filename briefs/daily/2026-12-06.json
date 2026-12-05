@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-05T21:31:54.116Z",
+ "windowHours": 50,
+ "windowStart": "2026-12-04T21:33:56.339Z",
+ "windowEnd": "2026-12-05T21:31:53.051Z",
+ "lead": {
+  "titleZh": "脑震荡眼动训练RCT公布，神经康复证据更新",
+  "titleEn": "RCT on Concussion Eye Movement Therapy Published with Neurorehab Updates",
+  "paragraphZh": "今日共监测到7条临床进展，覆盖3个亚专科与4个信源。其中分值最高的是一项关于脑震荡相关集合不足伴调节功能障碍门诊眼动训练疗效的RCT，评分为92分，建议优先关注。",
+  "paragraphEn": "Today's briefing covers 7 clinical updates across 3 specialties and 4 sources. The highest-scoring entry is an RCT evaluating office-based vergence and accommodative therapy for concussion-related convergence insufficiency, scoring 92 and warranting priority attention."
+ },
+ "stats": {
+  "events": 7,
+  "specialties": 3,
+  "multiSource": 0,
+  "sources": 4,
+  "topScore": 92
+ },
+ "sections": [
+  {
+   "category": "neurological",
+   "label": "神经康复",
+   "items": [
+    {
+     "id": "news-1796506311597-23",
+     "title": "Effectiveness of Office-Based Vergence/Accommodative Therapy with Movement for Accommodative Dysfunction in Concussion-Related Convergence Insufficiency: CONCUSS Randomized Clinical Trial - BJSM blog - social media's leading SEM voice",
+     "summary": "The CONCUSS randomized clinical trial of patients aged 11–25 with concussion-related convergence insufficiency and accommodative dysfunction showed that 12 sessions of immediate office-based vergence/accommodative therapy resolved 86% of accommodative insufficiency compared to 28% with watchful waiting over 6 weeks.",
+     "category": "neurological",
+     "source": "BJSM",
+     "sourceUrl": "https://blogs.bmj.com/bjsm/2026/12/01/effectiveness-of-office-based-vergence-accommodative-therapy-with-movement-for-accommodative-dysfunction-in-concussion-related-convergence-insufficiency-concuss-randomized-clinical-trial/",
+     "publishedAt": "2026-12-01T00:00:00.000Z",
+     "firstSeen": "2026-12-05T21:31:51.597Z",
+     "curatedScore": 92,
+     "curatedReason": "脑震荡后持续的调节功能障碍不是时间能自动解决的，门诊眼动训练能在6周内将治愈率从28%拉高到86%。面对脑震荡后持续视力模糊的患者，别盲目建议静养，直接启动结构化的眼动康复治疗。",
+     "titleZh": "CONCUSS 随机临床试验：针对脑震荡相关集合不足伴调节功能障碍的门诊眼动训练疗效",
+     "summaryZh": "针对11至25岁脑震荡伴集合不足及调节功能障碍患者的CONCUSS随机临床试验显示，进行12次门诊眼动/调节训练使调节不足的缓解率达到86%，显著优于等待观察组的28%。",
+     "curatedReasonEn": "Persisting accommodative dysfunction following concussion is highly treatable rather than self-resolving, with targeted office-based therapy achieving an 86% resolution rate compared to 28% with watchful waiting. Screen for near-point and accommodation deficits in post-concussion patients and refer for active vision therapy immediately.",
+     "limitation": "试验人群集中在11-25岁年龄段，外推至全年龄段需谨慎。",
+     "limitationEn": "Study population restricted to individuals aged 11–25 years, limiting direct generalizability to older adult populations.",
+     "tags": [
+      "research",
+      "vestibular"
+     ],
+     "studyDesign": "RCT",
+     "journal": "British Journal of Sports Medicine"
+    },
+    {
+     "id": "news-1796477382640-1",
+     "title": "Spectral analysis of sensory system contributions to postural control in children with Charcot-Marie-Tooth disease.",
+     "summary": "A stabilometric analysis of 56 children (typically developing vs. Charcot-Marie-Tooth disease) showed that CMT children exhibited greater postural sway area and mean velocity, indicating impaired sensory integration during quiet standing.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138901/",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "firstSeen": "2026-12-05T13:29:42.640Z",
+     "curatedScore": 75,
+     "curatedReason": "这项针对 56 名儿童的稳定度分析发现，Charcot-Marie-Tooth 病患儿在安静站立时表现出更大的姿势不稳及频率依赖性适应。在为 CMT 儿童制定平衡与下肢康复方案时，应特别针对其感觉整合受损与低视觉条件下的姿势控制缺陷进行训练。",
+     "titleZh": "Charcot-Marie-Tooth病患儿感觉系统对姿势控制贡献的频谱分析",
+     "summaryZh": "一项对 56 名儿童（发育正常组与 Charcot-Marie-Tooth 病组）的稳定测定分析显示，CMT 患儿表现出更大的姿势摇晃面积和平均速度，提示其在安静站立时存在感觉整合受损。",
+     "curatedReasonEn": "This stabilometric analysis of 56 children reveals greater postural instability and frequency-dependent adaptations in quiet standing among children with Charcot-Marie-Tooth disease. Incorporate targeted sensory integration and dual-condition balance challenges into pediatric rehabilitation for CMT.",
+     "limitation": "研究为静态站立下的横断面评估，未探讨动态运动或长期平衡训练的干预效果。",
+     "limitationEn": "Cross-sectional design limited to quiet standing stabilometry without dynamic functional movement measures.",
+     "tags": [
+      "research",
+      "neurological"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Gait & posture"
+    },
+    {
+     "id": "news-1796442095944-0",
+     "title": "Self-guided home-based rehabilitation for upper limb motor recovery in people with stroke.",
+     "summary": "This study evaluates self-guided home-based rehabilitation for upper limb motor recovery in patients following stroke.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43136374/",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "firstSeen": "2026-12-05T03:41:35.944Z",
+     "curatedScore": 68,
+     "curatedReason": "别对自助居家方案抱太大期望。这只是一项观察研究，在缺乏具体疗效数据支撑前，别擅自减少门诊监督，老老实实盯着患者的动作质量才是正事。",
+     "titleZh": "中风患者上肢运动恢复的自主居家康复方案",
+     "summaryZh": "本研究评估了中风后患者进行上肢运动恢复的自主居家康复方案。",
+     "curatedReasonEn": "Don't pin too much hope on self-guided home protocols yet. As an observational study lacking hard efficacy data, keep supervised clinic sessions in place and don't drop in-person oversight.",
+     "limitation": "摘要未提供详细的干预时长与随访结局。",
+     "limitationEn": "The abstract lacks detailed intervention duration and follow-up outcomes.",
+     "tags": [
+      "research",
+      "stroke"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Disability and rehabilitation"
+    },
+    {
+     "id": "news-1796442095946-17",
+     "title": "Post-Acute Care Transitions Among Older Adults with Traumatic Brain Injury Receiving Fee-for-Service Medicare",
+     "summary": "This study describes post-acute care transitions within 90 days following index hospitalization for traumatic brain injury in older adults and identifies associated factors.",
+     "category": "neurological",
+     "source": "Archives of PM&R",
+     "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01027-0/fulltext?rss=yes",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "firstSeen": "2026-12-05T03:41:35.946Z",
+     "curatedScore": 68,
+     "curatedReason": "这项研究描述了老年创伤性脑损伤患者在医疗保险下的90天急性期后护理转换路径，有助于了解患者出院去向的分布，但属于回顾性描述，不直接改变院内康复计划。",
+     "titleZh": "老年创伤性脑损伤患者医疗保险急性期后护理转换研究",
+     "summaryZh": "本研究描述了老年创伤性脑损伤患者住院后90天内的急性期后护理转换情况并识别相关影响因素。",
+     "curatedReasonEn": "This study describes post-acute care transitions within 90 days for older adults with traumatic brain injury under Medicare, outlining discharge disposition patterns without altering acute inpatient rehabilitation protocols.",
+     "limitation": "基于特定医疗保险数据库的回顾性分析，外推性受限。",
+     "limitationEn": "Retrospective analysis based on a specific Medicare database with limited generalizability.",
+     "tags": [
+      "research",
+      "brain-injury"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Archives of Physical Medicine and Rehabilitation"
+    }
+   ]
+  },
+  {
+   "category": "pediatric",
+   "label": "儿童康复",
+   "items": [
+    {
+     "id": "news-1796477382641-2",
+     "title": "Development and implementation of an individually tailored strengthening programme, including progressive resistance exercises and advice, compared to usual care for ambulant adolescents with spastic cerebral palsy: the ROBUST trial.",
+     "summary": "The ROBUST trial protocol outlines a multicentre randomised controlled trial investigating an individually tailored progressive resistance exercise and app-supported behavior change program compared to usual care in ambulant adolescents with spastic cerebral palsy.",
+     "category": "pediatric",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138747/",
+     "publishedAt": "2026-12-04T00:00:00.000Z",
+     "firstSeen": "2026-12-05T13:29:42.641Z",
+     "curatedScore": 75,
+     "curatedReason": "ROBUST 试验详细描述了一种针对痉挛型脑瘫青少年的个体化渐进式抗阻训练与行为改变综合干预方案的设计。在面对脑瘫青少年患者时，可参考该研究以数字应用和行为干预支撑长期抗阻训练依从性的设计思路。",
+     "titleZh": "痉挛型脑瘫步行青少年个体化渐进式抗阻训练与建议方案的开发及实施：ROBUST试验",
+     "summaryZh": "ROBUST 试验详细描述了一项多中心随机对照试验的设计，旨在评估针对步行痉挛型脑瘫青少年的个体化渐进式抗阻训练及依从性应用软件方案的临床效果，结果预计于 2027 年公布。",
+     "curatedReasonEn": "The ROBUST trial details the development of an individually tailored progressive resistance exercise and behavior-change intervention for adolescents with spastic cerebral palsy. Consider leveraging app-supported behavior change strategies to enhance long-term resistance training adherence in ambulant cerebral palsy management.",
+     "limitation": "本文为方案与干预开发描述，临床有效性结果需等待 2027 年正式发布。",
+     "limitationEn": "Describes intervention development and trial design rather than clinical efficacy outcomes, which are expected in 2027.",
+     "tags": [
+      "research",
+      "pediatric"
+     ],
+     "studyDesign": "综述",
+     "journal": "Physiotherapy"
+    }
+   ]
+  },
+  {
+   "category": "practice",
+   "label": "行业与执业",
+   "items": [
+    {
+     "id": "news-1796506311597-25",
+     "title": "First Stop: Physical Therapy",
+     "summary": "Outpatient practices are increasingly adopting PT-first clinical pathways, positioning physical therapists as the primary healthcare contact for acute musculoskeletal injuries such as acute knee sprains.",
+     "category": "practice",
+     "source": "APTA",
+     "sourceUrl": "https://www.apta.org/apta-magazine/archive/2026/12/01/first-stop-physical-therapy",
+     "publishedAt": "2026-12-01T00:00:00.000Z",
+     "firstSeen": "2026-12-05T21:31:51.597Z",
+     "curatedScore": 75,
+     "curatedReason": "门诊诊所正在加速推行“物理治疗师首诊”通道，将PT置于肌肉骨骼护理的最前沿以优化转诊路径。下次面对急性膝关节损伤患者时，建立并利用PT直接筛查与分诊机制能显著提升临床响应效率。",
+     "titleZh": "首站物理治疗：门诊诊所推行 PT 优先分诊路径",
+     "summaryZh": "美国及国际门诊诊所正积极构建“PT首诊”临床路径，将物理治疗师置于急性肌肉骨骼损伤筛查和早期干预的最前沿，优化患者整体就诊体验。",
+     "curatedReasonEn": "Outpatient clinics are successfully implementing PT-first pathways to position physical therapists at the vanguard of musculoskeletal triage and care. Establish direct-access screening models in your practice to streamline patient entry and early management.",
+     "tags": [
+      "news",
+      "reimbursement"
+     ]
+    },
+    {
+     "id": "news-1796442095946-18",
+     "title": "Known-Groups Validity of Standardized Rehabilitation Intervention Categories Across Disease and Functional Status in Inpatient Care",
+     "summary": "This study examines whether standardized rehabilitation intervention categories can distinguish clinically expected differences in delivered rehabilitation content across disease groups and functional status in inpatient care.",
+     "category": "practice",
+     "source": "Archives of PM&R",
+     "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01021-X/fulltext?rss=yes",
+     "publishedAt": "2026-12-03T00:00:00.000Z",
+     "firstSeen": "2026-12-05T03:41:35.946Z",
+     "curatedScore": 68,
+     "curatedReason": "标准化干预分类只能粗略反映资源分配，别指望它能指导你的具体手法。由于证据级别局限于观察层面，你的临床决策依然得靠功能评估，而不是这些大而化之的分类标签。",
+     "titleZh": "住院护理中标准化康复干预类别跨疾病与功能状态的已知组效度研究",
+     "summaryZh": "本研究探讨了标准化康复干预类别在住院护理中是否能区分不同疾病与功能状态下交付的康复内容差异。",
+     "curatedReasonEn": "Standardized intervention categories only broadly reflect resource allocation, so don't expect them to guide your hands-on techniques. Your clinical decisions must still rely on functional assessments, not these broad classification labels.",
+     "limitation": "侧重于分类标准的效度检验，未直接评估患者的长期功能疗效。",
+     "limitationEn": "Focuses on the validity testing of classification standards without directly assessing long-term functional efficacy.",
+     "tags": [
+      "research",
+      "workforce"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Archives of Physical Medicine and Rehabilitation"
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}
