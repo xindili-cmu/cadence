@@ -1,378 +1,389 @@
 {
- "_about": "Poster illustrations (single-colour #FFFFFF vectors, recoloured at render time). id = what poster.day.json stores in `motif`; `use` is shown to the LLM that picks one per paper; viewBox is the ink bounding square (whitespace trimmed so every motif renders at the same visual size). Source: Cadence-Evidence-Illustrations (01-30) + Additions (31-34), 2026-12-04. Checked by linkedin-poster.test.js P6.",
+ "_about": "Poster illustrations (single-colour #FFFFFF vectors, recoloured at render time). id = what poster.day.json stores in `motif`; `use` is shown to the LLM that picks one per paper; ink = [x, y, w, h] tight bounding box of the drawing in the SVG's own coordinates (the renderer crops to it and sizes every motif to the same ink area). Source: Cadence-Evidence-Illustrations (01-30) + Additions (31-34), 2026-12-04. Checked by linkedin-poster.test.js P6. fullFrame = 2026-12-05 close-up that fills its square canvas (cut on all sides); rendered as a top-right bleed with faded left/bottom edges.",
  "motifs": {
   "knee": {
    "file": "01-knee-joint.svg",
    "label": "knee joint",
    "use": "knee OA, ACL, meniscus, patellofemoral pain, knee replacement",
-   "viewBox": [
-    112.7,
-    112.7,
-    797.7,
-    797.7
-   ]
+   "ink": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "fullFrame": true
   },
   "spine": {
    "file": "02-scoliosis-spine.svg",
-   "label": "spine",
+   "label": "spine and rib cage (scoliosis curve)",
    "use": "low back pain, lumbar or thoracic spine, scoliosis, spinal brace, disc, spinal surgery",
-   "viewBox": [
-    112.1,
-    111.6,
-    798.7,
-    798.7
-   ]
+   "ink": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "fullFrame": true
   },
   "neck": {
    "file": "03-cervical-spine.svg",
    "label": "neck and cervical spine",
    "use": "neck pain, cervical spine, whiplash, cervical spinal cord injury",
-   "viewBox": [
-    112.1,
-    111.6,
-    799.8,
-    799.8
+   "ink": [
+    232,
+    127,
+    561,
+    770
    ]
   },
   "shoulder": {
    "file": "04-raised-shoulder.svg",
    "label": "shoulder and arm",
    "use": "rotator cuff, shoulder pain or instability, frozen shoulder, upper-arm strength",
-   "viewBox": [
-    112.7,
-    112.7,
-    797.7,
-    797.7
+   "ink": [
+    128,
+    137,
+    768,
+    750
    ]
   },
   "hand": {
    "file": "05-hand-and-wrist.svg",
    "label": "hand and wrist",
    "use": "hand, wrist or finger problems, grip, arm and hand function after stroke",
-   "viewBox": [
-    112.1,
-    112.6,
-    798.7,
-    798.7
+   "ink": [
+    254,
+    128,
+    516,
+    769
    ]
   },
   "pelvis": {
    "file": "06-pelvis-and-hips.svg",
    "label": "pelvis and hips",
    "use": "hip OA, hip replacement, hip fracture, pelvic floor, pelvic girdle pain",
-   "viewBox": [
-    111.6,
-    111.6,
-    799.8,
-    799.8
+   "ink": [
+    127,
+    149,
+    770,
+    726
    ]
   },
   "foot": {
    "file": "07-foot-and-ankle.svg",
    "label": "foot and ankle",
    "use": "ankle sprain, Achilles tendon, plantar heel pain, foot or ankle surgery",
-   "viewBox": [
-    111.6,
-    111.6,
-    799.8,
-    799.8
+   "ink": [
+    127,
+    140,
+    770,
+    744
    ]
   },
   "brain": {
    "file": "08-brain.svg",
    "label": "brain",
    "use": "stroke, Parkinson's, MS, brain injury, concussion, cognition, dementia",
-   "viewBox": [
-    112.6,
-    112.1,
-    798.7,
-    798.7
+   "ink": [
+    128,
+    181,
+    769,
+    662
    ]
   },
   "heart": {
    "file": "09-heart.svg",
    "label": "heart",
    "use": "cardiac rehab, heart failure, blood pressure, cardiovascular risk",
-   "viewBox": [
-    113.2,
-    112.7,
-    797.7,
-    797.7
-   ]
+   "ink": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "fullFrame": true
   },
   "lungs": {
    "file": "10-lungs.svg",
    "label": "lungs",
    "use": "pulmonary rehab, COPD, breathing, respiratory muscle training, aerobic capacity",
-   "viewBox": [
-    112.7,
-    112.7,
-    797.7,
-    797.7
+   "ink": [
+    136,
+    128,
+    752,
+    768
    ]
   },
   "swallow": {
    "file": "11-swallowing.svg",
    "label": "head and throat",
    "use": "dysphagia, swallowing, voice, head and neck cancer",
-   "viewBox": [
-    112.7,
-    112.7,
-    797.7,
-    797.7
+   "ink": [
+    228,
+    128,
+    568,
+    768
    ]
   },
   "runner": {
    "file": "12-runner-mid-stride.svg",
    "label": "runner",
    "use": "running, sprinting, endurance athletes, return to sport",
-   "viewBox": [
-    112.1,
-    112.6,
-    798.7,
-    798.7
+   "ink": [
+    192,
+    128,
+    640,
+    769
    ]
   },
   "walker": {
    "file": "13-walking-gait.svg",
-   "label": "walking",
+   "label": "legs mid-stride",
    "use": "gait, walking speed, walking training",
-   "viewBox": [
-    112.7,
-    112.7,
-    797.7,
-    797.7
-   ]
+   "ink": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "fullFrame": true
   },
   "balance": {
    "file": "14-single-leg-balance.svg",
    "label": "single-leg balance",
    "use": "balance, falls, postural control, proprioception",
-   "viewBox": [
-    112.7,
-    112.7,
-    797.7,
-    797.7
+   "ink": [
+    235,
+    128,
+    554,
+    768
    ]
   },
   "strength": {
    "file": "15-dumbbell-curl.svg",
-   "label": "strength training",
+   "label": "biceps curl",
    "use": "resistance or strength training, muscle strength, muscle mass",
-   "viewBox": [
-    112.2,
-    112.7,
-    797.7,
-    797.7
-   ]
+   "ink": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "fullFrame": true
   },
   "cycling": {
    "file": "16-cycling.svg",
    "label": "cycling",
    "use": "cycling, cycle ergometer, aerobic or interval exercise on a bike",
-   "viewBox": [
-    112.1,
-    112.6,
-    798.7,
-    798.7
+   "ink": [
+    139,
+    128,
+    746,
+    769
    ]
   },
   "ball": {
    "file": "17-soccer-ball.svg",
    "label": "football",
    "use": "soccer / association football only — not American football, rugby, basketball, handball or other sports",
-   "viewBox": [
-    112.7,
-    112.7,
-    797.7,
-    797.7
+   "ink": [
+    143,
+    128,
+    738,
+    768
    ]
   },
   "eeg": {
    "file": "18-eeg-cap.svg",
    "label": "EEG cap",
    "use": "EEG recording and brain-computer interfaces only (picture: EEG cap) — for TMS, tDCS or deep brain stimulation pick brain",
-   "viewBox": [
-    113.2,
-    112.7,
-    797.7,
-    797.7
+   "ink": [
+    183,
+    128,
+    659,
+    768
    ]
   },
   "vr": {
    "file": "19-vr-headset.svg",
    "label": "VR headset",
    "use": "virtual reality with a headset — not screen-based exergames or AR glasses",
-   "viewBox": [
-    112.7,
-    112.7,
-    797.7,
-    797.7
+   "ink": [
+    153,
+    128,
+    718,
+    768
    ]
   },
   "exoskeleton": {
    "file": "20-lower-limb-exoskeleton.svg",
    "label": "exoskeleton",
    "use": "lower-limb exoskeleton, robot-assisted walking or gait training — for arm robots pick armrobot",
-   "viewBox": [
-    113.2,
-    112.7,
-    797.7,
-    797.7
-   ]
+   "ink": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "fullFrame": true
   },
   "app": {
    "file": "21-rehab-app.svg",
    "label": "rehab app",
    "use": "smartphone apps, app-delivered or telehealth exercise programmes — not AI / machine-learning models or data analysis",
-   "viewBox": [
-    113.2,
-    112.7,
-    797.7,
-    797.7
-   ]
+   "ink": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "fullFrame": true
   },
   "wearable": {
    "file": "22-wrist-sensor.svg",
    "label": "wrist sensor",
    "use": "wearable sensors, activity tracking, accelerometers, monitoring",
-   "viewBox": [
-    112.1,
-    112.6,
-    798.7,
-    798.7
+   "ink": [
+    159,
+    128,
+    706,
+    769
    ]
   },
   "estim": {
    "file": "23-electrical-stimulation.svg",
    "label": "electrical stimulation",
    "use": "electrical stimulation with pads ON THE ARM OR HAND (NMES, TENS, FES; picture: forearm) — for leg or trunk stimulation pick that body region; for ear/vagus stimulation pick ear; never for brain stimulation",
-   "viewBox": [
-    111.6,
-    112.1,
-    798.7,
-    798.7
+   "ink": [
+    127,
+    182,
+    769,
+    660
    ]
   },
   "prosthesis": {
    "file": "24-transtibial-prosthesis.svg",
    "label": "prosthetic leg",
    "use": "below-knee (transtibial) amputation, leg prosthesis or socket — not above-knee or arm amputation",
-   "viewBox": [
-    112.1,
-    112.6,
-    798.7,
-    798.7
-   ]
+   "ink": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "fullFrame": true
   },
   "wheelchair": {
    "file": "25-wheelchair-user.svg",
    "label": "wheelchair user",
    "use": "adult wheelchair users, spinal cord injury — not children",
-   "viewBox": [
-    112.1,
-    112.6,
-    798.7,
-    798.7
+   "ink": [
+    208,
+    128,
+    608,
+    769
    ]
   },
   "manual": {
    "file": "26-manual-therapy.svg",
    "label": "manual therapy",
    "use": "hands-on manual therapy or massage of the back or trunk, or when no body region is named — for a named region (neck, knee, shoulder…) pick that region",
-   "viewBox": [
-    112.7,
-    113.2,
-    797.7,
-    797.7
+   "ink": [
+    128,
+    218,
+    768,
+    589
    ]
   },
   "needling": {
    "file": "27-dry-needling.svg",
    "label": "needling",
    "use": "dry needling, acupuncture",
-   "viewBox": [
-    112.7,
-    112.7,
-    797.7,
-    797.7
+   "ink": [
+    128,
+    261,
+    768,
+    502
    ]
   },
   "cane": {
    "file": "28-walking-with-a-cane.svg",
-   "label": "older adult with cane",
+   "label": "older adult with a cane",
    "use": "older adults, frailty, sarcopenia, ageing",
-   "viewBox": [
-    113.2,
-    112.7,
-    797.7,
-    797.7
-   ]
+   "ink": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "fullFrame": true
   },
   "child": {
    "file": "29-parent-and-child.svg",
    "label": "parent and child",
    "use": "children and adolescents, paediatrics, families — not infants",
-   "viewBox": [
-    112.1,
-    112.6,
-    798.7,
-    798.7
-   ]
+   "ink": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "fullFrame": true
   },
   "clinician": {
    "file": "30-clinical-assessment.svg",
-   "label": "clinician",
+   "label": "clinician with clipboard",
    "use": "clinical practice, workforce, clinician education or training, assessment tools, guidelines, surveys of clinicians",
-   "viewBox": [
-    112.1,
-    112.6,
-    798.7,
-    798.7
-   ]
+   "ink": [
+    0,
+    0,
+    1024,
+    1024
+   ],
+   "fullFrame": true
   },
   "talk": {
    "file": "31-pain-education.svg",
    "label": "therapist and patient talking",
    "use": "patient education, pain neuroscience education, CBT or other psychological approaches, counselling, shared decision-making, fear or psychological readiness",
-   "viewBox": [
-    111.6,
-    111.6,
-    799.8,
-    799.8
+   "ink": [
+    127,
+    177,
+    770,
+    670
    ]
   },
   "ear": {
    "file": "32-vestibular-ear-profile.svg",
    "label": "head profile with inner ear",
    "use": "vestibular rehab, dizziness or vertigo, inner ear, ear (auricular) vagus nerve stimulation such as taVNS, hearing",
-   "viewBox": [
-    112.7,
-    112.7,
-    797.7,
-    797.7
+   "ink": [
+    197,
+    128,
+    630,
+    768
    ]
   },
   "aquatic": {
    "file": "33-aquatic-therapy.svg",
    "label": "pool exercise",
    "use": "aquatic or pool-based exercise, hydrotherapy",
-   "viewBox": [
-    112.1,
-    111.6,
-    798.7,
-    798.7
+   "ink": [
+    199,
+    127,
+    626,
+    769
    ]
   },
   "armrobot": {
    "file": "34-upper-limb-rehabilitation-robot.svg",
    "label": "upper-limb rehab robot",
    "use": "upper-limb rehabilitation robots, arm exoskeletons, robot-assisted arm training",
-   "viewBox": [
-    112.1,
-    112.6,
-    798.7,
-    798.7
+   "ink": [
+    130,
+    128,
+    764,
+    769
    ]
   }
  },

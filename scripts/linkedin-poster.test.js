@@ -100,8 +100,12 @@ for (const id of ids) {
   if (colours.size !== 1 || !colours.has('#FFFFFF')) badFiles.push(`${id}: colours ${[...colours].join(',') || 'none'} (must be #FFFFFF only)`);
   if (/<(image|text|script)\b|rgb\(|currentColor/i.test(svg)) badFiles.push(`${id}: contains raster/text/script or a non-hex colour`);
   if (!/viewBox="/.test(svg)) badFiles.push(`${id}: no viewBox to replace`);
-  if (!(Array.isArray(m.viewBox) && m.viewBox.length === 4 && m.viewBox.every(Number.isFinite) && m.viewBox[2] > 0)) badFiles.push(`${id}: bad viewBox in motifs.json`);
+  if (!(Array.isArray(m.ink) && m.ink.length === 4 && m.ink.every(Number.isFinite) && m.ink[2] > 0 && m.ink[3] > 0)) badFiles.push(`${id}: bad ink box in motifs.json`);
   if (!m.use || !m.use.trim()) badFiles.push(`${id}: empty "use" (the LLM picks from it)`);
+  // 2026-12-05: tall thin drawings (full-length standing figures, a lone spine) never sat well in
+  // any layout. New art is either a full-frame close-up (fullFrame: ink = whole canvas) or roughly square.
+  if (m.fullFrame && !(m.ink[0] === 0 && m.ink[1] === 0 && m.ink[2] === m.ink[3])) badFiles.push(`${id}: fullFrame but ink is not the whole square canvas`);
+  if (!m.fullFrame && m.ink[2] / m.ink[3] < 0.65) badFiles.push(`${id}: ink aspect ${(m.ink[2] / m.ink[3]).toFixed(2)} < 0.65 — redraw as a full-frame close-up`);
 }
 ok(badFiles.length === 0, `every motif file exists, is single-colour #FFFFFF, and has a usable viewBox${badFiles.length ? ':\n      ' + badFiles.join('\n      ') : ''}`);
 const noDefault = Object.keys(TAX).filter((c) => !MOT.motifs[MOT.categoryDefault[c]]);

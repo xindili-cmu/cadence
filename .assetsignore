@@ -70,3 +70,5 @@ b9354305fa782f55d9937bc0c8bb5ba6.png
 
 # 2026-10-09：策展原文本地缓存（全文）。.gitignore 也挡了，这里是第二道
 .cache-source-archive/
+# 2026-12-05: poster illustrations are only rendered in CI (linkedin-poster.js), never fetched by the site
+vendor/illustrations/

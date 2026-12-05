@@ -26,7 +26,16 @@
  * Layout "E" (2026-12-04, Cindy picked it from five layout explorations in
  * _design-review/poster-layouts-2026-12-04/): each slide's top half is an
  * unframed editorial illustration, the claim/context sit at the bottom of the
- * pigment plate. Slide 01 keeps the full ALSO TODAY list (she chose not to
+ * pigment plate. Placement revised 2026-12-05 ("右侧大图出血"): the drawing
+ * hangs from the header rule on the RIGHT, sized to the same ink area on every
+ * slide; wide drawings bleed off the right edge, narrow ones (people standing,
+ * a spine) sit on the margin instead of being cut in half. Its height is capped
+ * by an estimate of the copy block so it never runs into the headline.
+ * Full-frame drawings (motifs.json fullFrame, 2026-12-05 close-ups that fill
+ * their square and are cut on every side) instead run off the TOP and RIGHT
+ * edges of the slide, with their left and bottom cuts faded into the pigment —
+ * a poster-style bleed with no hard edge inside the slide. The header is drawn
+ * after the art so it stays on top. Slide 01 keeps the full ALSO TODAY list (she chose not to
  * compress it), so its illustration is smaller. The big index-number watermark
  * of the original handoff is gone — the illustration replaced it.
  * Illustrations: vendor/illustrations/poster/ — 30 single-colour vectors, picked
@@ -115,12 +124,15 @@ function motifIdFor(p) {
   return (p && M.motifs[p.motif]) ? p.motif : M.categoryDefault[p && p.categoryId];
 }
 const _svg = {};
-function motifImg(id, color, size, style = {}) {
+/** <img> of a motif cropped to its ink box, recoloured, at an explicit pixel size. */
+function motifImg(id, color, width, height, style = {}) {
   const m = loadMotifs().motifs[id];
   if (!m) throw new Error(`no illustration for motif "${id}" (vendor/illustrations/poster/motifs.json)`);
   if (!_svg[id]) _svg[id] = fs.readFileSync(path.join(ILLUS, m.file), 'utf8');
-  const svg = _svg[id].replace(/#FFFFFF/gi, color).replace(/viewBox="[^"]*"/, `viewBox="${m.viewBox.join(' ')}"`);
-  return { type: 'img', props: { src: 'data:image/svg+xml;base64,' + Buffer.from(svg).toString('base64'), width: size, height: size, style } };
+  const svg = _svg[id].replace(/#FFFFFF/gi, color)
+    .replace(/viewBox="[^"]*"/, `viewBox="${m.ink.join(' ')}"`)
+    .replace(/(<svg[^>]*?)\s(width|height)="[^"]*"/g, '$1').replace(/(<svg[^>]*?)\s(width|height)="[^"]*"/g, '$1');
+  return { type: 'img', props: { src: 'data:image/svg+xml;base64,' + Buffer.from(svg).toString('base64'), width, height, style } };
 }
 
 // WCAG relative-luminance contrast. The handoff verified its tints against
@@ -278,9 +290,34 @@ const hasSignal = (p, opts) => opts.showSignal && Number.isInteger(p.signal);
 // ── layout E: illustration up top, copy anchored to the bottom of the plate ──
 const plateStyle = { position: 'relative', flexGrow: 1, paddingTop: 64, paddingLeft: PAD_X, paddingRight: PAD_X, overflow: 'hidden', color: '#fff' };
 const rule = { paddingBottom: 26, borderBottom: '1px solid rgba(255,255,255,0.3)', flexShrink: 0 };
-// the illustration row takes whatever height the copy leaves; long copy shrinks it, never the text
-const artRow = (p, cat, size) => row({ flexGrow: 1, flexShrink: 1, minHeight: 0, justifyContent: 'center', alignItems: 'center', overflow: 'hidden' },
-  motifImg(motifIdFor(p), cat.tint, size));
+// The illustration hangs from the header rule on the right. Every motif gets the
+// same ink AREA (a 0.23-wide spine and a 1.5-wide needling drawing look equally
+// heavy), capped by the room the copy leaves. Satori can't measure text, so the
+// copy height is estimated from character counts — deliberately on the high side
+// (fewer chars per line than the real fit), which only ever makes the art smaller.
+const ART_TOP = 118, ART_GAP = 44;
+const lines = (s, perLine) => Math.max(1, Math.ceil(String(s || '').length / perLine));
+function artHang(p, cat, { plateH, copyH, maxH, area }) {
+  const id = motifIdFor(p);
+  const [, , w, h] = loadMotifs().motifs[id].ink;
+  let k = Math.sqrt(area / (w * h));
+  k = Math.min(k, Math.max(120, Math.min(maxH, plateH - copyH - ART_TOP - ART_GAP)) / h, (W * 0.78) / w);
+  const width = Math.round(w * k), height = Math.round(h * k);
+  const right = w / h >= 0.7 ? -Math.round(width * 0.12) : PAD_X;   // wide: bleed · narrow: sit on the margin
+  return motifImg(id, cat.tint, width, height, { position: 'absolute', top: ART_TOP, right });
+}
+// Full-frame close-ups: a square anchored to the slide's top-right corner. Its top
+// and right cuts coincide with the slide edges; the left and bottom ones fade out.
+// The opaque part (top ~68%) is kept above the copy block.
+function artBleed(p, cat, { plateH, copyH }) {
+  const id = motifIdFor(p);
+  const side = Math.round(Math.max(300, Math.min(plateH * 0.66, W * 0.78, (plateH - copyH - 20) / 0.72)));
+  return h('div', { position: 'absolute', top: 0, right: 0, width: side, height: side, display: 'flex',
+      maskImage: 'linear-gradient(to right, transparent 0%, black 30%)' },
+    h('div', { display: 'flex', width: side, height: side, maskImage: 'linear-gradient(to top, transparent 0%, black 32%)' },
+      motifImg(id, cat.tint, side, side)));
+}
+const artFor = (p, cat, fit) => (loadMotifs().motifs[motifIdFor(p)].fullFrame ? artBleed(p, cat, fit) : artHang(p, cat, fit));
 const claimTxt = (s, size) => txt({ fontFamily: SERIF, fontWeight: 600, fontSize: size, lineHeight: 1.1, letterSpacing: em(size, -0.02), color: '#fff', textWrap: 'balance', flexShrink: 0 }, s);
 const contextTxt = (s, size, cat, extra = {}) => txt({ fontFamily: SERIF, fontStyle: 'italic', fontWeight: 400, fontSize: size, lineHeight: 1.42, color: cat.tint, maxWidth: 900, flexShrink: 0, ...extra }, s);
 
@@ -290,11 +327,16 @@ function slideLead(day, TAX, opts) {
   const sup = day.supporting;
   const isLast = sup.length === 0;
   const plate = col(plateStyle,
+    artFor(p, cat, {
+      plateH: H - (isLast ? 140 : 160 + 46 * sup.length + (opts.showAlsoToday ? 34 : 0)),
+      copyH: 20 + 18 + lines(p.claim, 30) * (isLast ? 66 : 60) + 16 + lines(p.context, 88) * 30 + 20 + 24 + 40,
+      maxH: isLast ? 620 : 460, area: (isLast ? 600 * 600 : 440 * 440) * 0.72,
+    }),
     row({ alignItems: 'center', justifyContent: 'space-between', ...rule },
       row({ alignItems: 'center', gap: 16 }, mark(40, 35, true), wordmark(26, true)),
       txt(mono(400, 16, 0.16, cat.tint), day.date),
     ),
-    artRow(p, cat, isLast ? 470 : 300),
+    h('div', { display: 'flex', flexGrow: 1 }),
     row({ alignItems: 'baseline', flexShrink: 0 },
       eyebrow(cat),
       hasSignal(p, opts) ? txt(mono(500, 17, 0.14, cat.tint, { marginLeft: 'auto' }), signalText(p)) : null,
@@ -333,11 +375,16 @@ function slidePaper(p, pos, total, TAX, opts) {
   const cat = TAX[p.categoryId];
   const isLast = pos === total;
   const plate = col(plateStyle,
+    artFor(p, cat, {
+      plateH: H - (isLast ? 225 : 115),
+      copyH: lines(p.claim, 30) * 64 + 22 + lines(p.context, 84) * 33 + 26 + 25 + 48,
+      maxH: 760, area: 720 * 720 * 0.72,
+    }),
     row({ alignItems: 'baseline', justifyContent: 'space-between', ...rule },
       eyebrow(cat),
       txt(mono(400, 16, 0.16, cat.tint), `${String(pos).padStart(2, '0')} / ${String(total).padStart(2, '0')}`),
     ),
-    artRow(p, cat, 520),
+    h('div', { display: 'flex', flexGrow: 1 }),
     claimTxt(p.claim, 58),
     contextTxt(p.context, 23, cat, { marginTop: 22 }),
     row({ marginTop: 26, paddingBottom: 48, justifyContent: 'space-between', alignItems: 'baseline', flexShrink: 0 },
