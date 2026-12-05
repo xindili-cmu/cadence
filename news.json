@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-05T21:31:52.884Z",
+    "lastUpdated": "2026-12-05T21:56:56.293Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -128,9 +128,9 @@
           "titleZh": "法国国家级手球运动员闭链上肢稳定性测试（CKCUEST）参考值研究"
         }
       ],
-      "heat": 5.7,
-      "themeZh": "下肢关节损伤与ACL重建术后康复评估",
-      "themeEn": "Lower limb injury and ACLR rehabilitation assessment"
+      "heat": 5.67,
+      "themeZh": "膝关节术后步态与下肢康复干预",
+      "themeEn": "Gait and lower limb rehabilitation after knee surgery"
     },
     {
       "id": "news-1796506311597-23",
@@ -237,9 +237,9 @@
           "titleZh": "关于“使用基于ICF的LIMOS-Br识别慢性卒中患者严重依赖的活动和参与领域”编辑来信的回应"
         }
       ],
-      "heat": 4.15,
-      "themeZh": "神经康复中的虚拟现实与运动干预",
-      "themeEn": "Virtual reality and exercise in neurological rehabilitation"
+      "heat": 4.12,
+      "themeZh": "神经系统损伤的虚拟现实与运动康复",
+      "themeEn": "Virtual reality and motor rehabilitation in neurological disorders"
     },
     {
       "id": "news-1796419950421-28",
@@ -289,9 +289,46 @@
           "titleZh": "缺血预处理对运动后损伤生物标志物、迟发性肌肉酸痛和内皮功能的影响：系统综述和 Meta 分析"
         }
       ],
-      "heat": 2.59,
+      "heat": 2.58,
       "themeZh": "老年肌少症与抗阻训练的meta分析",
-      "themeEn": "Sarcopenia and resistance training meta-analyses"
+      "themeEn": "Meta-analysis of resistance training for geriatric sarcopenia"
+    },
+    {
+      "id": "news-1796382362818-1",
+      "title": "Limitations in the evidence on the use of ankle-foot orthoses (AFOs) following stroke: a systematic review.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43131131/",
+      "category": "neurological",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "sourceCount": 3,
+      "sources": [
+        "Topics in stroke rehabilitation",
+        "Archives of Physical Medicine and Rehabilitation",
+        "medRxiv"
+      ],
+      "tag": "stroke",
+      "kind": "theme",
+      "members": [
+        {
+          "source": "PubMed",
+          "journal": "Topics in stroke rehabilitation",
+          "title": "Limitations in the evidence on the use of ankle-foot orthoses (AFOs) following stroke: a systematic review.",
+          "titleZh": "卒中后使用踝足矫形器（AFOs）证据的局限性：一项系统综述"
+        },
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "Effects of Ankle-Foot Orthosis Use on Dual-Task Walking Performance and Prefrontal Cortical Activation in Individuals with Stroke",
+          "titleZh": "碳纤维踝足矫形器对卒中患者双任务步行表现及前额叶皮层激活的影响"
+        },
+        {
+          "source": "medRxiv",
+          "title": "Transtibial Prosthetic Socket Failures in Real-World Use",
+          "titleZh": "胫骨截肢假肢接受腔在真实使用中的失效"
+        }
+      ],
+      "heat": 2.19,
+      "themeZh": "卒中后踝足矫形器的步态与神经效能",
+      "themeEn": "Gait and neural effects of ankle-foot orthoses post-stroke"
     },
     {
       "id": "news-1796230465260-0",
@@ -334,54 +371,35 @@
           "titleZh": "老年创伤性脑损伤患者医疗保险急性期后护理转换研究"
         }
       ],
-      "heat": 2.07,
-      "themeZh": "脊髓损伤与脑外伤后的功能恢复",
-      "themeEn": "Functional recovery after spinal cord and brain injury"
-    },
-    {
-      "id": "news-1796477382640-1",
-      "title": "Spectral analysis of sensory system contributions to postural control in children with Charcot-Marie-Tooth disease.",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43138901/",
-      "category": "neurological",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "sourceCount": 3,
-      "sources": [
-        "Gait & posture",
-        "medRxiv",
-        "Physiotherapy"
-      ],
-      "tag": null,
-      "kind": "theme",
-      "members": [
-        {
-          "source": "PubMed",
-          "journal": "Gait & posture",
-          "title": "Spectral analysis of sensory system contributions to postural control in children with Charcot-Marie-Tooth disease.",
-          "titleZh": "Charcot-Marie-Tooth病患儿感觉系统对姿势控制贡献的频谱分析"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Club BCI: A Social Brain Computer Interface Program for Children with Complex Physical Disabilities",
-          "titleZh": "Club BCI：一项针对复杂肢体残疾儿童的社交脑机接口项目"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Lower-Limb Electromyography as a Robust Hands-Free Wheelchair Interface Across Indoor and Outdoor Environments",
-          "titleZh": "下肢肌电作为室内外环境中稳健免手控轮椅接口的研究"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Physiotherapy",
-          "title": "Development and implementation of an individually tailored strengthening programme, including progressive resistance exercises and advice, compared to usual care for ambulant adolescents with spastic cerebral palsy: the ROBUST trial.",
-          "titleZh": "痉挛型脑瘫步行青少年个体化渐进式抗阻训练与建议方案的开发及实施：ROBUST试验"
-        }
-      ],
-      "heat": 1.55,
-      "themeZh": "儿童及青少年神经肌肉疾病康复技术",
-      "themeEn": "Rehabilitation technology for pediatric neuromuscular disorders"
+      "heat": 2.06,
+      "themeZh": "脊髓与颅脑损伤后的运动功能恢复",
+      "themeEn": "Motor function recovery after spinal cord and brain injury"
     }
   ],
   "items": [
+    {
+      "id": "news-1796507813458-15",
+      "title": "Effects of Ankle-Foot Orthosis Use on Dual-Task Walking Performance and Prefrontal Cortical Activation in Individuals with Stroke",
+      "summary": "This study investigated the effect of carbon-fiber ankle-foot orthoses on dual-task walking performance and dorsolateral prefrontal activation in individuals with stroke.",
+      "category": "neurological",
+      "source": "Archives of PM&R",
+      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01023-3/fulltext?rss=yes",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "firstSeen": "2026-12-05T21:56:53.458Z",
+      "curatedScore": 72,
+      "curatedReason": "碳纤维踝足矫形器改善了卒中患者的双任务步行表现并降低了额叶激活，提示能减轻行走认知负荷。在评估步态辅助时，可将双任务测试纳入考量。",
+      "titleZh": "碳纤维踝足矫形器对卒中患者双任务步行表现及前额叶皮层激活的影响",
+      "summaryZh": "本研究探讨了碳纤维踝足矫形器（AFO）对卒中患者双任务步行表现及背外侧前额叶激活的影响。",
+      "curatedReasonEn": "Carbon-fiber ankle-foot orthoses improve dual-task walking performance and reduce prefrontal activation in stroke survivors, pointing to lower cognitive walking loads. Factor dual-task assessments into your gait assistive device evaluations.",
+      "limitation": "未报告具体样本量与长期随访数据。",
+      "limitationEn": "Specific sample size and long-term follow-up data were not reported.",
+      "tags": [
+        "research",
+        "stroke"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Archives of Physical Medicine and Rehabilitation"
+    },
     {
       "id": "news-1796506311597-23",
       "title": "Effectiveness of Office-Based Vergence/Accommodative Therapy with Movement for Accommodative Dysfunction in Concussion-Related Convergence Insufficiency: CONCUSS Randomized Clinical Trial - BJSM blog - social media's leading SEM voice",
@@ -2118,29 +2136,6 @@
       ],
       "studyDesign": "述评",
       "journal": "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine"
-    },
-    {
-      "id": "news-1795885132337-0",
-      "title": "Implementation science in musculoskeletal care and rehabilitation.",
-      "summary": "This masterclass provides musculoskeletal researchers, clinicians, and educators with a practical guide to using implementation science to integrate evidence-based interventions into routine care, addressing the gap between evidence generation and real-world impact.",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43103197/",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "firstSeen": "2026-11-28T16:58:52.337Z",
-      "curatedScore": 75,
-      "curatedReason": "本篇综述提供了利用实施科学弥合研究与临床实践鸿沟的框架。这为你优化诊所流程、提高循证实践采纳率提供了理论工具。",
-      "titleZh": "肌肉骨骼护理和康复中的实施科学",
-      "summaryZh": "这篇综述为肌肉骨骼研究者、临床医生和教育者提供了将实施科学应用于常规护理的实用指南，旨在弥合证据生成与实际影响之间的差距。",
-      "curatedReasonEn": "This review offers a framework for applying implementation science to bridge the gap between research and clinical practice. It provides theoretical tools to optimize clinic processes and enhance the uptake of evidence-based practices.",
-      "limitation": "作为一篇综述，其内容综合了不同研究，但缺乏具体实施效果的量化数据。",
-      "limitationEn": "As a review, its content synthesizes various studies but lacks quantitative data on specific implementation outcomes.",
-      "tags": [
-        "research",
-        "practice"
-      ],
-      "studyDesign": "综述",
-      "journal": "Musculoskeletal science & practice"
     }
   ]
 }
