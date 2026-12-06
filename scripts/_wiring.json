@@ -33,6 +33,7 @@
     "rescore-consistency.js": "抽样重打分,量分数抖动(诊断,烧 LLM 额度)",
     "score-calibration.js": "分数与证据强度代理指标的一致性抽查(诊断)",
     "xhs-intro.js": "小红书开号介绍图卡,一次性品牌物料",
-    "x-thread.js": "日报 → X(Twitter) 线程生成器,手动 `npm run x`。6-18 后没再动过,X 渠道未启用"
+    "x-thread.js": "日报 → X(Twitter) 线程生成器,手动 `npm run x`。6-18 后没再动过,X 渠道未启用",
+    "fix-intel-cap.js": "历史数据修复:carry 路径恢复的 archive 原分绕过了 intel 封顶(12-06 一条 news 行 80 分,L5 红挡住所有 cron)。幂等,离线,DRY_RUN=true 可先看"
   }
 }

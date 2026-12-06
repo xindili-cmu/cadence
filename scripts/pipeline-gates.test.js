@@ -672,6 +672,12 @@ async function run() {
     // K5（产物，挂 SKIP_ARTIFACT_ASSERTS）：news-refresh 的确定性封顶在生产里生效。
     // 只管修复上线后的新条目（firstSeen ≥ CAP_SINCE）——历史分数是 pinned 的，
     // 展示层已不再读它们，不回写（数据文件归 cron）。
+    // L5b（代码，不挂开关）：carry 路径恢复 archive 原分之后也要封顶。2026-12-06 一条
+    // 已改标 news 的行被恢复成它当 research 时的 80 分，L5 红 → 所有 cron 被挡。
+    const nrSrc = fs.readFileSync(path.join(__dirname, 'news-refresh.js'), 'utf8');
+    const carryBlock = (nrSrc.split('existing = (old.items || [])')[1] || '').split('} catch {}')[0];
+    ok(/INTEL_SCORE_CAP/.test(carryBlock.split('curatedScore: prior.curatedScore')[1] || ''),
+      'L5b: carry 路径在恢复 archive 原分之后再做 intel 封顶');
     const CAP_SINCE = '2026-08-30';
     if (process.env.SKIP_ARTIFACT_ASSERTS) {
       console.log('  ⊘ SKIP_ARTIFACT_ASSERTS=1 —— 跳过 news.json 产物断言');

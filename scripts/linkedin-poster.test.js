@@ -131,6 +131,9 @@ ok(/^motif "runner"/.test(populationError('runner', { title: 'Return to duty aft
 ok(populationError('runner', { title: 'Hamstring injury in male and female sprinters' }) === null, 'female runner on a mixed cohort passes');
 ok(/^motif "strength"/.test(populationError('strength', { title: 'Blood flow-restricted resistance training for older adults' }) || ''), 'young man lifting on an older-adults paper is rejected (12-05)');
 ok(populationError('knee', burns) === null, 'pictures without people are never population-checked');
+ok(/^motif "olderex"/.test(populationError('olderex', { title: 'Whole-body electromyostimulation in older women with sarcopenia' }) || ''), 'older man exercising on an older-women paper is rejected');
+ok(populationError('cane', { title: 'Whole-body electromyostimulation in older women with sarcopenia' }) === null, 'older woman with a cane on an older-women paper passes');
+ok(populationError('olderex', { title: 'Training and cuff parameters in low-load blood flow-restricted resistance training for older adults' }) === null, 'older man exercising on an older-adults training paper passes');
 const noDefault = Object.keys(TAX).filter((c) => !MOT.motifs[MOT.categoryDefault[c]]);
 ok(noDefault.length === 0, `every specialty has a default motif${noDefault.length ? ' (missing: ' + noDefault.join(', ') + ')' : ''}`);
 ok(validateDay(day(paper({ motif: 'knee' })), TAX).length === 0, 'a known motif passes the validator');

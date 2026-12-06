@@ -2132,6 +2132,12 @@ async function main() {
           ...(prior && typeof prior.curatedScore === 'number' ? { curatedScore: prior.curatedScore } : {}),
         };
       })
+      // 2026-12-06: the restore above can bring back a score from when the row was
+      // still tagged research (archive 2026-11: 80, research) onto a row now tagged
+      // news — so the intel cap must run AFTER it, here too, not only at curation.
+      // Missing it put an intel row at 80 and turned npm test (L5) red, which blocks
+      // every cron run until the data is fixed.
+      .map(i => (isIntel(i) && i.curatedScore > INTEL_SCORE_CAP ? { ...i, curatedScore: INTEL_SCORE_CAP } : i))
       .filter(i => i.source)
       // Apply the relevance gate to carried-over items too, so off-topic
       // content curated before this gate existed ages out on the next run.
