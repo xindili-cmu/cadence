@@ -105,6 +105,10 @@ for (const id of ids) {
   if (colours.size !== 1 || !colours.has('#FFFFFF')) badFiles.push(`${id}: colours ${[...colours].join(',') || 'none'} (must be #FFFFFF only)`);
   if (/<(image|text|script)\b|rgb\(|currentColor/i.test(svg)) badFiles.push(`${id}: contains raster/text/script or a non-hex colour`);
   if (!/viewBox="/.test(svg)) badFiles.push(`${id}: no viewBox to replace`);
+  // 2026-12-06: files handed over through Claude's file transfer came back with a C2PA provenance block —
+  // the repo is public. Strip with `node scripts/strip-c2pa.js`; add new art straight from the artist's files.
+  // A WARNING, not a failure: npm test gates every cron run, and metadata must never stop the daily edition.
+  if (/c2pa/i.test(svg)) console.warn(`  ⚠ ${id}: contains a C2PA provenance block — run node scripts/strip-c2pa.js`);
   if (!(Array.isArray(m.ink) && m.ink.length === 4 && m.ink.every(Number.isFinite) && m.ink[2] > 0 && m.ink[3] > 0)) badFiles.push(`${id}: bad ink box in motifs.json`);
   if (!m.use || !m.use.trim()) badFiles.push(`${id}: empty "use" (the LLM picks from it)`);
   if (m.focusY != null && !(m.focusY >= 0 && m.focusY <= 1)) badFiles.push(`${id}: focusY ${m.focusY} outside 0..1`);
