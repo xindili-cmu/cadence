@@ -1,0 +1,38 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-06T21:32:14.318Z",
+  "provider": "gemini",
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>`, then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "An overlooked deficit? Soleus-biased plantar flexor weakness and test reliability following anterior cruciate ligament rupture.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142970/",
+      "motif": "knee"
+    },
+    {
+      "slide": 2,
+      "title": "Enzymatic versus Surgical Debridement in Burns: Impact on Post-Discharge Rehabilitation Needs. A Retrospective Cohort Study",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369612v1?rss=1",
+      "motif": "child"
+    },
+    {
+      "slide": 3,
+      "title": "Effects of Ankle-Foot Orthosis Use on Dual-Task Walking Performance and Prefrontal Cortical Activation in Individuals with Stroke.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143243/",
+      "motif": "walker"
+    },
+    {
+      "slide": 4,
+      "title": "Does Physical Therapy Residency training improve patient reported outcomes in risk-stratified patient populations?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142768/",
+      "motif": "clinician"
+    },
+    {
+      "slide": 5,
+      "title": "Frailty heterogeneity in stroke-related sarcopenia: a latent profile analysis to inform rehabilitation assessment and care planning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142301/",
+      "motif": "brain"
+    }
+  ]
+}

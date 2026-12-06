@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-06T21:32:12.645Z",
+ "windowHours": 26,
+ "windowStart": "2026-12-05T21:31:53.051Z",
+ "windowEnd": "2026-12-06T21:32:11.362Z",
+ "lead": {
+  "titleZh": "聚焦 ACL 术后比目鱼肌及卒中双任务步行的观察研究",
+  "titleEn": "Observational Studies Focus on Soleus Deficits Post-ACL and Dual-Task Walking in Stroke",
+  "paragraphZh": "今日共监测到 8 条骨科、神经及儿童康复领域的临床文献，其中最高分为 82 分。多项聚焦于骨科肌骨与神经康复的观察研究值得临床医师花时间关注，涉及 ACL 术后比目鱼肌力减弱、烧伤清创方式对康复需求的影响，以及踝足矫形器对卒中患者前额叶皮层激活的作用。",
+  "paragraphEn": "A total of 8 clinical literature entries across orthopedics, neurorehabilitation, and pediatric physical therapy were monitored today, with top scores reaching 82. Several observational studies focusing on musculoskeletal and neurorehabilitation warrant clinician attention, covering soleus weakness following ACL rupture, the impact of burn debridement methods on rehabilitation needs, and ankle-foot orthosis effects on prefrontal cortical activation in stroke."
+ },
+ "stats": {
+  "events": 8,
+  "specialties": 4,
+  "multiSource": 1,
+  "sources": 2,
+  "topScore": 82
+ },
+ "sections": [
+  {
+   "category": "orthopedic",
+   "label": "骨科与肌骨",
+   "items": [
+    {
+     "id": "news-1796564543746-0",
+     "title": "An overlooked deficit? Soleus-biased plantar flexor weakness and test reliability following anterior cruciate ligament rupture.",
+     "summary": "A cross-sectional study of 55 adults with ACL rupture found that injured-limb soleus-biased plantar flexor force was significantly lower than the uninjured limb (mean difference 221.9 N; 95% CI 166.1-277.8; p < 0.001) and healthy controls, with reliable measurement achieved via seated isometric testing.",
+     "category": "orthopedic",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43142970/",
+     "publishedAt": "2026-12-06T00:00:00.000Z",
+     "firstSeen": "2026-12-06T13:42:23.746Z",
+     "curatedScore": 82,
+     "curatedReason": "ACL 术后 55 例患者的比目鱼肌偏向性屈肌肌力在伤侧显着偏低，男女患侧差值达 13% 至 25%。利用 ForceFrame Max 进行坐位等长测试（SIPFST）具备良好的信度与临床实用性。下次在膝关节重建术后进行小腿肌力评估时，建议将此项纳入常规测试矩阵，精准靶向比目鱼肌的残存 deficit。",
+     "titleZh": "被忽视的肌力deficit？前交叉韧带断裂后的比目鱼肌偏向性屈肌肌力减弱与测试信度",
+     "summaryZh": "一项针对 55 名 ACL 断裂患者的横断面研究发现，患侧比目鱼肌偏向性屈肌肌力显着低于健侧（平均差 221.9 N；95% CI 166.1-277.8；p < 0.001）及健康对照组，且坐位等长测试具有良好的临床测量信度。",
+     "curatedReasonEn": "Soleus-biased plantar flexor force is significantly lower following ACL rupture, with force deficits of 13% to 25% on the injured limb. Seated isometric testing provides a reliable, clinically practical assessment method. Incorporate this test into your post-op knee evaluation matrix to target residual deficits.",
+     "limitation": "为横断面研究，且样本量中等，未直接追踪康复干预后的长期功能结局。",
+     "limitationEn": "Cross-sectional design with a moderate sample size, lacking long-term tracking of post-rehabilitation functional outcomes.",
+     "tags": [
+      "research",
+      "knee",
+      "foot-ankle"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine"
+    },
+    {
+     "id": "news-1796527155726-21",
+     "title": "Enzymatic versus Surgical Debridement in Burns: Impact on Post-Discharge Rehabilitation Needs. A Retrospective Cohort Study",
+     "summary": "A retrospective cohort study of 74 burn patients found that enzymatic debridement (NXB) was associated with a lower need for post-discharge rehabilitation (36.4% vs 73.3%, adjusted OR 0.18) and fewer secondary scar procedures compared to standard surgical debridement.",
+     "category": "orthopedic",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369612v1?rss=1",
+     "publishedAt": "2026-12-05T00:00:00.000Z",
+     "firstSeen": "2026-12-06T03:19:15.726Z",
+     "curatedScore": 82,
+     "curatedReason": "这项单中心队列研究表明，与标准手术清创相比，酶学清创可显著降低患者出院后对康复的需求和二次手术负担，值得临床烧伤康复团队关注。",
+     "titleZh": "烧伤酶学清创与手术清创对出院后康复需求的影响：一项回顾性队列研究",
+     "summaryZh": "一项针对74名烧伤患者的回顾性队列研究发现，与标准手术清创相比，酶学清创（NXB）显著降低了出院后康复需求（36.4%对比73.3%，调整后OR为0.18）并减少了二次瘢痕手术。",
+     "curatedReasonEn": "This single-center cohort study demonstrates that enzymatic debridement significantly reduces post-discharge rehabilitation needs and secondary surgery burden compared to standard surgical debridement, offering important insights for burn rehabilitation teams.",
+     "limitation": "非随机化分配的单中心回顾性队列研究，样本量相对较小。",
+     "limitationEn": "Non-randomized, single-center retrospective cohort design with a relatively small sample size.",
+     "tags": [
+      "research",
+      "orthopedic"
+     ],
+     "studyDesign": "观察研究"
+    },
+    {
+     "id": "news-1796564543747-1",
+     "title": "Does Physical Therapy Residency training improve patient reported outcomes in risk-stratified patient populations?",
+     "summary": "A retrospective observational study of 5424 musculoskeletal patients treated by 43 physical therapists found no consistent overall association between therapist residency training status and patient-reported outcome trajectories across 12 models.",
+     "category": "orthopedic",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43142768/",
+     "publishedAt": "2026-12-06T00:00:00.000Z",
+     "firstSeen": "2026-12-06T13:42:23.747Z",
+     "curatedScore": 75,
+     "curatedReason": "在 5424 名肌肉骨骼患者的回顾性队列中，住院物理治疗住院医师培训（Residency training）并未在患者报告结局（PROs）轨迹上带来系统性的显着优势。不要神话规培背景作为临床疗效的直接保证，核心治疗水平仍取决于个体的临床思辨。",
+     "titleZh": "物理治疗住院医师培训能否改善风险分层患者群体中的患者报告结局？",
+     "summaryZh": "一项纳入 5424 名肌肉骨骼患者的回顾性观察研究发现，物理治疗师的住院医师规培背景与患者报告结局的改善轨迹之间没有一致的整体关联。",
+     "curatedReasonEn": "Residency training was not consistently associated with better patient-reported outcome trajectories across 5424 musculoskeletal patients. Do not assume residency status guarantees superior clinical outcomes; individual clinical reasoning remains paramount.",
+     "limitation": "回顾性观察设计，依赖临床常规电子病历及问卷数据，可能存在未控制的混杂因素。",
+     "limitationEn": "Retrospective observational design relying on routine clinical records and surveys, with potential unmeasured confounding.",
+     "tags": [
+      "research",
+      "education",
+      "workforce"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Musculoskeletal science & practice"
+    }
+   ]
+  },
+  {
+   "category": "neurological",
+   "label": "神经康复",
+   "items": [
+    {
+     "id": "news-1796564543747-2",
+     "title": "Effects of Ankle-Foot Orthosis Use on Dual-Task Walking Performance and Prefrontal Cortical Activation in Individuals with Stroke.",
+     "summary": "A within-subjects study of 25 stroke participants demonstrated that wearing a carbon-fiber AFO significantly reduced the dual-task cost of walking speed (P=.016) and step length while shortening cognitive reaction time without sacrificing accuracy.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143243/",
+     "publishedAt": "2026-12-06T00:00:00.000Z",
+     "firstSeen": "2026-12-05T21:56:53.458Z",
+     "curatedScore": 82,
+     "curatedReason": "佩戴碳纤维踝足矫形器（AFO）使 25 名卒中患者的双任务步行速度及步长双任务成本显着降低，同时缩短了 Stroop 任务反应时间。在卒中步态康复中，碳纤维 AFO 不仅提供机械支撑，还能协同改善患者的双任务认知负荷。",
+     "titleZh": "踝足矫形器对卒中患者双任务步行表现及前额叶皮层激活的影响",
+     "summaryZh": "一项针对 25 名卒中患者的重复测量研究表明，佩戴碳纤维踝足矫形器显着降低了步行速度（P=.016）和步长的双任务成本，并在不牺牲准确性的前提下缩短了认知反应时间。",
+     "curatedReasonEn": "Wearing a carbon-fiber AFO significantly reduced dual-task cost of walking speed and step length while improving cognitive task reaction time in 25 stroke patients. Carbon-fiber AFOs provide both mechanical gait support and cognitive unloading during dual-task conditions.",
+     "limitation": "样本量较小（25例），且为实验室环境下的即时评估，缺乏长期佩戴的适应性数据。",
+     "limitationEn": "Small sample size (25 participants) with immediate laboratory-based assessments, lacking long-term adaptation data.",
+     "tags": [
+      "research",
+      "stroke",
+      "vestibular"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Archives of physical medicine and rehabilitation",
+     "related": [
+      {
+       "source": "Archives of PM&R",
+       "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01023-3/fulltext?rss=yes",
+       "title": "Effects of Ankle-Foot Orthosis Use on Dual-Task Walking Performance and Prefrontal Cortical Activation in Individuals with Stroke"
+      }
+     ]
+    },
+    {
+     "id": "news-1796564543748-3",
+     "title": "Frailty heterogeneity in stroke-related sarcopenia: a latent profile analysis to inform rehabilitation assessment and care planning.",
+     "summary": "A latent profile analysis of 312 patients with subacute stroke-related sarcopenia identified three frailty profiles: physical-dominant (35.2%), psychosocial-dominant (19.6%), and multidimensional (45.2%), highlighting the heterogeneity of frailty.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43142301/",
+     "publishedAt": "2026-12-06T00:00:00.000Z",
+     "firstSeen": "2026-12-06T13:42:23.748Z",
+     "curatedScore": 75,
+     "curatedReason": "312 例亚急性卒中相关肌少症患者可被划分为身体主导型、心理社会主导型和多维衰弱三种截然不同的亚型，其中多维衰弱占 45.2%。在制定康复计划时，切忌仅凭单一衰弱总分评估，必须进行涵盖心理与社会维度的综合筛查。",
+     "titleZh": "卒中相关肌少症中的衰弱异质性：基于潜在剖面分析的康复评估与照护规划",
+     "summaryZh": "对 312 名亚急性卒中相关肌少症患者的潜在剖面分析识别出三种衰弱亚型：身体主导型（35.2%）、心理社会主导型（19.6%）和多维衰弱型（45.2%），凸显了衰弱表型的异质性。",
+     "curatedReasonEn": "Latent profile analysis of 312 subacute stroke-related sarcopenia patients identified three distinct frailty profiles, with multidimensional frailty comprising 45.2%. Avoid relying solely on aggregate frailty scores; tailor your rehabilitation care plans based on multidimensional domain assessments.",
+     "limitation": "为中国北方两家三级医院的横断面研究，样本外推至其他医疗体系时需谨慎。",
+     "limitationEn": "Cross-sectional study from two tertiary hospitals in northern China, limiting direct generalizability to other healthcare systems.",
+     "tags": [
+      "research",
+      "stroke",
+      "geriatric"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Topics in stroke rehabilitation"
+    },
+    {
+     "id": "news-1796564543748-4",
+     "title": "Upper limb weakness early post-stroke: A changing clinical profile.",
+     "summary": "A cross-sectional observational study of 2047 stroke patients found that 54.6% presented with upper limb motor weakness at 1 day post-stroke, a pooled estimate significantly lower than historical data from up to 50 years ago.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43142201/",
+     "publishedAt": "2026-12-06T00:00:00.000Z",
+     "firstSeen": "2026-12-06T13:42:23.748Z",
+     "curatedScore": 75,
+     "curatedReason": "澳大利亚大型全州队列（2047 例）显示，卒中后 1 天的上肢无力患病率为 54.6%，较历史数据显着下降。了解当前急性期上肢无力分布（无/轻度占 45.4%，中重度占 54.6%）有助于调整现代早期康复床位与服务模式的资源配置。",
+     "titleZh": "卒中早期上肢无力：不断变化的临床表型",
+     "summaryZh": "一项纳入 2047 名卒中患者的横断面观察研究发现，卒中后 1 天上肢运动无力患病率为 54.6%，显著低于历史研究数据。",
+     "curatedReasonEn": "A statewide cohort of 2047 stroke patients showed a 1-day post-stroke upper limb weakness prevalence of 54.6%, significantly lower than historical data. Use these contemporary prevalence tiers (45.4% mild/none vs 54.6% moderate/severe) to optimize early rehabilitation staffing and service delivery models.",
+     "limitation": "属于回顾性常规临床数据提取，且多中心合并的 pooled 分析可能存在历史异质性。",
+     "limitationEn": "Retrospective routine clinical data extraction, with potential historical heterogeneity across pooled meta-analyzed observational studies.",
+     "tags": [
+      "research",
+      "stroke"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Clinical rehabilitation"
+    }
+   ]
+  },
+  {
+   "category": "pediatric",
+   "label": "儿童康复",
+   "items": [
+    {
+     "id": "news-1796564543748-6",
+     "title": "Mixed-methods evaluation of a knowledge broker training program for pediatric physical therapy clinicians.",
+     "summary": "A mixed-methods evaluation of 16 pediatric physical therapists participating in a knowledge broker training program showed significant post-training increases in KB-CAPE self-assessment domain ratings that were maintained at 12 months.",
+     "category": "pediatric",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43143566/",
+     "publishedAt": "2026-12-06T00:00:00.000Z",
+     "firstSeen": "2026-12-06T13:42:23.748Z",
+     "curatedScore": 75,
+     "curatedReason": "KB-CAPE 工具和 KBNet 培训项目在 16 名儿科物理治疗师的评估中表现出良好的响应性与满意度，12 个月随访时认知保持稳定。如果你正致力于在儿科诊所内推动实施科学（Implementation Science）与循证落地，该培训架构与自评工具值得引入。",
+     "titleZh": "儿科物理治疗临床医师知识经纪人培训项目的混合方法评估",
+     "summaryZh": "一项针对 16 名参与知识经纪人培训项目的儿科物理治疗师的混合方法评估显示，KB-CAPE 各维度的自评得分在培训后显着增加并在 12 个月时得以维持。",
+     "curatedReasonEn": "The KB-CAPE self-assessment tool and KBNet training program showed high responsiveness and sustained improvement among pediatric physical therapists. Adopt this curriculum framework and self-assessment tool if you are looking to build implementation science capacity within your clinic.",
+     "limitation": "仅有 16 名临床医生完成前后测、11 人完成 12 个月随访，样本量极小。",
+     "limitationEn": "Very small sample size, with only 16 clinicians completing pre-post surveys and 11 completing the 12-month follow-up.",
+     "tags": [
+      "research",
+      "pediatric",
+      "education"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Disability and rehabilitation"
+    }
+   ]
+  },
+  {
+   "category": "manual-modality",
+   "label": "手法与理疗",
+   "items": [
+    {
+     "id": "news-1796592724760-22",
+     "title": "Tendon-load-guided neuromuscular electrical stimulation for calf muscle rehabilitation after surgical Achilles tendon rupture: protocol development and pilot feasibility",
+     "summary": "A three-phase pilot feasibility study developed a tendon-load-guided neuromuscular electrical stimulation (NMES) protocol for early rehabilitation after surgical Achilles tendon rupture using shear wave elastography, enrolling 8 patients with high adherence (>85%) and no adverse events, though efficacy could not be evaluated due to small sample size.",
+     "category": "manual-modality",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369619v1?rss=1",
+     "publishedAt": "2026-12-05T00:00:00.000Z",
+     "firstSeen": "2026-12-06T21:32:04.760Z",
+     "curatedScore": 72,
+     "curatedReason": "跟腱术后早期肌电刺激方案结合剪切波弹性成像评估具备良好的可行性与高依从性，但目前仍处于探索性阶段。在缺乏12周单腿提踵等关键临床终点数据前，不要将该试验性负荷引导电刺激方案作为常规术后处方。",
+     "titleZh": "跟腱手术修复后基于肌腱负荷引导的神经肌肉电刺激小腿肌肉康复：方案开发与初步可行性研究",
+     "summaryZh": "一项三阶段初步可行性研究开发了结合剪切波弹性成像的跟腱术后肌腱负荷引导神经肌肉电刺激（NMES）方案，纳入8例患者显示出高依从性（>85%）且无不良事件，但因样本量小未能评估有效性。",
+     "curatedReasonEn": "Tendon-load-guided neuromuscular electrical stimulation combined with shear wave elastography for postsurgical Achilles tendon rupture demonstrates high adherence and feasibility in a small cohort, but clinical efficacy remains unproven. Do not adopt this experimental loading protocol into routine rehabilitation until larger randomized controlled trials establish functional superiority.",
+     "limitation": "样本量极小（仅8例完成），缺乏对照组的长期功能终点数据。",
+     "limitationEn": "Extremely small sample size (only 8 completers) with a single control participant and lacking long-term functional efficacy endpoints.",
+     "tags": [
+      "research",
+      "manual-modality",
+      "electro",
+      "foot-ankle",
+      "sports"
+     ],
+     "studyDesign": "观察研究"
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}
