@@ -21,8 +21,8 @@
  */
 const fs = require('fs');
 const path = require('path');
-const { loadTaxonomy, validateDay, contrast, buildPdf, loadMotifs, motifIdFor } = require('./linkedin-poster');
-const { checkAgainstSource, alignCopies, duplicateErrors, buildDay, cleanCopy } = require('./linkedin-poster-claims');
+const { loadTaxonomy, validateDay, contrast, buildPdf, loadMotifs, motifIdFor, fadeSvg } = require('./linkedin-poster');
+const { checkAgainstSource, alignCopies, duplicateErrors, buildDay, cleanCopy, populationError } = require('./linkedin-poster-claims');
 
 let fail = 0;
 const ok = (cond, msg) => { console.log(`${cond ? '  ✓' : '  ✗'} ${msg}`); if (!cond) fail++; };
@@ -81,6 +81,11 @@ ok(/\/Type \/Pages \/Kids \[[^\]]+\] \/Count 3/.test(pdf), '3 pages declared');
 const sx = +pdf.match(/startxref\n(\d+)/)[1];
 ok(pdf.slice(sx, sx + 4) === 'xref', 'startxref points at the xref table');
 
+// 2026-12-05: a hand-edited day re-rendered with linkedin-poster.js alone kept the OLD
+// .pdf.png (it carries its own checksum, so the morning task attached the stale carousel).
+const posterSrc = fs.readFileSync(path.join(__dirname, 'linkedin-poster.js'), 'utf8');
+ok(/require\('\.\/pdf-to-png'\)\.bytesToPng\(pdfBytes\)/.test(posterSrc), 'the renderer writes the .pdf.png from the same bytes as the PDF (cannot drift)');
+
 console.log('\nP5. wired into the daily cron');
 const wf = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'refresh.yml'), 'utf8');
 ok(/node scripts\/linkedin-poster-claims\.js/.test(wf), 'refresh.yml runs linkedin-poster-claims.js');
@@ -111,6 +116,21 @@ for (const id of ids) {
   if (!m.fullFrame && m.ink[2] / m.ink[3] < 0.65) badFiles.push(`${id}: ink aspect ${(m.ink[2] / m.ink[3]).toFixed(2)} < 0.65 — redraw as a full-frame close-up`);
 }
 ok(badFiles.length === 0, `every motif file exists, is single-colour #FFFFFF, and has a usable viewBox${badFiles.length ? ':\n      ' + badFiles.join('\n      ') : ''}`);
+// 2026-12-05: the left fade was a nested CSS mask that satori silently dropped (hard cut on
+// every top-right bleed). The fades now live inside the SVG; the bleed must not go back to CSS masks.
+const faded = fadeSvg('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><path d="M0 0h10v10z"/></svg>', [0, 0, 10, 10], { left: 0.3, bottom: 0.32 });
+ok(/<mask id="cadFadeL"/.test(faded) && /<mask id="cadFadeB"/.test(faded) && /<g mask="url\(#cadFadeL\)"><g mask="url\(#cadFadeB\)"><path/.test(faded) && /<\/g><\/g><\/svg>$/.test(faded), 'fadeSvg wraps the drawing in a left and a bottom fade mask');
+ok(!/function artBleed[\s\S]*?\n}/.exec(posterSrc)[0].includes('maskImage'), 'the top-right bleed fades inside the SVG, not with CSS mask-image');
+// 2026-12-05/06: people pictures vs the paper's population (motifs.json `population`)
+const badPop = Object.entries(MOT.motifs).filter(([, m]) => m.population).filter(([, m]) => { try { ['needs', 'clashes', 'unless'].forEach((k) => m.population[k] && new RegExp(m.population[k], 'i')); return !m.population.who || !(m.population.needs || m.population.clashes); } catch (_) { return true; } }).map(([id]) => id);
+ok(badPop.length === 0, `population rules compile and say who the picture shows${badPop.length ? ' (bad: ' + badPop.join(', ') + ')' : ''}`);
+const burns = { title: 'Enzymatic versus Surgical Debridement in Burns: Impact on Post-Discharge Rehabilitation Needs. A Retrospective Cohort Study', summary: 'A retrospective cohort study of 74 burn patients found enzymatic debridement was associated with lower need for rehabilitation.' };
+ok(/^motif "child"/.test(populationError('child', burns) || ''), 'child picture on a paper that never mentions children is rejected (12-07 burns)');
+ok(populationError('child', { title: 'Progressive resistance exercise for ambulant adolescents with spastic cerebral palsy' }) === null, 'child picture on an adolescent CP paper passes');
+ok(/^motif "runner"/.test(populationError('runner', { title: 'Return to duty after meniscal repair in 48 male tactical athletes' }) || ''), 'female runner on a male cohort is rejected (12-05)');
+ok(populationError('runner', { title: 'Hamstring injury in male and female sprinters' }) === null, 'female runner on a mixed cohort passes');
+ok(/^motif "strength"/.test(populationError('strength', { title: 'Blood flow-restricted resistance training for older adults' }) || ''), 'young man lifting on an older-adults paper is rejected (12-05)');
+ok(populationError('knee', burns) === null, 'pictures without people are never population-checked');
 const noDefault = Object.keys(TAX).filter((c) => !MOT.motifs[MOT.categoryDefault[c]]);
 ok(noDefault.length === 0, `every specialty has a default motif${noDefault.length ? ' (missing: ' + noDefault.join(', ') + ')' : ''}`);
 ok(validateDay(day(paper({ motif: 'knee' })), TAX).length === 0, 'a known motif passes the validator');

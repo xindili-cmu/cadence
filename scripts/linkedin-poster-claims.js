@@ -112,10 +112,34 @@ function checkAgainstSource(copy, it) {
   // 2's claim — every other rule passed.) Backtest over 35 editions: genuine copy
   // scores >= 0.53, copy paired with the wrong paper <= 0.54 only for same-topic
   // neighbours and 0.00-0.08 for the two real mix-ups; 0.35 separates them.
+  const pe = populationError(copy.motif, it);
+  if (pe) errs.push(pe);
   const rel = relevance(copy, it);
   if (rel != null && rel < MIN_RELEVANCE) errs.push(`claim/context do not match this paper's title or summary (only ${Math.round(rel * 100)}% of their key words appear there) — you may have written another paper's copy here; rewrite it from THIS paper's text`);
   return errs;
 }
+
+/**
+ * People pictures carry an age and sex (motifs.json `population`). 2026-12-05/06 shipped an
+ * older-adults paper under a young man lifting, a male cohort under a woman running, and a
+ * burns cohort (no children anywhere in the text) under a parent and child. The prompt already
+ * said "children" for child; the model picked it anyway when nothing else fitted — so check it.
+ * Message starts with `motif "` — main() uses that to tell picture errors from copy errors.
+ */
+function populationError(motif, it) {
+  const m = motif && loadMotifs().motifs[motif];
+  const pop = m && m.population;
+  if (!pop) return null;
+  const src = sourceText(it);
+  const re = (x) => new RegExp(x, 'i');
+  if (pop.needs && !re(pop.needs).test(src)) return `motif "${motif}" shows ${pop.who}, but this paper's text never says its participants are — pick a picture of the body region, condition or activity instead (or clinician / manual when nothing else fits)`;
+  if (pop.clashes) {
+    const hit = src.match(re(pop.clashes));
+    if (hit && !(pop.unless && re(pop.unless).test(src))) return `motif "${motif}" shows ${pop.who}, but this paper is about "${hit[0]}" — pick a picture that does not contradict the paper's population`;
+  }
+  return null;
+}
+const isPictureError = (e) => /^paper \d+ motif "/.test(e);
 
 const MIN_RELEVANCE = 0.35;
 const STOP = new Set('this that with from were was are have has had study studies patients patient may can could should would into than then them they their there these those what when which while who why how for the and but not out about after before between during more most less also only over under such very been being does did its use used using among across within without looked explored examined found shows show showed help helps improve improves improved consider matters adults people care'.split(' '));
@@ -178,7 +202,7 @@ const SYSTEM = `You write the copy for a daily LinkedIn poster that summarises p
 For each paper you get its raw title, summary and curator note. Write:
 - "claim": ONE sentence (paper 1: AT MOST 80 characters; papers 2-5: AT MOST 90 characters; spaces count, hard limit, count them, shorter is better) a clinician can act on or would stop scrolling for. Plain language, lead with the clinical point, not the jargon. It must NOT restate the title. It may be a question if the paper asks one and does not answer it.
 - "context": ONE sentence (max 200 characters), italic "why this matters": what the study actually looked at.
-- "motif": the id of ONE illustration from the list below. It is printed large directly above YOUR claim, so pick what a reader of that headline expects to see: the population, activity or intervention the claim names — not anatomy the paper measured but the claim doesn't mention (e.g. "tactical athletes … high-intensity training" → runner, not knee; "motivational interviewing" → talk, not brain). Never use the specialty label alone. Give each paper of the day a different illustration unless nothing else fits. The picture must never misstate the intervention: if no illustration shows it applied where it really is (e.g. an arm prosthesis, a shockwave or laser device, an AI model), pick the body region, condition or population instead (e.g. brain for stroke, hand for arm function). It must also match how the intervention is delivered: an app, online or digital programme is app, never two people talking.
+- "motif": the id of ONE illustration from the list below. It is printed large directly above YOUR claim, so pick what a reader of that headline expects to see: the population, activity or intervention the claim names — not anatomy the paper measured but the claim doesn't mention (e.g. "tactical athletes … high-intensity training" → runner, not knee; "motivational interviewing" → talk, not brain). Never use the specialty label alone. Give each paper of the day a different illustration unless nothing else fits. The picture must never misstate the intervention: if no illustration shows it applied where it really is (e.g. an arm prosthesis, a shockwave or laser device, an AI model), pick the body region, condition or population instead (e.g. brain for stroke, hand for arm function). It must also match how the intervention is delivered: an app, online or digital programme is app, never two people talking. Pictures of people show one age and sex — child = a young child, cane = an older adult, runner = a woman, strength = a younger man: pick one only if the paper's own text is about that population, otherwise pick a body region, condition, activity, clinician or manual.
 ${motifMenu()}
 HARD RULES:
 1. Use ONLY facts stated in the provided text. Never add numbers, sample sizes, effect sizes, percentages, durations or study designs that are not written there. When unsure, leave the detail out.
@@ -292,6 +316,13 @@ async function main() {
       console.warn(`  attempt ${attempt}: ${errs.length} rule violation(s)\n    - ${errs.join('\n    - ')}`);
       feedback = errs.map((e) => `- ${e}`).join('\n') + '\nShorten every over-long claim well below its limit. Cut words, do not just trim a few letters.\nKeep each paper\'s original "i" number and return ALL papers.';
     }
+    // Picture-only leftovers must not cost the whole carousel: use the specialty default
+    // (poster.review.json then flags motifFallback for the morning review).
+    if (errs.length && errs.every(isPictureError)) {
+      for (const e of errs) { const k = +e.match(/^paper (\d+) /)[1] - 1; copies[k] = { ...copies[k], motif: undefined }; console.warn(`  ${e} — using the specialty default`); }
+      day = buildDay(ed.date, items, copies);
+      errs = allErrors(day, items, copies, TAX).filter((e) => !isPictureError(e));
+    }
     if (errs.length) throw new Error(`draft still breaks ${errs.length} rule(s) after retry:\n  - ${errs.join('\n  - ')}`);
 
     fs.writeFileSync(path.join(outDir, 'poster.day.json'), JSON.stringify(day, null, 2) + '\n');
@@ -299,7 +330,7 @@ async function main() {
       status: 'draft',
       draftedAt: new Date().toISOString(),
       provider: LLM_PROVIDER,
-      note: 'Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>`, then set status to "approved".',
+      note: 'Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to "approved".',
       sources: items.map((it, k) => {
         const p = k ? day.supporting[k - 1] : day.lead;
         const picked = (copies[k] || {}).motif;
@@ -317,6 +348,6 @@ async function main() {
   }
 }
 
-module.exports = { checkAgainstSource, resolveJournal, buildDay, parseJson, alignCopies, duplicateErrors, relevance, cleanCopy };
+module.exports = { populationError, checkAgainstSource, resolveJournal, buildDay, parseJson, alignCopies, duplicateErrors, relevance, cleanCopy };
 
 if (require.main === module) main().catch((e) => { console.error('✗ linkedin-poster-claims:', e.message); process.exit(1); });

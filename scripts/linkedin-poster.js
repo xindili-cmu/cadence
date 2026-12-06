@@ -125,14 +125,35 @@ function motifIdFor(p) {
   return (p && M.motifs[p.motif]) ? p.motif : M.categoryDefault[p && p.categoryId];
 }
 const _svg = {};
+/**
+ * Fade a drawing's left and/or bottom edge to nothing INSIDE the SVG (two nested
+ * <mask>s, drawn by resvg). 2026-12-05: the same fades as nested CSS mask-image
+ * divs rendered only the inner (bottom) one — satori dropped the outer mask, so
+ * every top-right bleed shipped with a hard vertical cut on its left edge.
+ * fade = { left, bottom }: fraction of the ink box over which the edge fades in.
+ */
+function fadeSvg(svg, [x, y, w, h], { left = 0, bottom = 0 }) {
+  const open = svg.match(/<svg[^>]*>/);
+  const end = svg.lastIndexOf('</svg>');
+  if (!open || end < 0) throw new Error('fadeSvg: not a single <svg>…</svg> document');
+  const box = `x="${x}" y="${y}" width="${w}" height="${h}"`;
+  const grad = (id, x1, y1, x2, y2) => `<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient>`;
+  const mask = (id, g) => `<mask id="${id}" maskUnits="userSpaceOnUse" ${box}><rect ${box} fill="url(#${g})"/></mask>`;
+  let defs = '', pre = '', post = '';
+  if (left > 0) { defs += grad('cadFadeLg', x, 0, x + w * left, 0) + mask('cadFadeL', 'cadFadeLg'); pre += '<g mask="url(#cadFadeL)">'; post += '</g>'; }
+  if (bottom > 0) { defs += grad('cadFadeBg', 0, y + h, 0, y + h - h * bottom) + mask('cadFadeB', 'cadFadeBg'); pre += '<g mask="url(#cadFadeB)">'; post += '</g>'; }
+  const at = open.index + open[0].length;
+  return svg.slice(0, at) + `<defs>${defs}</defs>` + pre + svg.slice(at, end) + post + svg.slice(end);
+}
 /** <img> of a motif cropped to its ink box, recoloured, at an explicit pixel size. */
-function motifImg(id, color, width, height, style = {}) {
+function motifImg(id, color, width, height, style = {}, fade = null) {
   const m = loadMotifs().motifs[id];
   if (!m) throw new Error(`no illustration for motif "${id}" (vendor/illustrations/poster/motifs.json)`);
   if (!_svg[id]) _svg[id] = fs.readFileSync(path.join(ILLUS, m.file), 'utf8');
-  const svg = _svg[id].replace(/#FFFFFF/gi, color)
+  let svg = _svg[id].replace(/#FFFFFF/gi, color)
     .replace(/viewBox="[^"]*"/, `viewBox="${m.ink.join(' ')}"`)
     .replace(/(<svg[^>]*?)\s(width|height)="[^"]*"/g, '$1').replace(/(<svg[^>]*?)\s(width|height)="[^"]*"/g, '$1');
+  if (fade) svg = fadeSvg(svg, m.ink, fade);
   return { type: 'img', props: { src: 'data:image/svg+xml;base64,' + Buffer.from(svg).toString('base64'), width, height, style } };
 }
 
@@ -281,6 +302,10 @@ const arrow = (color) => ({
   ] },
 });
 
+// The top-right bleed runs behind the header, and the date / slide counter are set in the
+// same tint as the drawing — 12-05: "02" vanished on slide 2, "05 / 05" on slide 5.
+// A pigment-coloured backing keeps them readable whatever is drawn underneath.
+const onArt = (cat, node) => h('div', { display: 'flex', backgroundColor: cat.pigment, borderRadius: 4, paddingTop: 7, paddingBottom: 7, paddingLeft: 10, paddingRight: 10, marginTop: -7, marginBottom: -7, marginRight: -10 }, node);
 const eyebrow = (cat) => row({ alignItems: 'baseline', gap: 13 },
   txt(mono(500, 17, 0.22, cat.tint), cat.idx),
   txt(mono(500, 17, 0.22, '#fff'), cat.label.toUpperCase()),
@@ -326,10 +351,8 @@ function artWide(p, cat, { plateH, copyH }) {
 function artBleed(p, cat, { plateH, copyH }) {
   const id = motifIdFor(p);
   const side = Math.round(Math.max(300, Math.min(plateH * 0.66, W * 0.78, (plateH - copyH - 20) / 0.72)));
-  return h('div', { position: 'absolute', top: 0, right: 0, width: side, height: side, display: 'flex',
-      maskImage: 'linear-gradient(to right, transparent 0%, black 30%)' },
-    h('div', { display: 'flex', width: side, height: side, maskImage: 'linear-gradient(to top, transparent 0%, black 32%)' },
-      motifImg(id, cat.tint, side, side)));
+  // fades live in the SVG, not in CSS masks — see fadeSvg
+  return motifImg(id, cat.tint, side, side, { position: 'absolute', top: 0, right: 0 }, { left: 0.30, bottom: 0.32 });
 }
 const artFor = (p, cat, fit) => {
   const m = loadMotifs().motifs[motifIdFor(p)];
@@ -351,7 +374,7 @@ function slideLead(day, TAX, opts) {
     }),
     row({ alignItems: 'center', justifyContent: 'space-between', ...rule },
       row({ alignItems: 'center', gap: 16 }, mark(40, 35, true), wordmark(26, true)),
-      txt(mono(400, 16, 0.16, cat.tint), day.date),
+      onArt(cat, txt(mono(400, 16, 0.16, cat.tint), day.date)),
     ),
     h('div', { display: 'flex', flexGrow: 1 }),
     row({ alignItems: 'baseline', flexShrink: 0 },
@@ -399,7 +422,7 @@ function slidePaper(p, pos, total, TAX, opts) {
     }),
     row({ alignItems: 'baseline', justifyContent: 'space-between', ...rule },
       eyebrow(cat),
-      txt(mono(400, 16, 0.16, cat.tint), `${String(pos).padStart(2, '0')} / ${String(total).padStart(2, '0')}`),
+      onArt(cat, txt(mono(400, 16, 0.16, cat.tint), `${String(pos).padStart(2, '0')} / ${String(total).padStart(2, '0')}`)),
     ),
     h('div', { display: 'flex', flexGrow: 1 }),
     claimTxt(p.claim, 58),
@@ -521,12 +544,18 @@ async function main() {
   }
   if (process.env.NO_PDF !== '1') {
     const pdf = path.join(outDir, `${day.date}-carousel.pdf`);
-    fs.writeFileSync(pdf, buildPdf(pages));
+    const pdfBytes = buildPdf(pages);
+    fs.writeFileSync(pdf, pdfBytes);
     console.log(`✓ ${path.relative(ROOT, pdf)}  (${pages.length} pages — upload as a LinkedIn document for the swipe carousel)`);
+    // The morning task attaches <date>-carousel.pdf.png (the PDF's bytes as pixels), not the
+    // PDF. Written HERE so the two can't drift: a hand-edited day re-rendered with this
+    // script alone used to leave the old .pdf.png, which still passes its own checksum.
+    fs.writeFileSync(`${pdf}.png`, require('./pdf-to-png').bytesToPng(pdfBytes));
+    console.log(`✓ ${path.relative(ROOT, pdf)}.png  (same bytes, for the in-page attach)`);
   }
 }
 
-module.exports = { loadTaxonomy, validateDay, contrast, missingGlyphs, LIMITS, buildPdf, loadMotifs, motifIdFor };
+module.exports = { loadTaxonomy, validateDay, contrast, missingGlyphs, LIMITS, buildPdf, loadMotifs, motifIdFor, fadeSvg };
 
 if (require.main === module) main().catch((e) => {
   console.error('✗ linkedin-poster:', e.message);
