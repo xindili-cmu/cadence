@@ -37,6 +37,11 @@
  * population. A failed pick is retried; the fallback goes through the same check
  * (specialty default if it passes, else the neutral picture), so nothing reaches
  * the slide unchecked.
+ * Picture log (2026-12-06): poster.review.json records, per slide, every picture
+ * the model offered and why it was refused (`motifTries`), next to the drafted
+ * `motifDrafted` (what the draft shipped — never edited afterwards). If a person
+ * later changes the picture in poster.day.json, write why in that slide's
+ * `motifNote`. `node scripts/poster-picture-stats.js` counts it all.
  *
  * Review state lives in linkedin/<date>/poster.review.json (the day.json itself
  * must stay schema-exact): status "draft" | "approved". An approved day is never
@@ -133,25 +138,26 @@ function checkAgainstSource(copy, it) {
  * Message starts with `motif "` — main() uses that to tell picture errors from copy errors.
  */
 const KIDS = 'child|adolesc|paediatric|pediatric|youth|juvenile|school|\\bteen|cerebral palsy|infant|toddler|\\bboys?\\b|\\bgirls?\\b|\\bkids?\\b';
-function populationError(motif, it) {
+function populationProblem(motif, it) {
   const m = motif && loadMotifs().motifs[motif];
   const pop = m && m.population;
   if (!pop) return null;
   const src = sourceText(it);
   const re = (x) => new RegExp(x, 'i');
-  if (pop.needs && !re(pop.needs).test(src)) return `motif "${motif}" shows ${pop.who}, but this paper's text never says its participants are — pick a picture of the body region, condition or activity instead (or clinician when nothing else fits)`;
+  if (pop.needs && !re(pop.needs).test(src)) return { kind: 'population-not-stated', message: `motif "${motif}" shows ${pop.who}, but this paper's text never says its participants are — pick a picture of the body region, condition or activity instead (or clinician when nothing else fits)` };
   if (pop.clashes) {
     const hit = src.match(re(pop.clashes));
-    if (hit && !(pop.unless && re(pop.unless).test(src))) return `motif "${motif}" shows ${pop.who}, but this paper is about "${hit[0]}" — pick a picture that does not contradict the paper's population`;
+    if (hit && !(pop.unless && re(pop.unless).test(src))) return { kind: 'population-clash', message: `motif "${motif}" shows ${pop.who}, but this paper is about "${hit[0]}" — pick a picture that does not contradict the paper's population` };
   }
   // an adult on a paper about children: judged on the title only — summaries mention
   // "children" in passing, titles name the population
   if (pop.adult) {
     const hit = decode(it.title).match(re(KIDS));
-    if (hit) return `motif "${motif}" shows ${pop.who} (an adult), but this paper is about "${hit[0]}" — pick child, a body region or clinician`;
+    if (hit) return { kind: 'adult-on-children', message: `motif "${motif}" shows ${pop.who} (an adult), but this paper is about "${hit[0]}" — pick child, a body region or clinician` };
   }
   return null;
 }
+const populationError = (motif, it) => (populationProblem(motif, it) || {}).message || null;
 
 /**
  * Does the picture show something this slide is about? (2026-12-06)
@@ -162,18 +168,20 @@ function populationError(motif, it) {
  * `topic`; the summary doesn't count: it mentions many things the slide isn't about), and must
  * not hit its `not` words (forearm electrodes on an ear-stimulation paper). Then the population check.
  */
-function pictureError(motif, it, copy) {
+function pictureProblem(motif, it, copy) {
   const m = motif && loadMotifs().motifs[motif];
   if (!m) return null;                                   // unknown pick → fallbackMotif, not an error
   const re = (x) => new RegExp(x, 'i');
   const head = decode([it.title, (copy || {}).claim, (copy || {}).context].filter(Boolean).join(' . '));
   if (!m.neutral) {
-    if (![].concat(m.topic || []).every((t) => re(t).test(head))) return `motif "${motif}" shows ${m.label}, but neither your claim, your context nor the paper's title is about that — pick a picture of something they name, or clinician when nothing fits`;
+    if (![].concat(m.topic || []).every((t) => re(t).test(head))) return { kind: 'not-named', message: `motif "${motif}" shows ${m.label}, but neither your claim, your context nor the paper's title is about that — pick a picture of something they name, or clinician when nothing fits` };
     const hit = m.not && head.match(re(m.not));
-    if (hit) return `motif "${motif}" shows ${m.label}, which is wrong for "${hit[0]}" — pick the body region, condition or population instead, or clinician`;
+    if (hit) return { kind: 'ruled-out', message: `motif "${motif}" shows ${m.label}, which is wrong for "${hit[0]}" — pick the body region, condition or population instead, or clinician` };
   }
-  return populationError(motif, it);
+  return populationProblem(motif, it);
 }
+/** The message for the model (and the tests); `pictureProblem` also carries the `kind` the picture log records. */
+const pictureError = (motif, it, copy) => (pictureProblem(motif, it, copy) || {}).message || null;
 
 /**
  * The picture when the model's pick is missing, unknown or still wrong after the retries.
@@ -320,6 +328,75 @@ function pickEdition(arg) {
   return path.join(DAILY_DIR, files[files.length - 1]);
 }
 
+/**
+ * Ask the model for the copy and pictures, check them, retry with the violations fed back.
+ * Split out of main() (2026-12-06) so the retry / keep / fallback path runs in npm test with a
+ * scripted model: until then it had only ever been simulated by hand, once.
+ */
+async function draft(date, items, TAX, callLLM, provider) {
+  let feedback = '', copies = null, day = null, errs = [], lastRaw = '', attempts = 0;
+  const MAX_ATTEMPTS = 4;
+  const locked = items.map(() => null);
+  // Copy that passed every rule except its picture (2026-12-06). Pictures are now checked
+  // against the slide's words, so picture errors are common; a retry asked only for a better
+  // picture must not be able to trade good copy for bad and fail the whole carousel. The text
+  // is kept, and later attempts can only change that paper's motif.
+  const keep = items.map(() => null);
+  // Picture log (2026-12-06): every picture the model offered for a paper and why it was refused.
+  // Written to poster.review.json (`motifTries`) so the mismatch rate can be counted from the
+  // repo instead of guessed — scripts/poster-picture-stats.js reads it.
+  const tries = items.map(() => []);
+  const known = loadMotifs().motifs;
+  const paperOf = (e) => +(e.match(/^paper (\d+) /) || [])[1] - 1;
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    attempts = attempt;
+    const raw = await callLLM(SYSTEM, userPrompt(items, feedback), { json: true, jsonObject: true });
+    // A reply with no usable JSON is a failed ATTEMPT, not a fatal error:
+    // retry with a format reminder; only the last attempt's failure is fatal.
+    let got;
+    try {
+      if (!raw) throw new Error(`LLM (${provider}) returned nothing`);
+      got = parseJson(raw);
+    } catch (pe) {
+      lastRaw = String(raw || '');
+      errs = [`${pe.message}`];
+      console.warn(`  attempt ${attempt}: unusable reply (${pe.message}); first 300 chars: ${JSON.stringify(lastRaw.slice(0, 300))}`);
+      if (attempt === MAX_ATTEMPTS) throw new Error(`${pe.message} on all ${MAX_ATTEMPTS} attempts; last reply began: ${JSON.stringify(lastRaw.slice(0, 300))}`);
+      feedback = `Your previous reply was not valid JSON (${pe.message}). Return ONLY the JSON object {"papers":[...]} with all ${items.length} papers, no prose.`;
+      continue;
+    }
+    const aligned = alignCopies(got, items.length);
+    const fresh = aligned.fresh;
+    copies = items.map((_, k) => locked[k] || (keep[k] ? { ...keep[k], motif: (fresh[k] || {}).motif } : fresh[k]));
+    day = buildDay(date, items, copies);
+    // an alignment error only matters for a paper that still needs copy
+    errs = [...aligned.errs.filter((e) => !locked[paperOf(e)] && !keep[paperOf(e)]), ...allErrors(day, items, copies, TAX)];
+    items.forEach((_, k) => {
+      if (locked[k]) return;
+      const offered = (fresh[k] || {}).motif;
+      const prob = typeof offered !== 'string' || !offered ? { kind: 'none-offered' } : !known[offered] ? { kind: 'unknown-id' } : pictureProblem(offered, items[k], copies[k]);
+      tries[k].push({ attempt, motif: typeof offered === 'string' && offered ? offered : null, ...(prob ? { rejected: prob.kind } : {}) });
+      const mine = errs.filter((e) => paperOf(e) === k);
+      if (!mine.length) locked[k] = copies[k];
+      else if (!keep[k] && mine.every(isPictureError)) keep[k] = { claim: copies[k].claim, context: copies[k].context };
+    });
+    if (!errs.length) break;
+    console.warn(`  attempt ${attempt}: ${errs.length} rule violation(s)\n    - ${errs.join('\n    - ')}`);
+    if (attempt >= 2 && errs.every(isPictureError)) break;      // one retry for pictures alone is enough — the fallback below is checked
+    feedback = errs.map((e) => `- ${e}`).join('\n') + '\nShorten every over-long claim well below its limit. Cut words, do not just trim a few letters.\nKeep each paper\'s original "i" number and return ALL papers.';
+  }
+  // Picture-only leftovers must not cost the whole carousel: drop the pick, and buildDay
+  // falls back to a picture that passes the same check (fallbackMotif;
+  // poster.review.json then flags motifFallback for the morning review).
+  if (errs.length && errs.every(isPictureError)) {
+    for (const e of errs) { const k = +e.match(/^paper (\d+) /)[1] - 1; copies[k] = { ...copies[k], motif: undefined }; console.warn(`  ${e} — using the fallback picture`); }
+    day = buildDay(date, items, copies);
+    errs = allErrors(day, items, copies, TAX).filter((e) => !isPictureError(e));
+  }
+  if (errs.length) throw new Error(`draft still breaks ${errs.length} rule(s) after retry:\n  - ${errs.join('\n  - ')}`);
+  return { day, copies, tries, attempts };
+}
+
 async function main() {
   const ed = JSON.parse(fs.readFileSync(pickEdition(process.argv[2]), 'utf8'));
   const outDir = path.join(ROOT, 'linkedin', ed.date);
@@ -340,69 +417,22 @@ async function main() {
     for (const it of items) resolveJournal(it);          // fail before spending LLM budget
 
     const { callLLM, LLM_PROVIDER } = require('./news-refresh.js');
-    let feedback = '', copies = null, day = null, errs = [], lastRaw = '';
-    const MAX_ATTEMPTS = 4;
-    const locked = items.map(() => null);
-    // Copy that passed every rule except its picture (2026-12-06). Pictures are now checked
-    // against the slide's words, so picture errors are common; a retry asked only for a better
-    // picture must not be able to trade good copy for bad and fail the whole carousel. The text
-    // is kept, and later attempts can only change that paper's motif.
-    const keep = items.map(() => null);
-    const paperOf = (e) => +(e.match(/^paper (\d+) /) || [])[1] - 1;
-    for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
-      const raw = await callLLM(SYSTEM, userPrompt(items, feedback), { json: true, jsonObject: true });
-      // A reply with no usable JSON is a failed ATTEMPT, not a fatal error:
-      // retry with a format reminder; only the last attempt's failure is fatal.
-      let got;
-      try {
-        if (!raw) throw new Error(`LLM (${LLM_PROVIDER}) returned nothing`);
-        got = parseJson(raw);
-      } catch (pe) {
-        lastRaw = String(raw || '');
-        errs = [`${pe.message}`];
-        console.warn(`  attempt ${attempt}: unusable reply (${pe.message}); first 300 chars: ${JSON.stringify(lastRaw.slice(0, 300))}`);
-        if (attempt === MAX_ATTEMPTS) throw new Error(`${pe.message} on all ${MAX_ATTEMPTS} attempts; last reply began: ${JSON.stringify(lastRaw.slice(0, 300))}`);
-        feedback = `Your previous reply was not valid JSON (${pe.message}). Return ONLY the JSON object {"papers":[...]} with all ${items.length} papers, no prose.`;
-        continue;
-      }
-      const aligned = alignCopies(got, items.length);
-      const fresh = aligned.fresh;
-      copies = items.map((_, k) => locked[k] || (keep[k] ? { ...keep[k], motif: (fresh[k] || {}).motif } : fresh[k]));
-      day = buildDay(ed.date, items, copies);
-      // an alignment error only matters for a paper that still needs copy
-      errs = [...aligned.errs.filter((e) => !locked[paperOf(e)] && !keep[paperOf(e)]), ...allErrors(day, items, copies, TAX)];
-      items.forEach((_, k) => {
-        if (locked[k]) return;
-        const mine = errs.filter((e) => paperOf(e) === k);
-        if (!mine.length) locked[k] = copies[k];
-        else if (!keep[k] && mine.every(isPictureError)) keep[k] = { claim: copies[k].claim, context: copies[k].context };
-      });
-      if (!errs.length) break;
-      console.warn(`  attempt ${attempt}: ${errs.length} rule violation(s)\n    - ${errs.join('\n    - ')}`);
-      if (attempt >= 2 && errs.every(isPictureError)) break;      // one retry for pictures alone is enough — the fallback below is checked
-      feedback = errs.map((e) => `- ${e}`).join('\n') + '\nShorten every over-long claim well below its limit. Cut words, do not just trim a few letters.\nKeep each paper\'s original "i" number and return ALL papers.';
-    }
-    // Picture-only leftovers must not cost the whole carousel: drop the pick, and buildDay
-    // falls back to a picture that passes the same check (fallbackMotif;
-    // poster.review.json then flags motifFallback for the morning review).
-    if (errs.length && errs.every(isPictureError)) {
-      for (const e of errs) { const k = +e.match(/^paper (\d+) /)[1] - 1; copies[k] = { ...copies[k], motif: undefined }; console.warn(`  ${e} — using the fallback picture`); }
-      day = buildDay(ed.date, items, copies);
-      errs = allErrors(day, items, copies, TAX).filter((e) => !isPictureError(e));
-    }
-    if (errs.length) throw new Error(`draft still breaks ${errs.length} rule(s) after retry:\n  - ${errs.join('\n  - ')}`);
+    const { day, copies, tries, attempts } = await draft(ed.date, items, TAX, callLLM, LLM_PROVIDER);
 
     fs.writeFileSync(path.join(outDir, 'poster.day.json'), JSON.stringify(day, null, 2) + '\n');
     fs.writeFileSync(reviewFile, JSON.stringify({
       status: 'draft',
       draftedAt: new Date().toISOString(),
       provider: LLM_PROVIDER,
+      attempts,
       note: 'Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to "approved".',
       sources: items.map((it, k) => {
         const p = k ? day.supporting[k - 1] : day.lead;
         const picked = (copies[k] || {}).motif;
         const s = { slide: k + 1, title: decode(it.title), url: it.sourceUrl || null, motif: p.motif };
         if (picked !== p.motif) s.motifFallback = true;     // model's pick missing, unknown or rejected → fallbackMotif
+        s.motifDrafted = p.motif;                           // what THIS draft shipped. Never edit it: a later hand change shows up as day.json ≠ motifDrafted
+        s.motifTries = tries[k];                            // every picture offered + why refused (poster-picture-stats.js)
         return s;
       }),
     }, null, 2) + '\n');
@@ -415,6 +445,6 @@ async function main() {
   }
 }
 
-module.exports = { populationError, pictureError, fallbackMotif, checkAgainstSource, resolveJournal, buildDay, parseJson, alignCopies, duplicateErrors, relevance, cleanCopy };
+module.exports = { populationError, pictureError, pictureProblem, fallbackMotif, draft, checkAgainstSource, resolveJournal, buildDay, parseJson, alignCopies, duplicateErrors, relevance, cleanCopy };
 
 if (require.main === module) main().catch((e) => { console.error('✗ linkedin-poster-claims:', e.message); process.exit(1); });

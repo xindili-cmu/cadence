@@ -14,7 +14,8 @@
     "linkedin-brief.js": "2026-09-01 起主消费者是 refresh.yml(每日 full run 生成 post-zh/en.txt 随 cron 提交);Cowork 定时任务 linkedin-daily-post(周一–周五 14:00 PT)从 origin 取产物,本地重跑仅作校验",
     "linkedin-daily-card.js": "同上 → daily-signal.png。进 cron 的原因:Chrome 扩展 file_upload 08-28 起客户端层坏,卡片只能由页面从 raw.githubusercontent 拉取,故必须先在 origin 上",
     "wechat-clip.sh": "Cindy 手动跑,公众号粘贴用(浏览器自动化被微信挡住)。见 PUBLISHING.md",
-    "search-log-report.js": "Cindy 手动跑(周复盘)。读 SEARCH_LOG KV(worker.js /api/ping 写入)出搜索框使用报告——2026-09-09 决策:先量一周搜索意图,再决定要不要建「问证据」bot;止损见 DECISIONS-pending.md"
+    "search-log-report.js": "Cindy 手动跑(周复盘)。读 SEARCH_LOG KV(worker.js /api/ping 写入)出搜索框使用报告——2026-09-09 决策:先量一周搜索意图,再决定要不要建「问证据」bot;止损见 DECISIONS-pending.md",
+    "poster-picture-stats.js": "Cindy / Claude 手动跑(每两周复盘配图,只读离线)。读 cron 每天提交的 linkedin/<date>/poster.review.json(motifDrafted / motifTries / motifFallback / motifNote)和 poster.day.json,数出:模型首选通过率、被打回的原因、兜底率、中性图占比、同日重复、被人改掉的图。2026-12-06 起记录;在此之前没人知道配图的对不准率,规则全凭个案修"
   },
   "oneoff": {
     "_note": "一次性 / 离线工具:人在需要时手动跑,不该有自动消费者。",

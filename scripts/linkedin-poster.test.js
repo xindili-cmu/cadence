@@ -18,13 +18,16 @@
  *     default in the draft; markdown markers are stripped / rejected.
  *     2026-12-06: every picture except the neutral one has a `topic` rule and is
  *     checked against the slide's own words (pictureError); the fallback is checked too.
+ * P7  the draft loop itself, with a scripted model (retry, keep-the-copy, fallback), the
+ *     picture log it writes, and the reader that counts it (poster-picture-stats.js).
  *
  * Pure node: no satori/resvg, no network — safe in every workflow.
  */
 const fs = require('fs');
 const path = require('path');
 const { loadTaxonomy, validateDay, contrast, buildPdf, loadMotifs, motifIdFor, fadeSvg } = require('./linkedin-poster');
-const { checkAgainstSource, alignCopies, duplicateErrors, buildDay, cleanCopy, populationError, pictureError, fallbackMotif } = require('./linkedin-poster-claims');
+const { checkAgainstSource, alignCopies, duplicateErrors, buildDay, cleanCopy, populationError, pictureError, pictureProblem, fallbackMotif, draft } = require('./linkedin-poster-claims');
+const stats = require('./poster-picture-stats');
 
 let fail = 0;
 const ok = (cond, msg) => { console.log(`${cond ? '  ✓' : '  ✗'} ${msg}`); if (!cond) fail++; };
@@ -192,5 +195,53 @@ ok(built.lead.context === 'Why this matters: b.' && built.supporting[0].claim ==
 ok(cleanCopy('don\u2019t stop') === 'don\u2019t stop', 'apostrophes survive the markdown strip');
 ok(validateDay(day(paper({ context: '*Why this matters*: x' })), TAX).some((e) => /markdown/.test(e)), 'markdown in a hand-edited day is rejected by the validator');
 
-if (fail) { console.error(`\n✗ linkedin-poster.test: ${fail} failure(s)`); process.exit(1); }
-console.log('\n✓ linkedin-poster.test: all passed');
+// ── P7: the draft loop with a scripted model, and the picture log (2026-12-06) ─────────────
+// The retry / keep-the-copy / fallback path had only been simulated by hand, once. It now runs
+// here on every cron. The same loop writes the picture log that poster-picture-stats.js counts.
+(async () => {
+  console.log('\nP7. draft loop + picture log');
+  const dItems = [
+    { category: 'orthopedic', journal: 'Clinical Rehabilitation', title: 'Optimal exercise dose in adults with chronic low back pain disorders: a systematic review', summary: 'A systematic review of exercise dose for adults with chronic low back pain found that the best dose is still unclear and that trials rarely report it.' },
+    { category: 'geriatric', journal: 'Clinical Rehabilitation', title: 'Training and cuff parameters in low-load blood flow-restricted resistance training for older adults: a systematic review', summary: 'A systematic review in older adults compared low-load blood flow-restricted resistance training with high-load resistance training; high-load training gave larger strength gains.' },
+  ];
+  const good = [
+    { i: 1, claim: 'Exercise dose for chronic low back pain still needs study.', context: 'A systematic review looked at exercise dose in adults with chronic low back pain.', motif: 'spine' },
+    { i: 2, claim: 'High-load resistance training beats blood flow restriction for strength.', context: 'A systematic review compared resistance training approaches in older adults.', motif: 'strength' },
+  ];
+  const run = async (replies) => {
+    let n = 0; const warn = console.warn; console.warn = () => {};
+    try { return await draft('2026-12-06', dItems, TAX, async () => JSON.stringify({ papers: replies[Math.min(n++, replies.length - 1)] }), 'stub'); } finally { console.warn = warn; }
+  };
+  try {
+    let r = await run([good.map((x) => (x.i === 2 ? { ...x, motif: 'olderex' } : x))]);
+    ok(r.attempts === 1 && r.day.supporting[0].motif === 'olderex' && r.tries[1].length === 1 && !r.tries[1][0].rejected, 'a draft whose pictures fit is accepted on the first attempt and logged as such');
+    // attempt 1: young man on an older-adults paper. attempt 2: right picture, but the claim is now broken.
+    r = await run([good, [good[0], { ...good[1], claim: 'x '.repeat(80), motif: 'olderex' }]]);
+    ok(r.attempts === 2 && r.day.supporting[0].motif === 'olderex' && r.day.supporting[0].claim === good[1].claim, 'a retry asked for a better picture changes the picture only — the accepted copy is kept even if the retry breaks it');
+    ok(r.tries[1][0].motif === 'strength' && r.tries[1][0].rejected === 'population-clash' && r.tries[1][1].motif === 'olderex' && !r.tries[1][1].rejected && r.tries[0].length === 1, 'the picture log records each offer and why it was refused; an accepted paper is not logged again');
+    r = await run([good, good, good, good]);
+    const fb = r.day.supporting[0].motif;
+    ok(r.attempts === 2 && r.copies[1].motif === undefined && fb !== 'strength' && !pictureError(fb, dItems[1], good[1]), 'a picture still wrong after one retry stops the retries and falls back to a picture that passes (no failed carousel, no third LLM call)');
+    r = await run([[good[0], { ...good[1], motif: 'unicorn' }]]);
+    ok(r.tries[1][0].rejected === 'unknown-id' && !pictureError(r.day.supporting[0].motif, dItems[1], good[1]), 'an invented picture id is logged as unknown-id and replaced by the fallback');
+    ok(pictureProblem('estim', ...P('Transcutaneous auricular electrical stimulation for arm recovery after stroke', 'Ear stimulation may help the arm after stroke.')).kind === 'ruled-out' && pictureProblem('app', ...cpStrength).kind === 'not-named' && pictureProblem('aquatic', ...P('Aquatic plyometrics in adolescent patellofemoral pain syndrome', 'Aquatic plyometrics beat land exercise for adolescent knee pain.')).kind === 'adult-on-children', 'every refusal carries a kind the stats can count');
+    // the stats reader — fed objects, not files: this test also runs where nothing is writable
+    const neutralIds = new Set(ids.filter((id) => MOT.motifs[id].neutral));
+    const slides = [
+      ...stats.slidesOf('2026-11-30', { lead: { claim: 'text-only day' }, supporting: [] }, { sources: [{ slide: 1, title: 'no picture' }] }, neutralIds),
+      ...stats.slidesOf('2026-12-05', { lead: { motif: 'cane' }, supporting: [] }, { sources: [{ slide: 1, title: 'old', motif: 'cane' }] }, neutralIds),
+      ...stats.slidesOf('2026-12-08', { lead: { motif: 'spine' }, supporting: [{ motif: 'clinician' }, { motif: 'clinician' }] }, { sources: [
+        { slide: 1, title: 'a', motif: 'spine', motifDrafted: 'spine', motifTries: [{ attempt: 1, motif: 'spine' }] },
+        { slide: 2, title: 'b', motif: 'clinician', motifDrafted: 'manual', motifNote: 'burns, not massage', motifTries: [{ attempt: 1, motif: 'manual' }] },
+        { slide: 3, title: 'c', motif: 'clinician', motifDrafted: 'clinician', motifFallback: true, motifTries: [{ attempt: 1, motif: 'runner', rejected: 'not-named' }, { attempt: 2, motif: 'runner', rejected: 'not-named' }] },
+      ] }, neutralIds),
+    ];
+    const sum = stats.summarise(slides);
+    ok(sum.slides === 4 && sum.trackedSlides === 3 && sum.firstPickAccepted === 2 && sum.retried === 1 && sum.fallback === 1, 'stats: counts first-pick acceptance, retries and fallbacks on logged slides; older and text-only days are not miscounted');
+    ok(sum.changedByHand.length === 1 && sum.changedByHand[0].drafted === 'manual' && sum.changedByHand[0].published === 'clinician' && sum.changedByHand[0].note === 'burns, not massage', 'stats: a picture changed by a person shows up even when review.json\'s own `motif` was synced to the new one');
+    ok(sum.neutral === 2 && sum.repeats.length === 1 && sum.refusedByKind['not-named'] === 2 && /burns, not massage/.test(stats.report(slides)), 'stats: neutral pictures, same-day repeats and refusal reasons are reported');
+  } catch (e) { ok(false, `P7 threw: ${e.stack || e.message}`); }
+
+  if (fail) { console.error(`\n✗ linkedin-poster.test: ${fail} failure(s)`); process.exit(1); }
+  console.log('\n✓ linkedin-poster.test: all passed');
+})();
