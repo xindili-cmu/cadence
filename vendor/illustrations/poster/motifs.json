@@ -1,5 +1,5 @@
 {
- "_about": "Poster illustrations (single-colour #FFFFFF vectors, recoloured at render time). id = what poster.day.json stores in `motif`; `use` is shown to the LLM that picks one per paper; ink = [x, y, w, h] tight bounding box of the drawing in the SVG's own coordinates (the renderer crops to it and sizes every motif to the same ink area). Source: Cadence-Evidence-Illustrations (01-30) + Additions (31-34), 2026-12-04 + Additions (35-37), 2026-12-06. Checked by linkedin-poster.test.js P6. fullFrame = close-up that fills its square canvas (cut on all sides; every motif since 2026-12-05, ink = the file's own viewBox); rendered as a top-right bleed with faded left/bottom edges. wide = centred subject: spans the full slide width instead (focusY = height 0 top…1 bottom of what matters, kept in view when cropped). 2026-12-06: brain is no longer wide — its full-width crop showed only a strip of folds (unrecognisable on slide 01, whose band is short); it now uses the top-right bleed like the other close-ups. population (2026-12-06) = who a people-picture shows: `needs` = the paper's own text must match this regex (child, cane), `clashes` = must not match it unless `unless` also matches (runner = a woman, strength = a younger man). Checked in linkedin-poster-claims.js; a clash is retried, then replaced by the specialty default. topic (2026-12-06) = what a picture shows, as a regex the slide's own words must match: the claim, the context or the paper's title has to name it (a list = every entry must match); `not` = words that rule it out (estim is a forearm: never ear, brain or leg stimulation). population.adult = the picture shows an adult: never for a paper about children or adolescents. neutral = shows no body part, treatment or patient, so it needs no topic. fallback = the neutral picture. When the model's pick is missing or fails these checks, the draft takes the passing picture named earliest on the slide, else this one (fallbackMotif in linkedin-poster-claims.js) — categoryDefault is no longer used for drafts, only by the renderer for old or hand-edited days that carry no motif. All enforced by pictureError() in linkedin-poster-claims.js.",
+ "_about": "Poster illustrations (single-colour #FFFFFF vectors, recoloured at render time). id = what poster.day.json stores in `motif`; `use` is shown to the LLM that picks one per paper; ink = [x, y, w, h] tight bounding box of the drawing in the SVG's own coordinates (the renderer crops to it and sizes every motif to the same ink area). Source: Cadence-Evidence-Illustrations (01-30) + Additions (31-34), 2026-12-04 + Additions (35-37), 2026-12-06 + Additions (38-49), 2026-12-06 (47 redrawn the same day: a face in the frame's top-right corner sits under the date chip on slide 1 — keep faces in the upper-left). Checked by linkedin-poster.test.js P6. fullFrame = close-up that fills its square canvas (cut on all sides; every motif since 2026-12-05, ink = the file's own viewBox); rendered as a top-right bleed with faded left/bottom edges. wide = centred subject: spans the full slide width instead (focusY = height 0 top…1 bottom of what matters, kept in view when cropped). 2026-12-06: brain is no longer wide — its full-width crop showed only a strip of folds (unrecognisable on slide 01, whose band is short); it now uses the top-right bleed like the other close-ups. population (2026-12-06) = who a people-picture shows: `needs` = the paper's own text must match this regex (child, cane), `clashes` = must not match it unless `unless` also matches (runner = a woman, strength = a younger man). Checked in linkedin-poster-claims.js; a clash is retried, then replaced by the specialty default. topic (2026-12-06) = what a picture shows, as a regex the slide's own words must match: the claim, the context or the paper's title has to name it (a list = every entry must match); `not` = words that rule it out (estim is a forearm: never ear, brain or leg stimulation). population.adult = the picture shows an adult: never for a paper about children or adolescents. neutral = shows no body part, treatment or patient, so it needs no topic. fallback = the neutral picture. When the model's pick is missing or fails these checks, the draft takes the passing picture named earliest on the slide, else this one (fallbackMotif in linkedin-poster-claims.js) — categoryDefault is no longer used for drafts, only by the renderer for old or hand-edited days that carry no motif. All enforced by pictureError() in linkedin-poster-claims.js.",
  "motifs": {
   "knee": {
    "file": "01-knee-joint.svg",
@@ -91,7 +91,7 @@
   "foot": {
    "file": "07-foot-and-ankle.svg",
    "label": "foot and ankle",
-   "use": "ankle sprain, Achilles tendon, plantar heel pain, foot or ankle surgery",
+   "use": "ankle sprain, Achilles tendon, plantar heel pain, foot or ankle surgery — for ankle-foot orthoses pick afo",
    "ink": [
     4,
     4,
@@ -327,7 +327,7 @@
   "wearable": {
    "file": "22-wrist-sensor.svg",
    "label": "wrist sensor",
-   "use": "wearable sensors, activity tracking, accelerometers, monitoring",
+   "use": "wrist-worn sensors and activity trackers, step counts, monitoring of daily activity or arm use (picture: a smartwatch) — for sensors on the legs or gait analysis pick legsensor",
    "ink": [
     4,
     4,
@@ -340,7 +340,7 @@
   "estim": {
    "file": "23-electrical-stimulation.svg",
    "label": "electrode pads on the forearm",
-   "use": "electrical stimulation with pads ON THE ARM OR HAND (NMES, TENS, FES; picture: forearm) — for leg or trunk stimulation pick that body region; for ear/vagus stimulation pick ear; never for brain stimulation",
+   "use": "electrical stimulation with pads ON THE ARM OR HAND (NMES, TENS, FES; picture: forearm) — for leg stimulation pick legstim, for the trunk pick that body region; for ear/vagus stimulation pick ear; never for brain stimulation",
    "ink": [
     4,
     4,
@@ -414,7 +414,7 @@
   "cane": {
    "file": "28-walking-with-a-cane.svg",
    "label": "older woman with a cane",
-   "use": "older adults (picture: an older woman with a cane), frailty, sarcopenia, falls risk, ageing and care of older people — for exercise or strength training in older adults pick olderex",
+   "use": "older adults (picture: an older woman with a cane), frailty, sarcopenia, falls risk, ageing and care of older people — for exercise or strength training pick olderex (a man) or chairrise (a woman)",
    "ink": [
     0,
     0,
@@ -434,7 +434,7 @@
   "child": {
    "file": "29-parent-and-child.svg",
    "label": "parent and child",
-   "use": "children and adolescents, paediatrics, families — not infants",
+   "use": "children and adolescents, paediatrics, families (picture: a young child with a parent) — not infants; for teenage athletes pick teen, for cerebral palsy or walking aids pick cpwalker",
    "ink": [
     0,
     0,
@@ -451,7 +451,7 @@
   "clinician": {
    "file": "30-clinical-assessment.svg",
    "label": "clinician with clipboard",
-   "use": "clinical practice, workforce, clinician education or training, assessment tools, guidelines, surveys of clinicians, rehabilitation needs or service use — and the neutral fallback when nothing else fits (it shows no treatment, so it can't misstate one)",
+   "use": "clinical practice, workforce, clinician education or training, guidelines, surveys of clinicians, rehabilitation needs or service use (for questionnaires and rating scales pick scale, for hospital care pick bedside) — and the neutral fallback when nothing else fits (it shows no treatment, so it can't misstate one)",
    "ink": [
     0,
     0,
@@ -538,7 +538,7 @@
   "olderex": {
    "file": "35-older-adult-exercise.svg",
    "label": "older man exercising with a resistance band",
-   "use": "exercise, resistance or strength training and physical activity programmes in older adults (picture: an older man) — for frailty, falls risk or care without an exercise focus pick cane",
+   "use": "exercise, resistance or strength training and physical activity programmes in older adults (picture: an older man) — for older women pick chairrise; for frailty, falls risk or care without an exercise focus pick cane",
    "ink": [
     4,
     4,
@@ -587,6 +587,196 @@
    ],
    "fullFrame": true,
    "topic": "\\bland(ing|ings)?\\b|jump|plyometr|cutting|injury prevention|neuromuscular training|return to (sport|play|duty|competition)|tactical|military|soldier|athlet"
+  },
+  "scale": {
+   "file": "38-rating-scale.svg",
+   "label": "hand filling in a rating scale",
+   "use": "questionnaires, rating scales and patient-reported outcome measures (their development, psychometrics, translation) and questionnaire surveys — not tests done with an instrument (dynamometer, sensor)",
+   "ink": [
+    0,
+    0,
+    3800,
+    3800
+   ],
+   "fullFrame": true,
+   "topic": "(?<!large-|full-)\\bscales?\\b|questionnaire|psychometric|measurement propert|outcome measure|patient-reported|\\bPROMs?\\b|cross-cultural|\\bsurvey|\\bitems?\\b|self-report"
+  },
+  "bedside": {
+   "file": "39-bedside-support.svg",
+   "label": "patient on the edge of a hospital bed, supported by a clinician",
+   "use": "in-hospital and acute-care rehabilitation: inpatients, early mobilisation, intensive care, the days after surgery, discharge, readmission and care transitions",
+   "ink": [
+    0,
+    0,
+    3800,
+    3800
+   ],
+   "fullFrame": true,
+   "topic": "inpatient|hospitali[sz]|in-hospital|\\bhospitals?\\b|\\bacute (care|stroke|phase|rehab)|discharge|\\bICU\\b|intensive care|critical(ly)? (care|ill)|\\bwards?\\b|bedside|early (mobili[sz]|rehab)|care transition|readmission"
+  },
+  "data": {
+   "file": "40-motion-tracking-laptop.svg",
+   "label": "laptop showing a motion-tracking skeleton and a chart",
+   "use": "AI, machine-learning and prediction models, algorithms, video-based or markerless movement analysis, computer simulation and data analysis",
+   "ink": [
+    0,
+    0,
+    3800,
+    3800
+   ],
+   "fullFrame": true,
+   "topic": "machine learning|artificial intelligence|\\bAI\\b|deep learning|neural network|algorithm|predict(ion|ive) model|computer vision|markerless|video-based|pose estimation|language model|\\bLLMs?\\b|ChatGPT|digital twin|simulation|data-driven"
+  },
+  "matex": {
+   "file": "41-bridge-pose.svg",
+   "label": "bridge exercise on a mat",
+   "use": "floor or mat exercise: Pilates, yoga, core stability, motor control exercise, stretching, bridging, and exercise therapy programmes in general when no body region or population picture fits — not tai chi, aerobic or machine-based exercise",
+   "ink": [
+    0,
+    0,
+    3800,
+    3800
+   ],
+   "fullFrame": true,
+   "topic": "pilates|yoga|\\bcore\\b|motor control exercis|stretch|\\bmat\\b|bridge (exercise|pose)|bridging exercise|glute|exercise therapy|therapeutic exercise|exercise (dose|prescription|program)|home exercise|suspension",
+   "not": "aquatic|\\bpool\\b|hydrotherap|tai chi|cycling|treadmill"
+  },
+  "legtest": {
+   "file": "42-shin-dynamometer.svg",
+   "label": "seated leg pushing against a dynamometer",
+   "use": "leg strength testing: dynamometry, isokinetic or isometric tests, peak torque, quadriceps or knee-extensor strength, limb symmetry — for handgrip pick hand",
+   "ink": [
+    0,
+    0,
+    3800,
+    3800
+   ],
+   "fullFrame": true,
+   "topic": "dynamomet|isokinetic|isometric|peak torque|quadriceps|knee[- ]extens|limb symmetry|\\bLSI\\b|strength (test|assess|measur)|force and power testing|muscle inhibition",
+   "not": "handgrip|grip strength|hand[- ]held"
+  },
+  "legsensor": {
+   "file": "43-wearable-motion-sensors.svg",
+   "label": "legs with strap-on motion sensors",
+   "use": "movement sensors worn on the legs or feet, IMUs, instrumented gait or motion analysis, lab biomechanics of walking, running or the knee — for a wrist-worn tracker or arm use pick wearable",
+   "ink": [
+    0,
+    0,
+    3800,
+    3800
+   ],
+   "fullFrame": true,
+   "topic": "\\bIMUs?\\b|inertial|wearable (sensor|ultrasound|biofeedback)|sensor-based|instrumented|gait analysis|motion (analysis|capture)|acceleromet|insole|biomechanic|kinematic",
+   "not": "upper[- ]?(limb|extremit)|wrist|smartwatch|observational"
+  },
+  "teen": {
+   "file": "44-teenage-athlete.svg",
+   "label": "teenage athlete seen from behind",
+   "use": "adolescent and youth athletes, school sport (picture: a teenage boy from behind) — not young children (pick child)",
+   "ink": [
+    0,
+    0,
+    3800,
+    3800
+   ],
+   "fullFrame": true,
+   "population": {
+    "who": "a teenage boy",
+    "needs": "adolesc|youth|\\bteen|junior|high[- ]school|young (athlet|player)",
+    "clashes": "female|women|\\bgirls?\\b",
+    "unless": "\\bmale\\b|\\bmen\\b|\\bboys?\\b|both sexes|sex differences"
+   },
+   "topic": [
+    "adolesc|youth|\\bteen|junior|high[- ]school|young (athlet|player)",
+    "athlet|player|\\bsports?\\b|basketball|handball|football|soccer|volleyball"
+   ]
+  },
+  "hamstring": {
+   "file": "45-hamstrings.svg",
+   "label": "muscles of the back of the thigh",
+   "use": "hamstring injury and rehabilitation, Nordic hamstring exercise, thigh muscle strain",
+   "ink": [
+    0,
+    0,
+    3800,
+    3800
+   ],
+   "fullFrame": true,
+   "topic": "hamstring|posterior thigh|nordic|thigh (muscle|strain|injur)"
+  },
+  "legstim": {
+   "file": "46-thigh-electrode-pads.svg",
+   "label": "electrode pads on the thigh",
+   "use": "electrical stimulation of the leg (NMES, FES, TENS on the quadriceps or lower limb, FES cycling) — for the arm pick estim, for the ear pick ear, never for brain or whole-body stimulation",
+   "ink": [
+    0,
+    0,
+    3800,
+    3800
+   ],
+   "fullFrame": true,
+   "topic": [
+    "electrical stimulation|\\bNMES\\b|\\bTENS\\b|\\bFES\\b|electro(myo)?stimul|electrode",
+    "lower[- ]?(limb|extremit)|\\blegs?\\b|knee|quadriceps|thigh|gait|walk|cycling|foot drop"
+   ],
+   "not": "auricular|vagus|\\bt?a?VNS\\b|transcranial|brain stimulation|tDCS|\\bTMS\\b|deep brain|whole-body"
+  },
+  "chairrise": {
+   "file": "47-chair-rise.svg",
+   "label": "older woman rising from a chair",
+   "use": "older women: exercise, strength or function (picture: an older woman doing a sit-to-stand); sit-to-stand or chair-based tests and exercise in older adults — for an older man exercising pick olderex",
+   "ink": [
+    0,
+    0,
+    3800,
+    3800
+   ],
+   "fullFrame": true,
+   "population": {
+    "who": "an older woman",
+    "needs": "\\bolder\\b|elderly|\\bage?ing\\b|geriatric|frail|sarcopeni|\\bseniors?\\b|\\boldest\\b|nursing home|community-dwelling|postmenopaus",
+    "clashes": "\\bmale\\b|\\bmen\\b",
+    "unless": "female|women",
+    "adult": true
+   },
+   "topic": [
+    "sit-to-stand|chair|5STS|\\bSTS\\b|timed up and go|\\bTUG\\b|exercis|training|physical (activity|function|performance)|strength|resistance|mobility",
+    "\\bolder\\b|elderly|\\bage?ing\\b|geriatric|frail|sarcopeni|\\bseniors?\\b|\\boldest\\b|nursing home|community-dwelling|postmenopaus"
+   ]
+  },
+  "cpwalker": {
+   "file": "48-posterior-walker.svg",
+   "label": "child with ankle braces using a posterior walker",
+   "use": "children with cerebral palsy or other physical disabilities: walking, gait training, walking aids, orthoses, mobility",
+   "ink": [
+    0,
+    0,
+    3200,
+    3200
+   ],
+   "fullFrame": true,
+   "population": {
+    "who": "a child",
+    "needs": "child|adolesc|paediatric|pediatric|youth|juvenile|school|\\bteen|cerebral palsy|infant|toddler|\\bboys?\\b|\\bgirls?\\b|\\bkids?\\b"
+   },
+   "topic": [
+    "child|adolesc|paediatric|pediatric|youth|juvenile|school|\\bteen|cerebral palsy|infant|toddler|\\bboys?\\b|\\bgirls?\\b|\\bkids?\\b",
+    "cerebral palsy|\\bCP\\b|walker|gait|walk|physical disabilit|ortho(sis|ses|tic)|mobility|ambula|brac(e|es|ing)\\b"
+   ]
+  },
+  "afo": {
+   "file": "49-ankle-foot-orthosis.svg",
+   "label": "ankle-foot orthosis in a shoe",
+   "use": "ankle-foot orthoses (AFOs), lower-leg bracing, foot drop — not spinal, knee or upper-limb braces",
+   "ink": [
+    0,
+    0,
+    3800,
+    3800
+   ],
+   "fullFrame": true,
+   "topic": "\\bAFOs?\\b|ankle[- ]foot ortho|ortho(sis|ses|tic)|foot drop|ankle brac",
+   "not": "scolio|spinal|spine|knee brac|wrist|upper[- ]?(limb|extremit)|(?<!(dual|two|three|four|single|multi|parallel)-)\\barms?\\b(?! (trial|study|design|RCT|random|parallel))|(?<!first-)\\bhands?\\b(?![- ](on|free)\\b)"
   }
  },
  "categoryDefault": {
