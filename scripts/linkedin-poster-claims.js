@@ -29,8 +29,14 @@
  * from the closed list in vendor/illustrations/poster/motifs.json. It travels
  * in the same object as that paper's claim (aligned by "i", like the copy), so
  * it can't drift onto another slide. An unknown/missing pick is NOT a rule
- * violation worth a retry — it falls back to the specialty's default motif and
- * poster.review.json marks it `motifFallback: true` for the morning review.
+ * violation worth a retry — it falls back (fallbackMotif) and poster.review.json
+ * marks it `motifFallback: true` for the morning review.
+ * Picture vs text (2026-12-06): every pick is checked by pictureError() — the
+ * slide's own words or the paper's title must name what the picture shows
+ * (motifs.json `topic` / `not`), and people pictures must fit the paper's
+ * population. A failed pick is retried; the fallback goes through the same check
+ * (specialty default if it passes, else the neutral picture), so nothing reaches
+ * the slide unchecked.
  *
  * Review state lives in linkedin/<date>/poster.review.json (the day.json itself
  * must stay schema-exact): status "draft" | "approved". An approved day is never
@@ -112,7 +118,7 @@ function checkAgainstSource(copy, it) {
   // 2's claim — every other rule passed.) Backtest over 35 editions: genuine copy
   // scores >= 0.53, copy paired with the wrong paper <= 0.54 only for same-topic
   // neighbours and 0.00-0.08 for the two real mix-ups; 0.35 separates them.
-  const pe = populationError(copy.motif, it);
+  const pe = pictureError(copy.motif, it, copy);
   if (pe) errs.push(pe);
   const rel = relevance(copy, it);
   if (rel != null && rel < MIN_RELEVANCE) errs.push(`claim/context do not match this paper's title or summary (only ${Math.round(rel * 100)}% of their key words appear there) — you may have written another paper's copy here; rewrite it from THIS paper's text`);
@@ -126,6 +132,7 @@ function checkAgainstSource(copy, it) {
  * said "children" for child; the model picked it anyway when nothing else fitted — so check it.
  * Message starts with `motif "` — main() uses that to tell picture errors from copy errors.
  */
+const KIDS = 'child|adolesc|paediatric|pediatric|youth|juvenile|school|\\bteen|cerebral palsy|infant|toddler|\\bboys?\\b|\\bgirls?\\b|\\bkids?\\b';
 function populationError(motif, it) {
   const m = motif && loadMotifs().motifs[motif];
   const pop = m && m.population;
@@ -137,7 +144,54 @@ function populationError(motif, it) {
     const hit = src.match(re(pop.clashes));
     if (hit && !(pop.unless && re(pop.unless).test(src))) return `motif "${motif}" shows ${pop.who}, but this paper is about "${hit[0]}" — pick a picture that does not contradict the paper's population`;
   }
+  // an adult on a paper about children: judged on the title only — summaries mention
+  // "children" in passing, titles name the population
+  if (pop.adult) {
+    const hit = decode(it.title).match(re(KIDS));
+    if (hit) return `motif "${motif}" shows ${pop.who} (an adult), but this paper is about "${hit[0]}" — pick child, a body region or clinician`;
+  }
   return null;
+}
+
+/**
+ * Does the picture show something this slide is about? (2026-12-06)
+ * Only people pictures were checked until now, so a phone could sit above a strength-training
+ * trial (12-06 slide 3) and the specialty default (a knee for any orthopaedic paper, a massage
+ * for any manual-therapy one) went out unchecked. Now every picture except the neutral one must
+ * be NAMED by what the reader sees — claim or context — or by the paper's title (motifs.json
+ * `topic`; the summary doesn't count: it mentions many things the slide isn't about), and must
+ * not hit its `not` words (forearm electrodes on an ear-stimulation paper). Then the population check.
+ */
+function pictureError(motif, it, copy) {
+  const m = motif && loadMotifs().motifs[motif];
+  if (!m) return null;                                   // unknown pick → fallbackMotif, not an error
+  const re = (x) => new RegExp(x, 'i');
+  const head = decode([it.title, (copy || {}).claim, (copy || {}).context].filter(Boolean).join(' . '));
+  if (!m.neutral) {
+    if (![].concat(m.topic || []).every((t) => re(t).test(head))) return `motif "${motif}" shows ${m.label}, but neither your claim, your context nor the paper's title is about that — pick a picture of something they name, or clinician when nothing fits`;
+    const hit = m.not && head.match(re(m.not));
+    if (hit) return `motif "${motif}" shows ${m.label}, which is wrong for "${hit[0]}" — pick the body region, condition or population instead, or clinician`;
+  }
+  return populationError(motif, it);
+}
+
+/**
+ * The picture when the model's pick is missing, unknown or still wrong after the retries.
+ * Not the specialty default any more (2026-12-06: a knee for every orthopaedic paper, a woman
+ * running for every sports one). Of the pictures that PASS pictureError for this slide, take the
+ * one the reader meets first — named earliest in the claim, then the context, then the title;
+ * if none passes, the neutral picture (motifs.json `fallback`).
+ */
+function fallbackMotif(it, copy) {
+  const M = loadMotifs();
+  const text = decode([(copy || {}).claim, (copy || {}).context, it.title].filter(Boolean).join(' . '));
+  let best = null, at = Infinity;
+  for (const [id, m] of Object.entries(M.motifs)) {
+    if (m.neutral || pictureError(id, it, copy)) continue;
+    const hit = text.match(new RegExp([].concat(m.topic)[0], 'i'));
+    if (hit && hit.index < at) { best = id; at = hit.index; }
+  }
+  return best || M.fallback;
 }
 const isPictureError = (e) => /^paper \d+ motif "/.test(e);
 
@@ -202,7 +256,7 @@ const SYSTEM = `You write the copy for a daily LinkedIn poster that summarises p
 For each paper you get its raw title, summary and curator note. Write:
 - "claim": ONE sentence (paper 1: AT MOST 80 characters; papers 2-5: AT MOST 90 characters; spaces count, hard limit, count them, shorter is better) a clinician can act on or would stop scrolling for. Plain language, lead with the clinical point, not the jargon. It must NOT restate the title. It may be a question if the paper asks one and does not answer it.
 - "context": ONE sentence (max 200 characters), italic "why this matters": what the study actually looked at.
-- "motif": the id of ONE illustration from the list below. It is printed large directly above YOUR claim, so pick what a reader of that headline expects to see: the population, activity or intervention the claim names — not anatomy the paper measured but the claim doesn't mention (e.g. "tactical athletes … high-intensity training" → landing, not knee; "motivational interviewing" → talk, not brain). Never use the specialty label alone. Give each paper of the day a different illustration unless nothing else fits. A treatment picture (manual, needling, estim, talk, app, vr, aquatic…) says that treatment was given: never use one as a filler for a paper about something else — when nothing fits, use clinician. The picture must never misstate the intervention: if no illustration shows it applied where it really is (e.g. an arm prosthesis, a shockwave or laser device, an AI model), pick the body region, condition or population instead (e.g. brain for stroke, hand for arm function). It must also match how the intervention is delivered: an app, online or digital programme is app, never two people talking. Pictures of people show one age and sex — child = a young child, cane = an older woman, olderex = an older man, runner = a woman, strength = a younger man: pick one only if the paper's own text is about that population, otherwise pick a body region, condition, activity or clinician.
+- "motif": the id of ONE illustration from the list below. It is printed large directly above YOUR claim, so pick what a reader of that headline expects to see: the population, activity or intervention the claim names — not anatomy the paper measured but the claim doesn't mention (e.g. "tactical athletes … high-intensity training" → landing, not knee; "motivational interviewing" → talk, not brain). Never use the specialty label alone. Your claim, your context or the paper's title must name what the picture shows — this is checked, and a picture they don't name is rejected. Give each paper of the day a different illustration unless nothing else fits. A treatment picture (manual, needling, estim, talk, app, vr, aquatic…) says that treatment was given: never use one as a filler for a paper about something else — when nothing fits, use clinician. The picture must never misstate the intervention: if no illustration shows it applied where it really is (e.g. an arm prosthesis, a shockwave or laser device, an AI model), pick the body region, condition or population instead (e.g. brain for stroke, hand for arm function). It must also match how the intervention is delivered: an app, online or digital programme is app, never two people talking. Pictures of people show one age and sex — child = a young child, cane = an older woman, olderex = an older man, strength = a younger man, wheelchair = a man, runner / balance / cycling / aquatic / vr = an adult woman: pick one only if the paper's own text is about that population, otherwise pick a body region, condition, activity or clinician.
 ${motifMenu()}
 HARD RULES:
 1. Use ONLY facts stated in the provided text. Never add numbers, sample sizes, effect sizes, percentages, durations or study designs that are not written there. When unsure, leave the detail out.
@@ -243,7 +297,7 @@ function buildDay(date, items, copies) {
       journal: resolveJournal(it),
     };
     const M = loadMotifs();
-    p.motif = M.motifs[c.motif] ? c.motif : M.categoryDefault[it.category];
+    p.motif = M.motifs[c.motif] ? c.motif : fallbackMotif(it, c);
     if (it.tech === true) p.tech = true;
     if (Number.isInteger(it.curatedScore)) p.signal = it.curatedScore;
     if (it.sourceUrl) p.url = it.sourceUrl;
@@ -289,6 +343,12 @@ async function main() {
     let feedback = '', copies = null, day = null, errs = [], lastRaw = '';
     const MAX_ATTEMPTS = 4;
     const locked = items.map(() => null);
+    // Copy that passed every rule except its picture (2026-12-06). Pictures are now checked
+    // against the slide's words, so picture errors are common; a retry asked only for a better
+    // picture must not be able to trade good copy for bad and fail the whole carousel. The text
+    // is kept, and later attempts can only change that paper's motif.
+    const keep = items.map(() => null);
+    const paperOf = (e) => +(e.match(/^paper (\d+) /) || [])[1] - 1;
     for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
       const raw = await callLLM(SYSTEM, userPrompt(items, feedback), { json: true, jsonObject: true });
       // A reply with no usable JSON is a failed ATTEMPT, not a fatal error:
@@ -307,19 +367,26 @@ async function main() {
       }
       const aligned = alignCopies(got, items.length);
       const fresh = aligned.fresh;
-      copies = items.map((_, k) => locked[k] || fresh[k]);
+      copies = items.map((_, k) => locked[k] || (keep[k] ? { ...keep[k], motif: (fresh[k] || {}).motif } : fresh[k]));
       day = buildDay(ed.date, items, copies);
       // an alignment error only matters for a paper that still needs copy
-      errs = [...aligned.errs.filter((e) => !locked[+e.match(/^paper (\d+) /)[1] - 1]), ...allErrors(day, items, copies, TAX)];
-      items.forEach((_, k) => { if (!locked[k] && !errs.some((e) => e.startsWith(`paper ${k + 1} `))) locked[k] = copies[k]; });
+      errs = [...aligned.errs.filter((e) => !locked[paperOf(e)] && !keep[paperOf(e)]), ...allErrors(day, items, copies, TAX)];
+      items.forEach((_, k) => {
+        if (locked[k]) return;
+        const mine = errs.filter((e) => paperOf(e) === k);
+        if (!mine.length) locked[k] = copies[k];
+        else if (!keep[k] && mine.every(isPictureError)) keep[k] = { claim: copies[k].claim, context: copies[k].context };
+      });
       if (!errs.length) break;
       console.warn(`  attempt ${attempt}: ${errs.length} rule violation(s)\n    - ${errs.join('\n    - ')}`);
+      if (attempt >= 2 && errs.every(isPictureError)) break;      // one retry for pictures alone is enough — the fallback below is checked
       feedback = errs.map((e) => `- ${e}`).join('\n') + '\nShorten every over-long claim well below its limit. Cut words, do not just trim a few letters.\nKeep each paper\'s original "i" number and return ALL papers.';
     }
-    // Picture-only leftovers must not cost the whole carousel: use the specialty default
-    // (poster.review.json then flags motifFallback for the morning review).
+    // Picture-only leftovers must not cost the whole carousel: drop the pick, and buildDay
+    // falls back to a picture that passes the same check (fallbackMotif;
+    // poster.review.json then flags motifFallback for the morning review).
     if (errs.length && errs.every(isPictureError)) {
-      for (const e of errs) { const k = +e.match(/^paper (\d+) /)[1] - 1; copies[k] = { ...copies[k], motif: undefined }; console.warn(`  ${e} — using the specialty default`); }
+      for (const e of errs) { const k = +e.match(/^paper (\d+) /)[1] - 1; copies[k] = { ...copies[k], motif: undefined }; console.warn(`  ${e} — using the fallback picture`); }
       day = buildDay(ed.date, items, copies);
       errs = allErrors(day, items, copies, TAX).filter((e) => !isPictureError(e));
     }
@@ -335,7 +402,7 @@ async function main() {
         const p = k ? day.supporting[k - 1] : day.lead;
         const picked = (copies[k] || {}).motif;
         const s = { slide: k + 1, title: decode(it.title), url: it.sourceUrl || null, motif: p.motif };
-        if (picked !== p.motif) s.motifFallback = true;     // model's pick missing/unknown → specialty default
+        if (picked !== p.motif) s.motifFallback = true;     // model's pick missing, unknown or rejected → fallbackMotif
         return s;
       }),
     }, null, 2) + '\n');
@@ -348,6 +415,6 @@ async function main() {
   }
 }
 
-module.exports = { populationError, checkAgainstSource, resolveJournal, buildDay, parseJson, alignCopies, duplicateErrors, relevance, cleanCopy };
+module.exports = { populationError, pictureError, fallbackMotif, checkAgainstSource, resolveJournal, buildDay, parseJson, alignCopies, duplicateErrors, relevance, cleanCopy };
 
 if (require.main === module) main().catch((e) => { console.error('✗ linkedin-poster-claims:', e.message); process.exit(1); });

@@ -16,13 +16,15 @@
  *     a second colour would stay white on every pigment); every specialty has a
  *     default; an unknown motif is rejected by the validator and replaced by the
  *     default in the draft; markdown markers are stripped / rejected.
+ *     2026-12-06: every picture except the neutral one has a `topic` rule and is
+ *     checked against the slide's own words (pictureError); the fallback is checked too.
  *
  * Pure node: no satori/resvg, no network — safe in every workflow.
  */
 const fs = require('fs');
 const path = require('path');
 const { loadTaxonomy, validateDay, contrast, buildPdf, loadMotifs, motifIdFor, fadeSvg } = require('./linkedin-poster');
-const { checkAgainstSource, alignCopies, duplicateErrors, buildDay, cleanCopy, populationError } = require('./linkedin-poster-claims');
+const { checkAgainstSource, alignCopies, duplicateErrors, buildDay, cleanCopy, populationError, pictureError, fallbackMotif } = require('./linkedin-poster-claims');
 
 let fail = 0;
 const ok = (cond, msg) => { console.log(`${cond ? '  ✓' : '  ✗'} ${msg}`); if (!cond) fail++; };
@@ -126,7 +128,7 @@ const faded = fadeSvg('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 1
 ok(/<mask id="cadFadeL"/.test(faded) && /<mask id="cadFadeB"/.test(faded) && /<g mask="url\(#cadFadeL\)"><g mask="url\(#cadFadeB\)"><path/.test(faded) && /<\/g><\/g><\/svg>$/.test(faded), 'fadeSvg wraps the drawing in a left and a bottom fade mask');
 ok(!/function artBleed[\s\S]*?\n}/.exec(posterSrc)[0].includes('maskImage'), 'the top-right bleed fades inside the SVG, not with CSS mask-image');
 // 2026-12-05/06: people pictures vs the paper's population (motifs.json `population`)
-const badPop = Object.entries(MOT.motifs).filter(([, m]) => m.population).filter(([, m]) => { try { ['needs', 'clashes', 'unless'].forEach((k) => m.population[k] && new RegExp(m.population[k], 'i')); return !m.population.who || !(m.population.needs || m.population.clashes); } catch (_) { return true; } }).map(([id]) => id);
+const badPop = Object.entries(MOT.motifs).filter(([, m]) => m.population).filter(([, m]) => { try { ['needs', 'clashes', 'unless'].forEach((k) => m.population[k] && new RegExp(m.population[k], 'i')); return !m.population.who || !(m.population.needs || m.population.clashes || m.population.adult === true); } catch (_) { return true; } }).map(([id]) => id);
 ok(badPop.length === 0, `population rules compile and say who the picture shows${badPop.length ? ' (bad: ' + badPop.join(', ') + ')' : ''}`);
 const burns = { title: 'Enzymatic versus Surgical Debridement in Burns: Impact on Post-Discharge Rehabilitation Needs. A Retrospective Cohort Study', summary: 'A retrospective cohort study of 74 burn patients found enzymatic debridement was associated with lower need for rehabilitation.' };
 ok(/^motif "child"/.test(populationError('child', burns) || ''), 'child picture on a paper that never mentions children is rejected (12-07 burns)');
@@ -138,6 +140,34 @@ ok(populationError('knee', burns) === null, 'pictures without people are never p
 ok(/^motif "olderex"/.test(populationError('olderex', { title: 'Whole-body electromyostimulation in older women with sarcopenia' }) || ''), 'older man exercising on an older-women paper is rejected');
 ok(populationError('cane', { title: 'Whole-body electromyostimulation in older women with sarcopenia' }) === null, 'older woman with a cane on an older-women paper passes');
 ok(populationError('olderex', { title: 'Training and cuff parameters in low-load blood flow-restricted resistance training for older adults' }) === null, 'older man exercising on an older-adults training paper passes');
+// 2026-12-06: picture vs text. Until now only people pictures were checked; a phone, a massage or the
+// specialty default (a knee on every orthopaedic paper) went out unchecked. See pictureError().
+const rx = (x) => { try { return new RegExp(x, 'i'); } catch (_) { return null; } };
+const neutral = ids.filter((id) => MOT.motifs[id].neutral);
+ok(neutral.length >= 1 && neutral.includes(MOT.fallback), `motifs.json names a neutral fallback picture (${MOT.fallback})`);
+const badTopic = ids.filter((id) => !MOT.motifs[id].neutral).filter((id) => {
+  const m = MOT.motifs[id], ts = [].concat(m.topic || []);
+  if (!ts.length || ts.some((t) => typeof t !== 'string' || !rx(t)) || (m.not && !rx(m.not))) return true;
+  return !ts.every((t) => rx(t).test(`${m.label} . ${m.use}`));     // a topic its own description doesn't match is a typo
+});
+ok(badTopic.length === 0, `every non-neutral motif has a topic rule that compiles and matches its own description${badTopic.length ? ' (bad: ' + badTopic.join(', ') + ')' : ''}`);
+const P = (title, claim, context, o) => [{ category: 'orthopedic', title, ...o }, { claim, context: context || '' }];
+const rej = (id, a) => new RegExp(`^motif "${id}"`).test(pictureError(id, ...a) || '');
+const cpStrength = P('A tailored strengthening programme with progressive resistance exercise for ambulant adolescents with spastic cerebral palsy', 'Tailored resistance programs support strength training in cerebral palsy.', '', { category: 'pediatric' });
+ok(rej('app', cpStrength) && pictureError('child', ...cpStrength) === null, 'a phone on a slide that names nothing digital is rejected; the child picture passes');
+const tavns = P('Transcutaneous Auricular Vagus Nerve Stimulation Improves Motor Function of Upper Extremity in Adults with Chronic Ischemic Stroke', 'taVNS with exercise may improve upper limb function after stroke.', '', { category: 'neurological' });
+ok(rej('estim', tavns) && pictureError('ear', ...tavns) === null, 'forearm electrodes on an ear-stimulation paper are rejected; the ear picture passes (10-13)');
+const hipFx = P('Early postoperative functional exercise adherence and 3-month hip functional recovery after femoral neck fracture surgery', 'Early exercise adherence after hip fracture surgery links to better function.');
+ok(rej('knee', hipFx) && rej('spine', hipFx) && rej('neck', hipFx) && pictureError('pelvis', ...hipFx) === null, 'a knee, spine or neck on a hip-fracture slide is rejected ("femoral neck" is not a neck); the pelvis passes');
+ok(fallbackMotif(...hipFx) === 'pelvis', 'the fallback for an orthopaedic hip paper is the pelvis, not the old specialty default (knee)');
+ok(rej('manual', P(burns.title, 'Enzymatic burn debridement linked to fewer rehab needs.', '', burns)) && fallbackMotif(burns, { claim: 'Enzymatic burn debridement linked to fewer rehab needs.' }) === MOT.fallback, 'a massage on the burns cohort is rejected and its fallback is the neutral picture (12-07)');
+ok(rej('cane', P('Scapular stabilisation for shoulder pain: stakeholder views on imaging and managing care', 'Stakeholders want less imaging for shoulder pain.')), '"older" / "aging" inside shoulder, stakeholder, imaging, managing do not unlock the older-adult pictures');
+ok(rej('hand', P('First-hand experience of a two-arm trial of a hands-free wheelchair interface', 'A hands-free interface works.')), 'first-hand, hands-free and "two-arm trial" are not a hand');
+ok(rej('aquatic', P('Aquatic plyometrics in adolescent patellofemoral pain syndrome', 'Aquatic plyometrics beat land exercise for adolescent knee pain.')), 'an adult in the picture is rejected when the title is about adolescents');
+ok(pictureError('armtherapy', ...P('Task-specific reaching practice for the arm in routine therapy after stroke', 'More therapist-led arm practice improves reaching after stroke.', '', { category: 'neurological' })) === null && rej('armtherapy', P('Robot-assisted arm training after stroke', 'Robots help arm recovery after stroke.')), 'therapist-led arm practice after stroke can use armtherapy; a robot paper cannot');
+ok(pictureError('clinician', burns, {}) === null && pictureError('unicorn', burns, {}) === null, 'the neutral picture always passes; an unknown id is left to the fallback');
+const stray = Object.keys(TAX).flatMap((c) => [P('t', 'c', '', { category: c }), cpStrength, tavns, hipFx].map((a) => [fallbackMotif(a[0], a[1]), a])).filter(([id, a]) => pictureError(id, ...a));
+ok(stray.length === 0, 'whatever the fallback picks passes the same check (nothing reaches a slide unchecked)');
 const noDefault = Object.keys(TAX).filter((c) => !MOT.motifs[MOT.categoryDefault[c]]);
 ok(noDefault.length === 0, `every specialty has a default motif${noDefault.length ? ' (missing: ' + noDefault.join(', ') + ')' : ''}`);
 ok(validateDay(day(paper({ motif: 'knee' })), TAX).length === 0, 'a known motif passes the validator');
@@ -149,7 +179,7 @@ const built = buildDay('2026-12-04', [item(), item({ category: 'geriatric' })], 
   { claim: '*c*', context: 'd', motif: 'unicorn' },
 ]);
 ok(built.lead.motif === 'spine', 'the model\'s valid pick is kept');
-ok(built.supporting[0].motif === MOT.categoryDefault.geriatric, 'an unknown pick falls back to the specialty default (no retry, no failure)');
+ok(built.supporting[0].motif === MOT.fallback, 'an unknown pick on a slide that names nothing drawable falls back to the neutral picture, not the specialty default (no retry, no failure)');
 ok(built.lead.context === 'Why this matters: b.' && built.supporting[0].claim === 'c', 'markdown markers are stripped from drafted copy (12-03 "_…_", 10-22 "*…*")');
 ok(cleanCopy('don\u2019t stop') === 'don\u2019t stop', 'apostrophes survive the markdown strip');
 ok(validateDay(day(paper({ context: '*Why this matters*: x' })), TAX).some((e) => /markdown/.test(e)), 'markdown in a hand-edited day is rejected by the validator');
