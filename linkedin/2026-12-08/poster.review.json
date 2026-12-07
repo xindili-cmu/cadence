@@ -1,0 +1,92 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-07T21:32:39.531Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Effects of compensation-based problem-solving therapy on occupational performance, self efficacy, participation, and quality of life after stroke: a randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145027/",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "When walking wears you down: the impact of motor fatigability on cognition and balance in people with Multiple Sclerosis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144781/",
+      "motif": "balance",
+      "motifNamedIn": "claim",
+      "motifDrafted": "balance",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "balance",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "balance",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "What do we know about high-performing female athletes? - BJSM blog - social media's leading SEM voice",
+      "url": "https://blogs.bmj.com/bjsm/2026/11/30/what-do-we-know-about-high-performing-female-athletes/",
+      "motif": "clinician",
+      "motifDrafted": "clinician",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "runner",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 2,
+          "motif": "clinician"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Hamstring stretching as an adjunct to physiotherapy in athletes with chronic non-specific low back pain: a randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146953/",
+      "motif": "spine",
+      "motifNamedIn": "claim",
+      "motifDrafted": "spine",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "spine",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Towards an integrated clinical and implementation logic model of Mini-KIDS for early childhood stuttering: A multiphase mixed-methods study protocol",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369680v1?rss=1",
+      "motif": "child",
+      "motifNamedIn": "claim",
+      "motifDrafted": "child",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "child",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}
