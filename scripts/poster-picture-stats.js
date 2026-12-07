@@ -12,6 +12,10 @@
  *                                                               sometimes hand-synced, so their hand changes are lost)
  *                                        sources[].motifTries   every picture the model offered + why refused
  *                                        sources[].motifFallback the model never produced an acceptable one
+ *                                        sources[].motifNamedIn where the slide names the shipped picture: claim (the
+ *                                                               headline) | context | title. The check prefers the
+ *                                                               headline; if hand changes pile up on pictures that
+ *                                                               WERE named in the headline, keyword rules have run out.
  *                                        sources[].motifNote    (hand-written) why a person changed it
  *   linkedin/<date>/poster.day.json      the picture as published — differs from the draft's
  *                                        when a person changed it. That difference is the only
@@ -39,7 +43,7 @@ function slidesOf(date, day, review, neutral) {
     out.push({
       date, slide: s.slide, title: s.title || '', drafted, published: p.motif || null,
       tracked: !!tries, tries: tries || [], fallback: !!s.motifFallback,
-      neutral: neutral.has(p.motif), changedByHand: !!p.motif && p.motif !== drafted, note: s.motifNote || '',
+      neutral: neutral.has(p.motif), changedByHand: !!p.motif && p.motif !== drafted, note: s.motifNote || '', namedIn: s.motifNamedIn || (neutral.has(drafted) ? 'neutral' : null),
     });
   }
   return out;
@@ -73,6 +77,7 @@ function summarise(slides) {
     retried: tracked.filter((s) => s.tries.length > 1).length,
     fallback: tracked.filter((s) => s.fallback).length,
     neutral: slides.filter((s) => s.neutral).length,
+    namedIn: count(tracked.map((s) => s.namedIn || 'not recorded')),
     refusedByKind: count(refused.map((t) => t.rejected)),
     refusedByPicture: count(refused.map((t) => t.motif || '(none)')),
     published: count(slides.map((s) => s.published)),
@@ -92,6 +97,7 @@ function report(slides) {
   L.push(`  first pick accepted     ${pct(r.firstPickAccepted, r.trackedSlides)}`);
   L.push(`  needed a retry          ${pct(r.retried, r.trackedSlides)}`);
   L.push(`  ended on the fallback   ${pct(r.fallback, r.trackedSlides)}`);
+  L.push(`  shipped picture named in ${top(r.namedIn)}`);
   L.push(`  refused, by reason      ${top(r.refusedByKind)}`);
   L.push(`  refused, by picture     ${top(r.refusedByPicture)}`);
   L.push('');
@@ -101,7 +107,7 @@ function report(slides) {
   L.push(`  most used               ${top(r.published)}`);
   L.push('');
   L.push(`Changed by a person after the draft — the rules passed these, a human did not: ${pct(r.changedByHand.length, r.slides)}`);
-  for (const s of r.changedByHand) L.push(`  ${s.date} slide ${s.slide}: ${s.drafted} → ${s.published}${s.note ? ` — ${s.note}` : ' — (no motifNote)'}\n      ${s.title.slice(0, 110)}`);
+  for (const s of r.changedByHand) L.push(`  ${s.date} slide ${s.slide}: ${s.drafted} → ${s.published}${s.note ? ` — ${s.note}` : ' — (no motifNote)'}${s.namedIn ? ` [draft picture was named in: ${s.namedIn}]` : ''}\n      ${s.title.slice(0, 110)}`);
   if (!r.changedByHand.length) L.push('  none');
   return L.join('\n');
 }

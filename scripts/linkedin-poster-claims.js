@@ -36,7 +36,9 @@
  * (motifs.json `topic` / `not`), and people pictures must fit the paper's
  * population. A failed pick is retried; the fallback goes through the same check
  * (specialty default if it passes, else the neutral picture), so nothing reaches
- * the slide unchecked.
+ * the slide unchecked. Same day, two more rules: headline first (a picture named
+ * only in the context or title loses to one the claim names) and no treatment
+ * picture for the comparator or for a treatment the claim says did not help.
  * Picture log (2026-12-06): poster.review.json records, per slide, every picture
  * the model offered and why it was refused (`motifTries`), next to the drafted
  * `motifDrafted` (what the draft shipped — never edited afterwards). If a person
@@ -168,7 +170,8 @@ const populationError = (motif, it) => (populationProblem(motif, it) || {}).mess
  * `topic`; the summary doesn't count: it mentions many things the slide isn't about), and must
  * not hit its `not` words (forearm electrodes on an ear-stimulation paper). Then the population check.
  */
-function pictureProblem(motif, it, copy) {
+/** topic / not / population — the checks that look at one picture on its own. */
+function basicProblem(motif, it, copy) {
   const m = motif && loadMotifs().motifs[motif];
   if (!m) return null;                                   // unknown pick → fallbackMotif, not an error
   const re = (x) => new RegExp(x, 'i');
@@ -180,6 +183,71 @@ function pictureProblem(motif, it, copy) {
   }
   return populationProblem(motif, it);
 }
+
+/**
+ * Where the slide names what the picture shows: 'claim' (the big headline), 'context' (the small
+ * line under it) or 'title' (the paper's title — not printed on the slide). null when nothing
+ * names it, and for the neutral picture or an unknown id. Judged on the picture's subject, i.e. the first `topic` entry.
+ */
+function namedIn(motif, it, copy) {
+  const m = motif && loadMotifs().motifs[motif];
+  if (!m || m.neutral) return null;
+  const t = new RegExp([].concat(m.topic)[0], 'i');
+  if (t.test(decode((copy || {}).claim || ''))) return 'claim';
+  if (t.test(decode((copy || {}).context || ''))) return 'context';
+  return t.test(decode(it.title || '')) ? 'title' : null;         // null: the slide and the title never name it
+}
+
+// "… over X", "… than X", "X vs Y": what follows is the comparator, the side the claim is NOT recommending.
+const COMPARATOR = /\b(?:over|than|versus|vs\.?|rather than|instead of|compared (?:with|to))\b/i;
+// The claim says the thing named before it did not (clearly) help. "not inferior" is good news, so it is not here.
+const NO_BENEFIT = /\b(?:no (?:extra |additional |added |clear |significant |real )?(?:benefit|effect|advantage|gain)s?|no better|not (?:be )?(?:superior|better|more effective|effective|recommended|first-line)|negligible|ineffective|little (?:benefit|effect)|(?:does not|doesn't|do not|don't|did not|didn't|fails? to) (?:improve|help|reduce|work|add))\b/i;
+
+/**
+ * A treatment picture says "this treatment, and it is what the slide is for" (2026-12-06). It is
+ * wrong when the headline names that treatment only as the comparator ("consider acupuncture and
+ * exercise OVER manual therapy" under a massage) or says it did not help ("motor control exercise
+ * is NOT SUPERIOR to …"). A picture cannot say "not" or "less than". Body-region and population
+ * pictures are unaffected: the knee is still the knee whichever arm won.
+ * Deliberately narrow, position-based and keyword-based — "X and Y yield similar gains" and
+ * "X beats Y" keep X's picture. It will miss rephrasings; the picture log shows how many.
+ */
+function stanceProblem(motif, copy) {
+  const m = motif && loadMotifs().motifs[motif];
+  if (!m || !m.treatment) return null;
+  const claim = decode((copy || {}).claim || '');
+  const t = new RegExp([].concat(m.topic)[0], 'i');
+  const at = claim.search(t);
+  if (at < 0) return null;                               // not in the headline: the headline rule deals with it
+  const cmp = claim.search(COMPARATOR);
+  if (cmp >= 0 && at > cmp) return { kind: 'comparator', message: `motif "${motif}" shows ${m.label}, but your claim names that only as what something else is compared against ("${claim.slice(cmp, cmp + 40).trim()}…") — show what the claim recommends, or the body region or population` };
+  const neg = claim.match(NO_BENEFIT);
+  if (neg && at < neg.index) return { kind: 'no-benefit', message: `motif "${motif}" shows ${m.label}, but your claim says it did not help ("${neg[0]}") — a picture cannot say "not": show the body region or population instead` };
+  return null;
+}
+
+/**
+ * Is this the right picture for this slide? basicProblem (does it show something the slide is
+ * about, for the right people) → stanceProblem (not the losing or unhelpful treatment) → the
+ * headline rule (2026-12-06): the reader sees one big picture over one big sentence, so the
+ * picture should be of something THAT sentence names. A picture named only in the small context
+ * line or in the paper's title is refused when another picture that passes is named in the claim
+ * itself — "mentioned somewhere" is not "what the slide is about". When the claim names nothing
+ * drawable, the context- or title-level picture stays allowed, so this adds no neutral slides.
+ * (Backtest on 229 past slides: 69% had two or more pictures that passed the basic check; of 19
+ * real picks, the 4 not named in their headline included both that had been questioned.)
+ */
+function pictureProblem(motif, it, copy) {
+  const M = loadMotifs().motifs;
+  const own = basicProblem(motif, it, copy) || stanceProblem(motif, copy);
+  if (own || !M[motif] || M[motif].neutral) return own;
+  const where = namedIn(motif, it, copy);
+  if (where !== 'claim') {
+    const better = Object.keys(M).filter((id) => id !== motif && !M[id].neutral && namedIn(id, it, copy) === 'claim' && !basicProblem(id, it, copy) && !stanceProblem(id, copy));
+    if (better.length) return { kind: 'off-headline', message: `motif "${motif}" shows ${M[motif].label}, which only the ${where === 'context' ? 'context line' : "paper's title"} mentions — your claim itself names ${better.slice(0, 4).join(' / ')}: pick one of those` };
+  }
+  return null;
+}
 /** The message for the model (and the tests); `pictureProblem` also carries the `kind` the picture log records. */
 const pictureError = (motif, it, copy) => (pictureProblem(motif, it, copy) || {}).message || null;
 
@@ -187,17 +255,24 @@ const pictureError = (motif, it, copy) => (pictureProblem(motif, it, copy) || {}
  * The picture when the model's pick is missing, unknown or still wrong after the retries.
  * Not the specialty default any more (2026-12-06: a knee for every orthopaedic paper, a woman
  * running for every sports one). Of the pictures that PASS pictureError for this slide, take the
- * one the reader meets first — named earliest in the claim, then the context, then the title;
- * if none passes, the neutral picture (motifs.json `fallback`).
+ * one the reader meets first — named earliest in the claim, then the context, then the title
+ * (ties: the longer match, then the more specific picture); if none passes, the neutral picture
+ * (motifs.json `fallback`).
  */
 function fallbackMotif(it, copy) {
   const M = loadMotifs();
   const text = decode([(copy || {}).claim, (copy || {}).context, it.title].filter(Boolean).join(' . '));
-  let best = null, at = Infinity;
+  let best = null, key = null;
   for (const [id, m] of Object.entries(M.motifs)) {
     if (m.neutral || pictureError(id, it, copy)) continue;
-    const hit = text.match(new RegExp([].concat(m.topic)[0], 'i'));
-    if (hit && hit.index < at) { best = id; at = hit.index; }
+    const topics = [].concat(m.topic);
+    const hit = text.match(new RegExp(topics[0], 'i'));
+    if (!hit) continue;
+    // earliest mention wins; at the same spot the longer match ("cerebral palsy" over "cerebral"),
+    // then the more specific picture (two conditions over one: cpwalker over child)
+    const k = [hit.index, -hit[0].length, -topics.length];
+    const d = key ? k.findIndex((v, n) => v !== key[n]) : 0;          // first place the two keys differ (-1: identical → keep the earlier motif)
+    if (!key || (d >= 0 && k[d] < key[d])) { best = id; key = k; }
   }
   return best || M.fallback;
 }
@@ -264,7 +339,7 @@ const SYSTEM = `You write the copy for a daily LinkedIn poster that summarises p
 For each paper you get its raw title, summary and curator note. Write:
 - "claim": ONE sentence (paper 1: AT MOST 80 characters; papers 2-5: AT MOST 90 characters; spaces count, hard limit, count them, shorter is better) a clinician can act on or would stop scrolling for. Plain language, lead with the clinical point, not the jargon. It must NOT restate the title. It may be a question if the paper asks one and does not answer it.
 - "context": ONE sentence (max 200 characters), italic "why this matters": what the study actually looked at.
-- "motif": the id of ONE illustration from the list below. It is printed large directly above YOUR claim, so pick what a reader of that headline expects to see: the population, activity or intervention the claim names — not anatomy the paper measured but the claim doesn't mention (e.g. "tactical athletes … high-intensity training" → landing, not knee; "motivational interviewing" → talk, not brain). Never use the specialty label alone. Your claim, your context or the paper's title must name what the picture shows — this is checked, and a picture they don't name is rejected. Give each paper of the day a different illustration unless nothing else fits. A treatment picture (manual, needling, estim, legstim, talk, app, vr, aquatic, afo…) says that treatment was given: never use one as a filler for a paper about something else — when nothing fits, use clinician. The picture must never misstate the intervention: if no illustration shows it applied where it really is (e.g. an arm prosthesis, a shockwave or laser device, an injection), pick the body region, condition or population instead (e.g. brain for stroke, hand for arm function). It must also match how the intervention is delivered: an app, online or digital programme is app, never two people talking. Pictures of people show one age and sex — child = a young child, cpwalker = a child, teen = a teenage boy, cane / chairrise = an older woman, olderex = an older man, strength = a younger man, wheelchair = a man, runner / balance / cycling / aquatic / vr = an adult woman: pick one only if the paper's own text is about that population, otherwise pick a body region, condition, activity or clinician.
+- "motif": the id of ONE illustration from the list below. It is printed large directly above YOUR claim, so pick what a reader of that headline expects to see: the population, activity or intervention the claim names — not anatomy the paper measured but the claim doesn't mention (e.g. "tactical athletes … high-intensity training" → landing, not knee; "motivational interviewing" → talk, not brain). Never use the specialty label alone. The picture must show something your CLAIM names — this is checked: a picture nothing on the slide names is rejected, and so is one that only the context or the paper's title names when the claim itself names another picture (only when the claim names nothing in the list may you use what the context or title names). A treatment picture is also rejected when your claim names that treatment only as the comparator (\"… over X\", \"… than X\") or says it did not help: show what the claim recommends, or the body region. Give each paper of the day a different illustration unless nothing else fits. A treatment picture (manual, needling, estim, legstim, talk, app, vr, aquatic, afo…) says that treatment was given: never use one as a filler for a paper about something else — when nothing fits, use clinician. The picture must never misstate the intervention: if no illustration shows it applied where it really is (e.g. an arm prosthesis, a shockwave or laser device, an injection), pick the body region, condition or population instead (e.g. brain for stroke, hand for arm function). It must also match how the intervention is delivered: an app, online or digital programme is app, never two people talking. Pictures of people show one age and sex — child = a young child, cpwalker = a child, teen = a teenage boy, cane / chairrise = an older woman, olderex = an older man, strength = a younger man, wheelchair = a man, runner / balance / cycling / aquatic / vr = an adult woman: pick one only if the paper's own text is about that population, otherwise pick a body region, condition, activity or clinician.
 ${motifMenu()}
 HARD RULES:
 1. Use ONLY facts stated in the provided text. Never add numbers, sample sizes, effect sizes, percentages, durations or study designs that are not written there. When unsure, leave the detail out.
@@ -375,7 +450,8 @@ async function draft(date, items, TAX, callLLM, provider) {
       if (locked[k]) return;
       const offered = (fresh[k] || {}).motif;
       const prob = typeof offered !== 'string' || !offered ? { kind: 'none-offered' } : !known[offered] ? { kind: 'unknown-id' } : pictureProblem(offered, items[k], copies[k]);
-      tries[k].push({ attempt, motif: typeof offered === 'string' && offered ? offered : null, ...(prob ? { rejected: prob.kind } : {}) });
+      const named = typeof offered === 'string' ? namedIn(offered, items[k], copies[k]) : null;
+      tries[k].push({ attempt, motif: typeof offered === 'string' && offered ? offered : null, ...(named ? { named } : {}), ...(prob ? { rejected: prob.kind } : {}) });
       const mine = errs.filter((e) => paperOf(e) === k);
       if (!mine.length) locked[k] = copies[k];
       else if (!keep[k] && mine.every(isPictureError)) keep[k] = { claim: copies[k].claim, context: copies[k].context };
@@ -431,6 +507,8 @@ async function main() {
         const picked = (copies[k] || {}).motif;
         const s = { slide: k + 1, title: decode(it.title), url: it.sourceUrl || null, motif: p.motif };
         if (picked !== p.motif) s.motifFallback = true;     // model's pick missing, unknown or rejected → fallbackMotif
+        const named = namedIn(p.motif, it, copies[k]);
+        if (named) s.motifNamedIn = named;                  // where the slide names the shipped picture: claim | context | title
         s.motifDrafted = p.motif;                           // what THIS draft shipped. Never edit it: a later hand change shows up as day.json ≠ motifDrafted
         s.motifTries = tries[k];                            // every picture offered + why refused (poster-picture-stats.js)
         return s;
@@ -445,6 +523,6 @@ async function main() {
   }
 }
 
-module.exports = { populationError, pictureError, pictureProblem, fallbackMotif, draft, checkAgainstSource, resolveJournal, buildDay, parseJson, alignCopies, duplicateErrors, relevance, cleanCopy };
+module.exports = { populationError, pictureError, pictureProblem, namedIn, fallbackMotif, draft, checkAgainstSource, resolveJournal, buildDay, parseJson, alignCopies, duplicateErrors, relevance, cleanCopy };
 
 if (require.main === module) main().catch((e) => { console.error('✗ linkedin-poster-claims:', e.message); process.exit(1); });

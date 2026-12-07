@@ -26,7 +26,7 @@
 const fs = require('fs');
 const path = require('path');
 const { loadTaxonomy, validateDay, contrast, buildPdf, loadMotifs, motifIdFor, fadeSvg } = require('./linkedin-poster');
-const { checkAgainstSource, alignCopies, duplicateErrors, buildDay, cleanCopy, populationError, pictureError, pictureProblem, fallbackMotif, draft } = require('./linkedin-poster-claims');
+const { checkAgainstSource, alignCopies, duplicateErrors, buildDay, cleanCopy, populationError, pictureError, pictureProblem, namedIn, fallbackMotif, draft } = require('./linkedin-poster-claims');
 const stats = require('./poster-picture-stats');
 
 let fail = 0;
@@ -169,7 +169,7 @@ ok(fallbackMotif({ category: 'orthopedic', title: 'Implementation science in mus
 // 2026-12-06: 12 more pictures (38-49)
 ok(pictureError('legstim', ...P('Efficacy of Neuromuscular Electrical Stimulation (NMES) on Lower Limb Mobility after stroke', 'Consider NMES to improve lower limb function after stroke.')) === null && rej('legstim', tavns) && rej('estim', P('Efficacy of Neuromuscular Electrical Stimulation (NMES) on Lower Limb Mobility after stroke', 'Consider NMES to improve lower limb function after stroke.')), 'leg stimulation uses the thigh picture, never the forearm one; ear stimulation uses neither');
 ok(rej('scale', P('Digital handgrip assessment in musculoskeletal health: reliability and measurement precision', 'Use the same digital handgrip dynamometer to track progress.')) && pictureError('scale', ...P('Development and psychometric evaluation of the Post Activity Symptom Scale', 'A new scale can track post-exertional malaise.')) === null, 'the rating-scale picture is for questionnaires, not instrument tests');
-const olderWomen = P('Low balance confidence in relation to strength training, walking and physical function among older women', 'Balance confidence in older women links to activity and function.', '', { category: 'geriatric' });
+const olderWomen = P('Low balance confidence in relation to strength training, walking and physical function among older women', 'Strength training in older women goes with better balance confidence.', '', { category: 'geriatric' });
 ok(pictureError('chairrise', ...olderWomen) === null && rej('olderex', olderWomen) && rej('chairrise', P('Validation of the five-repetition sit-to-stand test in patients with severe COPD exacerbation', 'Use the 5STS test to assess readmission risk.')), 'older women exercising get the chair-rise picture, not the older man; a sit-to-stand paper that never mentions older adults does not');
 ok(rej('teen', cpStrength) && rej('hamstring', P('Midlife mobility assessment from the pocket: smartphone placement at the thigh', 'A smartphone in a pocket works for mobility screening.')) && rej('matex', P('Patient experiences with a digital health application for knee disorders', 'Digital health apps are good for bridging rehab gaps.')), 'teen athlete, hamstring and mat-exercise pictures are not unlocked by "training", a thigh pocket or "bridging gaps"');
 ok(rej('cane', P('Scapular stabilisation for shoulder pain: stakeholder views on imaging and managing care', 'Stakeholders want less imaging for shoulder pain.')), '"older" / "aging" inside shoulder, stakeholder, imaging, managing do not unlock the older-adult pictures');
@@ -179,6 +179,25 @@ ok(pictureError('armtherapy', ...P('Task-specific reaching practice for the arm 
 ok(pictureError('clinician', burns, {}) === null && pictureError('unicorn', burns, {}) === null, 'the neutral picture always passes; an unknown id is left to the fallback');
 const stray = Object.keys(TAX).flatMap((c) => [P('t', 'c', '', { category: c }), cpStrength, tavns, hipFx].map((a) => [fallbackMotif(a[0], a[1]), a])).filter(([id, a]) => pictureError(id, ...a));
 ok(stray.length === 0, 'whatever the fallback picks passes the same check (nothing reaches a slide unchecked)');
+// 2026-12-06 (later): "mentioned somewhere" is not "what the slide is about". Headline first, and no
+// treatment picture for the side that lost or did not help.
+const kindOf = (id, a) => (pictureProblem(id, ...a) || {}).kind || null;
+const tactical = P('Return to high-demand occupations after meniscal repair in tactical athletes', 'Tactical athletes face a long gap between daily function and high-intensity training.', '', { category: 'sports' });
+ok(kindOf('knee', tactical) === 'off-headline' && kindOf('landing', tactical) === null && namedIn('knee', ...tactical) === 'title' && namedIn('landing', ...tactical) === 'claim', 'headline first: the knee (only in the paper\'s title) loses to the picture the claim names (12-05 slide 5)');
+const homeArm = P('Self-guided home-based rehabilitation for upper limb motor recovery in people with stroke.', 'Self-guided home rehabilitation requires ongoing clinical oversight.', '', { category: 'neurological' });
+ok(kindOf('hand', homeArm) === null && namedIn('hand', ...homeArm) === 'title', 'headline first adds no neutral slides: when the claim names nothing drawable, a title-level picture stays allowed');
+const cervical = P('Conservative interventions for degenerative cervical spine disease', 'For degenerative cervical spine disease, consider acupuncture and exercise over manual therapy.');
+ok(kindOf('manual', cervical) === 'comparator' && kindOf('needling', cervical) === null && kindOf('neck', cervical) === null, '"consider acupuncture … over manual therapy": no massage picture for the comparator; needling and the neck pass');
+const mce = P('Motor control exercises versus general strength training for non-specific chronic low back pain', 'Motor control exercises may not be superior to general strength training for LBP.');
+ok(kindOf('matex', mce) === 'no-benefit' && kindOf('spine', mce) === null, 'a treatment the claim says did not help is not pictured; the body region is');
+ok(kindOf('aquatic', P('Aquatic plyometrics in patellofemoral pain syndrome', 'Aquatic plyometrics better than land exercises for knee pain.')) === null
+  && kindOf('talk', P('CO-OP versus Motivational Interviewing after stroke', 'CO-OP and motivational interviewing yield similar gains in stroke recovery.', '', { category: 'neurological' })) === null
+  && kindOf('vr', P('VR versus conventional therapy after stroke', 'Virtual reality is not inferior to conventional therapy after stroke.', '', { category: 'neurological' })) === null
+  && kindOf('app', P('Tele-exercise engagement in older adults', 'Do not fear tech for older adults; tele-exercise is feasible for fall risk patients.', '', { category: 'geriatric' })) === null,
+  'the winner of a comparison, "similar gains", "not inferior" and an unrelated "do not" keep their treatment picture');
+ok(fallbackMotif(...cpStrength) === 'cpwalker' && fallbackMotif(...P('Transcutaneous Vagus Nerve Stimulation Improves Motor Function of Upper Extremity in Adults with Chronic Ischemic Stroke', 'TA VNS with exercise may improve upper limb function in chronic ischemic stroke patients.', '', { category: 'neurological' })) === 'ear', 'fallback ties go to the longer, more specific match (cerebral palsy → cpwalker, not brain); "TA VNS" in a headline is the ear');
+const badTreat = ids.filter((id) => MOT.motifs[id].treatment && (MOT.motifs[id].neutral || MOT.motifs[id].population && MOT.motifs[id].population.needs));
+ok(ids.some((id) => MOT.motifs[id].treatment) && badTreat.length === 0, 'treatment pictures are flagged in motifs.json and are never the neutral or a population picture');
 const noDefault = Object.keys(TAX).filter((c) => !MOT.motifs[MOT.categoryDefault[c]]);
 ok(noDefault.length === 0, `every specialty has a default motif${noDefault.length ? ' (missing: ' + noDefault.join(', ') + ')' : ''}`);
 ok(validateDay(day(paper({ motif: 'knee' })), TAX).length === 0, 'a known motif passes the validator');
@@ -218,6 +237,7 @@ ok(validateDay(day(paper({ context: '*Why this matters*: x' })), TAX).some((e) =
     // attempt 1: young man on an older-adults paper. attempt 2: right picture, but the claim is now broken.
     r = await run([good, [good[0], { ...good[1], claim: 'x '.repeat(80), motif: 'olderex' }]]);
     ok(r.attempts === 2 && r.day.supporting[0].motif === 'olderex' && r.day.supporting[0].claim === good[1].claim, 'a retry asked for a better picture changes the picture only — the accepted copy is kept even if the retry breaks it');
+    ok(r.tries[1][0].named === 'claim' && r.tries[0][0].named === 'claim', 'the picture log records where the slide names each offered picture');
     ok(r.tries[1][0].motif === 'strength' && r.tries[1][0].rejected === 'population-clash' && r.tries[1][1].motif === 'olderex' && !r.tries[1][1].rejected && r.tries[0].length === 1, 'the picture log records each offer and why it was refused; an accepted paper is not logged again');
     r = await run([good, good, good, good]);
     const fb = r.day.supporting[0].motif;
@@ -231,8 +251,8 @@ ok(validateDay(day(paper({ context: '*Why this matters*: x' })), TAX).some((e) =
       ...stats.slidesOf('2026-11-30', { lead: { claim: 'text-only day' }, supporting: [] }, { sources: [{ slide: 1, title: 'no picture' }] }, neutralIds),
       ...stats.slidesOf('2026-12-05', { lead: { motif: 'cane' }, supporting: [] }, { sources: [{ slide: 1, title: 'old', motif: 'cane' }] }, neutralIds),
       ...stats.slidesOf('2026-12-08', { lead: { motif: 'spine' }, supporting: [{ motif: 'clinician' }, { motif: 'clinician' }] }, { sources: [
-        { slide: 1, title: 'a', motif: 'spine', motifDrafted: 'spine', motifTries: [{ attempt: 1, motif: 'spine' }] },
-        { slide: 2, title: 'b', motif: 'clinician', motifDrafted: 'manual', motifNote: 'burns, not massage', motifTries: [{ attempt: 1, motif: 'manual' }] },
+        { slide: 1, title: 'a', motif: 'spine', motifDrafted: 'spine', motifNamedIn: 'claim', motifTries: [{ attempt: 1, motif: 'spine', named: 'claim' }] },
+        { slide: 2, title: 'b', motif: 'clinician', motifDrafted: 'manual', motifNamedIn: 'claim', motifNote: 'burns, not massage', motifTries: [{ attempt: 1, motif: 'manual', named: 'claim' }] },
         { slide: 3, title: 'c', motif: 'clinician', motifDrafted: 'clinician', motifFallback: true, motifTries: [{ attempt: 1, motif: 'runner', rejected: 'not-named' }, { attempt: 2, motif: 'runner', rejected: 'not-named' }] },
       ] }, neutralIds),
     ];
@@ -240,6 +260,7 @@ ok(validateDay(day(paper({ context: '*Why this matters*: x' })), TAX).some((e) =
     ok(sum.slides === 4 && sum.trackedSlides === 3 && sum.firstPickAccepted === 2 && sum.retried === 1 && sum.fallback === 1, 'stats: counts first-pick acceptance, retries and fallbacks on logged slides; older and text-only days are not miscounted');
     ok(sum.changedByHand.length === 1 && sum.changedByHand[0].drafted === 'manual' && sum.changedByHand[0].published === 'clinician' && sum.changedByHand[0].note === 'burns, not massage', 'stats: a picture changed by a person shows up even when review.json\'s own `motif` was synced to the new one');
     ok(sum.neutral === 2 && sum.repeats.length === 1 && sum.refusedByKind['not-named'] === 2 && /burns, not massage/.test(stats.report(slides)), 'stats: neutral pictures, same-day repeats and refusal reasons are reported');
+    ok(sum.namedIn.claim === 2 && sum.namedIn.neutral === 1 && sum.changedByHand[0].namedIn === 'claim' && /draft picture was named in: claim/.test(stats.report(slides)), 'stats: says where each shipped picture was named — a hand-changed picture that WAS in the headline is the case keyword rules cannot catch');
   } catch (e) { ok(false, `P7 threw: ${e.stack || e.message}`); }
 
   if (fail) { console.error(`\n✗ linkedin-poster.test: ${fail} failure(s)`); process.exit(1); }
