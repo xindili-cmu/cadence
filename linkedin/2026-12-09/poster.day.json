@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "lead": {
+    "categoryId": "neurological",
+    "claim": "Add brain stimulation and action observation to improve swallowing after stroke.",
+    "context": "Why this matters: A trial of 42 chronic post-stroke dysphagia patients tested adding intermittent theta-burst stimulation to action observation and standard care.",
+    "journal": "Topics in stroke rehabilitation",
+    "motif": "swallow",
+    "signal": 86,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43150853/"
+  },
+  "supporting": [
+    {
+      "categoryId": "neurological",
+      "claim": "Core stability training improves balance, mobility, and walking after stroke.",
+      "context": "This systematic review and meta-analysis of 28 RCTs involving 1269 stroke patients examined the efficacy of core stability training for lower limb dysfunction.",
+      "journal": "BMC Sports Sci Med Rehabil",
+      "motif": "matex",
+      "signal": 85,
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02284-6"
+    },
+    {
+      "categoryId": "neurological",
+      "claim": "Noninvasive vagus nerve stimulation improves upper limb function after stroke.",
+      "context": "This systematic review and meta-analysis of 10 RCTs involving 450 stroke patients evaluated the safety and effects of noninvasive vagus nerve stimulation on upper extremity function.",
+      "journal": "AJPM&R",
+      "motif": "ear",
+      "signal": 85,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152622/"
+    },
+    {
+      "categoryId": "sports",
+      "claim": "Consider baseline fear avoidance when treating persisting concussion symptoms.",
+      "context": "This randomized controlled trial compared graded exposure therapy, enhanced usual care, and prescribed aerobic exercise for adults with persisting symptoms after concussion.",
+      "journal": "Archives of PM&R",
+      "motif": "brain",
+      "signal": 85,
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01028-2/fulltext?rss=yes"
+    },
+    {
+      "categoryId": "orthopedic",
+      "claim": "Add electrical stimulation to core training to improve pelvic alignment.",
+      "context": "This randomized controlled trial of 90 women with lumbar hyperlordosis and anterior pelvic tilt tested adding active neuromuscular electrical stimulation to core-pelvic stability training.",
+      "journal": "BMC Musculoskeletal Disorders",
+      "motif": "pelvis",
+      "signal": 82,
+      "url": "https://link.springer.com/article/10.1186/s12891-026-10416-9"
+    }
+  ]
+}

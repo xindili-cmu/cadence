@@ -1,0 +1,95 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-08T21:33:46.949Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Swallowing function and cortical activity following iTBS combined with action observation therapy in chronic post-stroke dysphagia: a randomized trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150853/",
+      "motif": "swallow",
+      "motifNamedIn": "claim",
+      "motifDrafted": "swallow",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "swallow",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "swallow",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Efficacy of core stability training for lower limb dysfunction in patients with stroke: a systematic review with pairwise and dose-response meta-analyses",
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02284-6",
+      "motif": "matex",
+      "motifNamedIn": "claim",
+      "motifDrafted": "matex",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "matex",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Immediate and Long-Term Effects of Noninvasive Vagus Nerve Stimulation on Upper Extremity Function in Stroke Patients: A Systematic Review and Meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152622/",
+      "motif": "ear",
+      "motifNamedIn": "claim",
+      "motifDrafted": "ear",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "ear",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Graded exposure therapy compared to enhanced usual care and prescribed aerobic exercise for adults with persisting symptoms after concussion: A randomized controlled trial",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01028-2/fulltext?rss=yes",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Additive effects of active versus sham neuromuscular electrical stimulation added to core-pelvic stability training in women with lumbar hyperlordosis and anterior pelvic tilt: a randomized controlled trial",
+      "url": "https://link.springer.com/article/10.1186/s12891-026-10416-9",
+      "motif": "pelvis",
+      "motifNamedIn": "claim",
+      "motifDrafted": "pelvis",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "spine",
+          "named": "context",
+          "rejected": "off-headline"
+        },
+        {
+          "attempt": 2,
+          "motif": "pelvis",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}
