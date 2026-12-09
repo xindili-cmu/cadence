@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09T21:22:15.850Z",
-    "totalItems": 73,
+    "lastUpdated": "2026-12-09T21:32:27.399Z",
+    "totalItems": 75,
     "categories": [
       "orthopedic",
       "neurological",
@@ -20,7 +20,7 @@
       "sourceUrl": "https://blogs.bmj.com/bjsm/2026/11/30/what-do-we-know-about-high-performing-female-athletes/",
       "category": "sports",
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "sourceCount": 8,
+      "sourceCount": 9,
       "sources": [
         "British Journal of Sports Medicine",
         "Sports Medicine",
@@ -28,6 +28,7 @@
         "Journal of electromyography and kinesiology : official journal of the International Society of Electrophysiological Kinesiology",
         "medRxiv",
         "Physiotherapy theory and practice",
+        "BMC Musculoskeletal Disorders",
         "International journal of sports physical therapy",
         "Physical therapy"
       ],
@@ -70,6 +71,12 @@
           "titleZh": "半月板修复术后重返高要求职业：特勤人员疗效、康复依从性及职业影响的回顾性队列研究"
         },
         {
+          "source": "BMC Musculoskelet Disord",
+          "journal": "BMC Musculoskeletal Disorders",
+          "title": "Morphological and functional characteristics in water polo players with and without a history of shoulder injury: a cross-sectional comparative study",
+          "titleZh": "有无肩部损伤史水球运动员形态与功能特征的横断面比较研究"
+        },
+        {
           "source": "PubMed",
           "journal": "International journal of sports physical therapy",
           "title": "Reference Values of the Closed Kinetic Chain Upper Extremity Stability Test (CKCUEST) for National-Level Handball Players.",
@@ -99,9 +106,9 @@
           "titleZh": "跟腱手术修复后基于肌腱负荷引导的神经肌肉电刺激小腿肌肉康复：方案开发与初步可行性研究"
         }
       ],
-      "heat": 5.88,
-      "themeZh": "运动员运动表现与膝关节损伤康复",
-      "themeEn": "Athletic performance and knee injury rehabilitation"
+      "heat": 6.59,
+      "themeZh": "运动员下肢力学与ACL康复评估",
+      "themeEn": "Lower limb mechanics and ACL rehabilitation"
     },
     {
       "id": "news-1796851329236-3",
@@ -109,13 +116,16 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43153902/",
       "category": "geriatric",
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "sourceCount": 5,
+      "sourceCount": 8,
       "sources": [
         "Physiotherapy",
         "BMC Geriatrics",
         "Journal of geriatric physical therapy (2001)",
         "Archives of Physiotherapy",
-        "Journal of NeuroEngineering and Rehabilitation"
+        "Journal of NeuroEngineering and Rehabilitation",
+        "Archives of physical medicine and rehabilitation",
+        "Bulletin of Faculty of Physical Therapy",
+        "The Journal of manual & manipulative therapy"
       ],
       "tag": "geriatric",
       "kind": "theme",
@@ -131,12 +141,6 @@
           "journal": "BMC Geriatrics",
           "title": "Risk factors for falls in older people: an umbrella review of systematic reviews with meta-analysis",
           "titleZh": "老年人跌倒危险因素的系统综述伞状评价"
-        },
-        {
-          "source": "BMC Geriatrics",
-          "journal": "BMC Geriatrics",
-          "title": "Insights into the mechanisms and context of real-world falls: a framework analysis",
-          "titleZh": "真实世界跌倒机制与情境的洞察：框架分析"
         },
         {
           "source": "PubMed",
@@ -155,62 +159,29 @@
           "journal": "Journal of NeuroEngineering and Rehabilitation",
           "title": "Segment-level gait dynamics characterize Parkinson’s disease–related gait patterns in fall-prone older adults",
           "titleZh": "节段级步态动力学特征化易跌倒老年人中帕金森病相关步态模式的研究"
-        }
-      ],
-      "heat": 3.67,
-      "themeZh": "老年人群跌倒风险与步态特征分析",
-      "themeEn": "Fall risk and gait dynamics in older adults"
-    },
-    {
-      "id": "news-1796419950421-28",
-      "title": "Effects of exercise on muscle strength, mass, and function in sarcopenia: a systematic review and meta-analysis",
-      "sourceUrl": "https://link.springer.com/article/10.1186/s12877-026-08778-9",
-      "category": "geriatric",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "sourceCount": 5,
-      "sources": [
-        "BMC Geriatrics",
-        "European Review of Aging and Physical Activity",
-        "BMC Sports Science, Medicine and Rehabilitation",
-        "medRxiv",
-        "Physiotherapy"
-      ],
-      "tag": "geriatric",
-      "kind": "theme",
-      "members": [
-        {
-          "source": "BMC Geriatrics",
-          "journal": "BMC Geriatrics",
-          "title": "Effects of exercise on muscle strength, mass, and function in sarcopenia: a systematic review and meta-analysis",
-          "titleZh": "运动对肌少症患者肌肉力量、质量与功能影响的系统评价与Meta分析"
-        },
-        {
-          "source": "Eur Rev Aging Phys Act",
-          "journal": "European Review of Aging and Physical Activity",
-          "title": "Training and cuff parameters in low-load blood flow-restricted resistance training for older adults: a systematic review and meta-analysis",
-          "titleZh": "老年人低负荷血流限制抗阻训练中训练与袖带参数的系统评价与Meta分析"
-        },
-        {
-          "source": "BMC Sports Sci Med Rehabil",
-          "journal": "BMC Sports Science, Medicine and Rehabilitation",
-          "title": "Kettlebell training in musculoskeletal rehabilitation: a systematic review of clinical outcomes, patient-reported measures, and performance parameters",
-          "titleZh": "壶铃训练在肌肉骨骼康复中的临床疗效、患者报告指标及表现参数：一项系统综述"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Effects of a step-based physical activity program compared with usual care on functional capacity and heart-brain outcomes in individuals with heart failure with reduced ejection fraction: protocol for the STEP-IN multicenter randomized controlled trial",
-          "titleZh": "基于步数的目标导向物理活动项目对射血分数减低型心力衰竭患者功能容量及心脑结局影响的多中心随机对照试验方案"
         },
         {
           "source": "PubMed",
-          "journal": "Physiotherapy",
-          "title": "Development and implementation of an individually tailored strengthening programme, including progressive resistance exercises and advice, compared to usual care for ambulant adolescents with spastic cerebral palsy: the ROBUST trial.",
-          "titleZh": "痉挛型脑瘫步行青少年个体化渐进式抗阻训练与建议方案的开发及实施：ROBUST试验"
+          "journal": "Archives of physical medicine and rehabilitation",
+          "title": "When walking wears you down: the impact of motor fatigability on cognition and balance in people with Multiple Sclerosis.",
+          "titleZh": "行走消耗您的体力：运动性疲劳对多发性硬化症患者认知和平衡的影响"
+        },
+        {
+          "source": "Bull Fac Phys Ther",
+          "journal": "Bulletin of Faculty of Physical Therapy",
+          "title": "Efficacy of the CoDuSe program on functional balance and walking perception in multiple sclerosis: a systematic review and meta-analysis",
+          "titleZh": "CoDuSe项目对多发性硬化患者功能平衡和步行感知疗效的系统综述与荟萃分析"
+        },
+        {
+          "source": "PubMed",
+          "journal": "The Journal of manual & manipulative therapy",
+          "title": "Referral for knee pain and gait training leads to multiple sclerosis diagnosis: a case report.",
+          "titleZh": "因膝痛与步态训练转诊最终确诊多发性硬化症：病例报告"
         }
       ],
-      "heat": 2.6,
-      "themeZh": "抗阻训练与肌肉骨骼康复干预",
-      "themeEn": "Resistance training and musculoskeletal rehabilitation"
+      "heat": 5.86,
+      "themeZh": "老年人群跌倒风险与步态动态评估",
+      "themeEn": "Fall risk and gait dynamics in older adults"
     },
     {
       "id": "news-1796658293093-0",
@@ -218,13 +189,16 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145027/",
       "category": "neurological",
       "publishedAt": "2026-12-08T00:00:00.000Z",
-      "sourceCount": 5,
+      "sourceCount": 8,
       "sources": [
         "Topics in stroke rehabilitation",
         "Disability and rehabilitation",
         "American journal of physical medicine & rehabilitation",
         "Clinical rehabilitation",
-        "Journal of Rehabilitation Medicine"
+        "Journal of Rehabilitation Medicine",
+        "medRxiv",
+        "NeuroRehabilitation",
+        "Archives of Physical Medicine and Rehabilitation"
       ],
       "tag": "stroke",
       "kind": "theme",
@@ -282,11 +256,78 @@
           "journal": "Journal of Rehabilitation Medicine",
           "title": "Combined high-frequency rTMS over the non-lesional hemisphere and rPMS for severe upper limb hemiparesis in chronic stroke: an OPEN-label case series\n\t\t\t\t\t\t\t| Journal of Rehabilitation Medicine",
           "titleZh": "非病灶半球高频rTMS联合rPMS治疗严重慢性卒中上肢偏瘫：开放标签病例系列"
+        },
+        {
+          "source": "medRxiv",
+          "title": "Session time of day and upper-extremity response to transcutaneous spinal stimulation in persons with chronic cervical spinal cord injury: a post hoc analysis of the Up-LIFT trial",
+          "titleZh": "慢性颈脊髓损伤患者经皮脊髓刺激的上肢反应与训练时间的关系：Up-LIFT试验的事后分析"
+        },
+        {
+          "source": "PubMed",
+          "journal": "NeuroRehabilitation",
+          "title": "Distal Hand Motor Reserve at Rehabilitation Discharge and Five-Year Independence from Daily Physical Assistance After Cervical Traumatic Spinal Cord Injury.",
+          "titleZh": "颈椎创伤性脊髓损伤患者康复出院时的远端手部运动储备与术后五年免于日常体力协助的独立性相关性研究"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Disability and rehabilitation",
+          "title": "\"We're social beings…we're not islands\": perspectives on factors affecting friendships after spinal cord injury and acquired brain injury.",
+          "titleZh": "“我们是社会人而非孤岛”：脊髓损伤与获得性脑损伤后影响友谊因素的质性研究"
+        },
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "Post-Acute Care Transitions Among Older Adults with Traumatic Brain Injury Receiving Fee-for-Service Medicare",
+          "titleZh": "老年创伤性脑损伤患者医疗保险急性期后护理转换研究"
         }
       ],
-      "heat": 2.6,
-      "themeZh": "卒中后上肢运动与作业治疗康复",
-      "themeEn": "Upper limb and occupational stroke rehabilitation"
+      "heat": 4.14,
+      "themeZh": "卒中后上肢运动康复与作业治疗",
+      "themeEn": "Upper limb recovery and occupational therapy post stroke"
+    },
+    {
+      "id": "news-1796419950421-28",
+      "title": "Effects of exercise on muscle strength, mass, and function in sarcopenia: a systematic review and meta-analysis",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s12877-026-08778-9",
+      "category": "geriatric",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "sourceCount": 4,
+      "sources": [
+        "BMC Geriatrics",
+        "The South African journal of physiotherapy",
+        "European Review of Aging and Physical Activity",
+        "medRxiv"
+      ],
+      "tag": "geriatric",
+      "kind": "theme",
+      "members": [
+        {
+          "source": "BMC Geriatrics",
+          "journal": "BMC Geriatrics",
+          "title": "Effects of exercise on muscle strength, mass, and function in sarcopenia: a systematic review and meta-analysis",
+          "titleZh": "运动对肌少症患者肌肉力量、质量与功能影响的系统评价与Meta分析"
+        },
+        {
+          "source": "PubMed",
+          "journal": "The South African journal of physiotherapy",
+          "title": "Relationship between physical activity and stem cell production: A systematic review.",
+          "titleZh": "身体活动与干细胞产生关系的系统综述"
+        },
+        {
+          "source": "Eur Rev Aging Phys Act",
+          "journal": "European Review of Aging and Physical Activity",
+          "title": "Training and cuff parameters in low-load blood flow-restricted resistance training for older adults: a systematic review and meta-analysis",
+          "titleZh": "老年人低负荷血流限制抗阻训练中训练与袖带参数的系统评价与Meta分析"
+        },
+        {
+          "source": "medRxiv",
+          "title": "Effects of a step-based physical activity program compared with usual care on functional capacity and heart-brain outcomes in individuals with heart failure with reduced ejection fraction: protocol for the STEP-IN multicenter randomized controlled trial",
+          "titleZh": "基于步数的目标导向物理活动项目对射血分数减低型心力衰竭患者功能容量及心脑结局影响的多中心随机对照试验方案"
+        }
+      ],
+      "heat": 2.93,
+      "themeZh": "肌少症与老年运动干预系统评价",
+      "themeEn": "Exercise interventions for sarcopenia and older adults"
     },
     {
       "id": "news-1796765571692-23",
@@ -327,14 +368,159 @@
           "journal": "BMC musculoskeletal disorders",
           "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties.",
           "titleZh": "核心肌肉控制练习与一般力量训练治疗非特异性慢性腰痛的系统评价与Meta分析"
+        },
+        {
+          "source": "BMC Sports Sci Med Rehabil",
+          "journal": "BMC Sports Science, Medicine and Rehabilitation",
+          "title": "Kettlebell training in musculoskeletal rehabilitation: a systematic review of clinical outcomes, patient-reported measures, and performance parameters",
+          "titleZh": "壶铃训练在肌肉骨骼康复中的临床疗效、患者报告指标及表现参数：一项系统综述"
         }
       ],
-      "heat": 2.08,
-      "themeZh": "核心稳定性训练与下肢躯干控制",
-      "themeEn": "Core stability training and lumbopelvic control"
+      "heat": 2.07,
+      "themeZh": "核心稳定性训练与腰背痛康复",
+      "themeEn": "Core stability training and low back pain rehabilitation"
     }
   ],
   "items": [
+    {
+      "id": "news-1796851945896-27",
+      "title": "Virtual reality-based and home-based binocular treatment versus patching for anisometropic amblyopia in children aged 4 to less than 8 years: a pilot, randomised clinical trial",
+      "summary": "A pilot RCT of 90 children aged 4 to <8 years demonstrated that 16 weeks of home-based binocular VR treatment was noninferior to patching in improving best-corrected visual acuity and stereoacuity.",
+      "category": "pediatric",
+      "source": "BJSM",
+      "sourceUrl": "https://bjo.bmj.com/content/early/2026/12/07/bjo-2026-330381",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "firstSeen": "2026-12-09T21:32:25.896Z",
+      "curatedScore": 88,
+      "curatedReason": "对于4至8岁屈光参差性弱视儿童，为期16周的居家双眼VR游戏训练在矫正视力（BCVA）和立体视改善方面不逊于传统遮盖疗法，且依从性高、时间成本更低。建议将视功能VR训练作为传统遮盖疗法的有效替代或补充方案。",
+      "titleZh": "基于虚拟现实的居家双眼疗法对比遮盖疗法治疗4至8岁屈光参差性弱视儿童的随机对照试验",
+      "summaryZh": "一项针对90名4至8岁屈光参差性弱视儿童的试点随机对照试验表明，16周居家双眼VR治疗在提升最佳矫正视力和立体视方面不逊于遮盖疗法。",
+      "curatedReasonEn": "A 16-week home-based binocular VR training program was noninferior to patching in improving best-corrected visual acuity and stereoacuity in children with anisometropic amblyopia. Consider binocular VR as an effective, high-compliance alternative to traditional occlusion therapy.",
+      "limitation": "属于试点随机对照试验，随访周期相对较短（16周），且未完全排除双眼视力训练长期回退的可能。",
+      "limitationEn": "Pilot RCT with a relatively short 16-week follow-up period, leaving long-term visual stability to be determined.",
+      "tags": [
+        "research",
+        "pediatric"
+      ],
+      "studyDesign": "RCT",
+      "journal": "British Journal of Sports Medicine",
+      "tech": true
+    },
+    {
+      "id": "news-1796851945896-5",
+      "title": "Relationship between physical activity and stem cell production: A systematic review.",
+      "summary": "A systematic review of 19 articles found that increased physical activity via endurance or resistance exercise enhances stem cell production and mobilization across the lifespan.",
+      "category": "geriatric",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43157347/",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "firstSeen": "2026-12-09T21:32:25.896Z",
+      "curatedScore": 85,
+      "curatedReason": "系统综述表明，有氧运动与抗阻训练均能跨年龄段促进内源性干细胞的生成与动员。为老年患者制定运动处方时，可采用渐进负荷与中高强度方案以最大化组织修复潜力。",
+      "titleZh": "身体活动与干细胞产生关系的系统综述",
+      "summaryZh": "一项纳入19篇文献的系统综述发现，通过耐力或抗阻运动增加身体活动可促进全生命周期的干细胞产生与动员。",
+      "curatedReasonEn": "A systematic review indicates that both aerobic and resistance exercise enhance stem cell production and mobilization across the lifespan. Utilize progressively loaded, higher-intensity exercise to maximize tissue repair and functional capacity in older adults.",
+      "limitation": "纳入研究所涉及的运动处方及干细胞检测指标存在异质性。",
+      "limitationEn": "Included studies exhibited heterogeneity in exercise prescriptions and stem cell biomarker measurements.",
+      "tags": [
+        "research",
+        "geriatric"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "The South African journal of physiotherapy"
+    },
+    {
+      "id": "news-1795617454424-10",
+      "title": "Improvement in functional movement, landing mechanics, and dynamic balance following TRX training in physically active athletes after ACL reconstruction: a randomized controlled trial.",
+      "summary": "A 6-week TRX suspension training program in male athletes post-ACLR resulted in significantly greater improvements in dynamic balance, FMS scores, and LESS landing mechanics compared to traditional rehabilitation.",
+      "category": "sports",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43079379/",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "firstSeen": "2026-11-25T14:37:34.424Z",
+      "curatedScore": 80,
+      "curatedReason": "在ACL重建术后晚期阶段，6周的TRX悬吊训练在动态平衡、FMS动作质量及LESS着陆生物力学指标上显著优于传统康复。对于重返运动前的运动员，建议将多平面不稳定抗阻训练纳入常规进阶方案。",
+      "titleZh": "TRX训练对前交叉重建术后运动员功能动作、着陆力学及动态平衡的影响：随机对照试验",
+      "summaryZh": "一项针对男性前交叉韧带重建术后运动员的随机对照试验显示，6周TRX悬吊训练在改善动态平衡、FMS评分和着陆力学方面显著优于传统康复。",
+      "curatedReasonEn": "A six-week TRX suspension training program significantly improved dynamic balance, movement quality, and landing mechanics compared to traditional rehabilitation in athletes after ACL reconstruction. Incorporate multi-planar instability training into late-stage return-to-sport protocols.",
+      "limitation": "仅纳入男性且样本量有限，随访周期较短，缺乏长期重返运动受伤率的终点数据。",
+      "limitationEn": "Restricted to male athletes with a limited sample size and short follow-up, lacking long-term return-to-sport re-injury rates.",
+      "tags": [
+        "research",
+        "sports"
+      ],
+      "studyDesign": "RCT",
+      "journal": "BMC musculoskeletal disorders"
+    },
+    {
+      "id": "news-1796851945896-24",
+      "title": "Postoperative rehabilitation behaviors and patient-reported outcomes after full-endoscopic lumbar discectomy: a multicenter prospective cohort study",
+      "summary": "A multicenter prospective cohort of 619 patients post-endoscopic lumbar discectomy found that prolonged lumbar bracing without regular core exercise was associated with higher 3-month ODI and back pain scores.",
+      "category": "orthopedic",
+      "source": "Eur Spine J",
+      "sourceUrl": "https://link.springer.com/article/10.1007/s00586-026-10569-0",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "firstSeen": "2026-12-09T21:32:25.896Z",
+      "curatedScore": 76,
+      "curatedReason": "全内窥镜腰椎间盘切除术后，长时间佩戴腰围（>4周且≥8小时/天）在无规律核心运动的患者中与3个月时较高的腰痛VAS评分及ODI功能障碍指数相关。术后早期应鼓励在医师指导下开展主动核心稳定训练，避免长期依赖被动腰围限制。",
+      "titleZh": "全内窥镜腰椎间盘切除术后康复行为与患者报告结局的多中心前瞻性队列研究",
+      "summaryZh": "一项纳入619例患者的多中心前瞻性队列研究发现，内窥镜腰椎间盘切除术后若长期佩戴腰围且缺乏规律核心运动，与3个月时较高的ODI功能障碍评分相关。",
+      "curatedReasonEn": "Prolonged lumbar bracing without regular core exercise after endoscopic discectomy was associated with slightly higher 3-month disability and pain scores. Encourage early active core stabilization rather than reliance on prolonged bracing.",
+      "limitation": "多中心前瞻性队列研究存在回忆偏倚及残余混杂的可能性，且组间差值未达个体临床最小有意义变化阈值。",
+      "limitationEn": "Multicenter prospective cohort design susceptible to recall bias and residual confounding, with group differences falling below established individual clinical change benchmarks.",
+      "tags": [
+        "research",
+        "spine"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "European Spine Journal"
+    },
+    {
+      "id": "news-1796851945896-25",
+      "title": "Morphological and functional characteristics in water polo players with and without a history of shoulder injury: a cross-sectional comparative study",
+      "summary": "A cross-sectional comparative study of 34 water polo players showed that a history of dominant shoulder injury was associated with reduced internal rotation and lower KJOC scores.",
+      "category": "sports",
+      "source": "BMC Musculoskelet Disord",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s12891-026-10822-z",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "firstSeen": "2026-12-09T21:32:25.896Z",
+      "curatedScore": 72,
+      "curatedReason": "有肩部损伤史的水球运动员表现出明显的肩关节内旋活动度受限及姿势代偿。在进行水球运动员肩袖管理时，应重点筛查并纠正GIRD（盂肱关节内旋缺失）及躯干旋转失衡。",
+      "titleZh": "有无肩部损伤史水球运动员形态与功能特征的横断面比较研究",
+      "summaryZh": "一项对34名水球运动员的横断面比较研究显示，优势侧肩部损伤史与内旋活动度减少及KJOC评分降低显著相关。",
+      "curatedReasonEn": "Water polo players with a history of shoulder injury exhibited reduced internal rotation and postural compensations. Screen for glenohumeral internal rotation deficit and thoracic mobility when managing overhead aquatic athletes.",
+      "limitation": "横断面设计无法推断因果关系，且样本局限于特定俱乐部男性运动员。",
+      "limitationEn": "Cross-sectional design precludes causal inference, and the sample was limited to male club players.",
+      "tags": [
+        "research",
+        "shoulder"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "BMC Musculoskeletal Disorders"
+    },
+    {
+      "id": "news-1795617454420-0",
+      "title": "Association of outpatient waiting time with pain intensity and coping strategies in patients with nonspecific chronic low back pain scheduled for physiotherapy.",
+      "summary": "A prospective observational study of 60 patients with chronic low back pain found that outpatient waiting time was associated with arrival catastrophizing and marital status.",
+      "category": "orthopedic",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43079721/",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "firstSeen": "2026-11-25T14:37:34.420Z",
+      "curatedScore": 70,
+      "curatedReason": "候诊时间拉长与门诊慢性腰痛患者初诊时的灾难化认知及婚姻状况显著相关。在门诊接诊时注意评估并干预患者的等待焦虑与心理灾难化倾向。",
+      "titleZh": "门诊候诊时间与非特异性慢性腰痛患者疼痛强度及应对策略的相关性",
+      "summaryZh": "一项对60例慢性腰痛患者的前瞻性观察研究发现，门诊候诊时间与患者初诊时的灾难化认知及婚姻状况相关。",
+      "curatedReasonEn": "Outpatient waiting time is associated with baseline catastrophizing and marital status in patients with chronic low back pain. Account for patient anxiety and delay-related distress during intake.",
+      "limitation": "单中心前瞻性观察设计且样本量较小（60例），外推至其他门诊环境需谨慎。",
+      "limitationEn": "Single-center prospective observational design with a small sample size (n=60), limiting generalizability to other outpatient settings.",
+      "tags": [
+        "research",
+        "spine"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Physiotherapy theory and practice"
+    },
     {
       "id": "news-1796851329236-3",
       "title": "Effects of exercise-based interventions on fall-related risk factors in older adults with knee osteoarthritis: A systematic review and meta-analysis.",
@@ -1969,95 +2155,6 @@
           "title": "Task-based fMRI neural correlates of gait in people with Parkinson's disease and healthy controls: a review and ALE meta-analysis."
         }
       ]
-    },
-    {
-      "id": "news-1796226852305-19",
-      "title": "Association between cervical imaging features and physiotherapy treatment outcome in non-specific neck pain. A secondary analysis of a randomized controlled trial\n\t\t\t\t\t\t\t| Archives of Physiotherapy",
-      "summary": "A secondary analysis of an RCT involving 55 participants with non-specific neck pain demonstrated that greater baseline T1 slope and cervical degeneration features were associated with poorer post-treatment physical and mental quality of life outcomes.",
-      "category": "orthopedic",
-      "source": "Arch Physiother",
-      "sourceUrl": "https://www.archivesofphysiotherapy.com/index.php/aop/article/view/3894",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "firstSeen": "2026-12-02T15:54:12.305Z",
-      "curatedScore": 78,
-      "curatedReason": "基线颈椎影像学特征（如较高 T1 倾斜角与较大的 C2-7 Cobb 角）与非特异性颈痛患者术后生活质量改善较少相关。临床评估时应将脊柱矢状位参数纳为预后参考。",
-      "titleZh": "非特异性颈痛患者颈椎影像学特征与物理治疗疗效的相关性：随机对照试验的二次分析",
-      "summaryZh": "一项随机对照试验的二次分析显示，非特异性颈痛患者较高的基线 T1 倾斜角及颈椎退变特征与治疗后较低的身心生活质量改善相关。",
-      "curatedReasonEn": "Baseline cervical imaging features such as higher T1 slope and larger C2-7 Cobb angle are associated with lesser post-treatment quality of life improvements in non-specific neck pain. Integrate sagittal alignment parameters into prognostic clinical evaluations.",
-      "limitation": "对RCT进行的二次分析，其队列受限，仅评估了55名X光和49名MRI受试者。",
-      "limitationEn": "Secondary analysis of a randomized controlled trial with a restricted cohort of 55 X-ray and 49 MRI evaluated participants.",
-      "tags": [
-        "research",
-        "spine"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "Archives of Physiotherapy"
-    },
-    {
-      "id": "news-1796226852303-0",
-      "title": "UHC Rural Health Initiative Adds Prior Authorization Relief for PT Services",
-      "summary": "UnitedHealthcare's rural health initiative adds prior authorization relief for physical therapy services to streamline administrative processes.",
-      "category": "practice",
-      "source": "APTA",
-      "sourceUrl": "https://www.apta.org/article/2026/12/02/uhc-rural-health-initiative-adds-prior-authorization-relief-for-pt-services",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "firstSeen": "2026-12-02T15:54:12.303Z",
-      "curatedScore": 75,
-      "curatedReason": "这项联合健保乡村卫生计划为物理治疗服务增加了优先授权豁免，有助于减少诊所行政负担。关注相关地区报销与转诊流程的合规要求。",
-      "titleZh": "联合健保乡村卫生计划为物理治疗服务提供优先授权豁免",
-      "summaryZh": "联合健保的乡村卫生计划为物理治疗服务增加了优先授权豁免，旨在简化行政审批流程。",
-      "curatedReasonEn": "This rural health initiative adds prior authorization relief for physical therapy services, helping reduce administrative burdens. Monitor compliance requirements for reimbursement and referral workflows in covered areas.",
-      "tags": [
-        "policy",
-        "reimbursement",
-        "telehealth"
-      ]
-    },
-    {
-      "id": "news-1796226852305-22",
-      "title": "Insights into the mechanisms and context of real-world falls: a framework analysis",
-      "summary": "A framework analysis of 270 real-world fall short narrative reports revealed that 82% involved object interactions and frequently occurred during postural transitions like sit-to-stand.",
-      "category": "geriatric",
-      "source": "BMC Geriatrics",
-      "sourceUrl": "https://link.springer.com/article/10.1186/s12877-026-08623-z",
-      "publishedAt": "2026-11-28T00:00:00.000Z",
-      "firstSeen": "2026-12-02T15:54:12.305Z",
-      "curatedScore": 75,
-      "curatedReason": "真实世界跌倒常发生于坐站转换等日常动作并涉及环境物体交互。社区居住与老年康复人群的跌倒情境存在差异，需采取针对性的预防策略。",
-      "titleZh": "真实世界跌倒机制与情境的洞察：框架分析",
-      "summaryZh": "对270份真实世界跌倒短篇叙事报告的框架分析显示，82%的跌倒涉及物体交互，且多发生于坐到站等姿势转换过程中。",
-      "curatedReasonEn": "Real-world falls frequently occur during daily transitions and involve object interactions, with distinct scenarios between community-dwelling and rehabilitation settings. Tailor balance training to specific movement contexts.",
-      "limitation": "分析依赖于简短的叙述性报告，且回顾性描述固有限制可能带来报告偏倚。",
-      "limitationEn": "Analysis relied on short narrative reports with potential reporting bias inherent to retrospective accounts.",
-      "tags": [
-        "research",
-        "fall-prevention"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "BMC Geriatrics"
-    },
-    {
-      "id": "news-1796165422037-6",
-      "title": "Effectiveness of Dry Needling for Myofascial Trigger Points: An Overview of Systematic Reviews and a Meta-Meta-Analysis.",
-      "summary": "An overview of 33 systematic reviews and meta-meta-analysis found that dry needling (DN) showed a short-term benefit over sham DN for reducing pain intensity (PI, -1.71 to -0.97) and an immediate benefit for pain-related disability (PI, -2.47 to -0.09) in musculoskeletal conditions associated with myofascial trigger points. Reported adverse events were mild.",
-      "category": "manual-modality",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43114956/",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "firstSeen": "2026-12-01T22:50:22.037Z",
-      "curatedScore": 85,
-      "curatedReason": "干针（DN）在短期内对减轻肌筋膜触发点（MTrPs）相关疼痛（PI 降低 -1.71 至 -0.97）具有明确的益处，且对疼痛相关残疾（PI 降低 -2.47 至 -0.09）有即时效果。你可以更自信地将干针纳入 MTrPs 疼痛管理，但需告知患者长期效果尚无定论。",
-      "titleZh": "干针治疗肌筋膜触发点的有效性：系统综述的概述和荟萃元分析",
-      "summaryZh": "一项对 33 篇系统综述的概述和荟萃元分析发现，对于与肌筋膜触发点相关的肌肉骨骼疾病，干针（DN）在减轻疼痛强度方面显示出短期优于假干针的益处（PI, -1.71 至 -0.97），并在疼痛相关残疾方面具有即时益处（PI, -2.47 至 -0.09）。报告的不良事件均为轻度。",
-      "curatedReasonEn": "Dry needling (DN) shows clear short-term benefits for reducing pain intensity (PI reduction of -1.71 to -0.97) associated with myofascial trigger points (MTrPs) and immediate benefits for pain-related disability (PI reduction of -2.47 to -0.09). You can more confidently integrate DN into MTrPs pain management, but inform patients that long-term effects are not yet conclusive.",
-      "limitation": "纳入的系统综述方法学质量普遍较低或极低，且证据确定性从低到极低，限制了结果的整体可靠性。",
-      "limitationEn": "The methodological quality of the included systematic reviews was predominantly low or critically low, and the certainty of evidence ranged from low to very low, limiting the overall reliability of the findings.",
-      "tags": [
-        "research",
-        "dry-needling"
-      ],
-      "studyDesign": "系统综述",
-      "journal": "The Journal of orthopaedic and sports physical therapy"
     }
   ]
 }

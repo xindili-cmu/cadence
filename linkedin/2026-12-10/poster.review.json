@@ -1,0 +1,105 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-09T21:32:36.509Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Effects of exercise-based interventions on fall-related risk factors in older adults with knee osteoarthritis: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153902/",
+      "motif": "knee",
+      "motifNamedIn": "claim",
+      "motifDrafted": "knee",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "knee",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Virtual reality-based and home-based binocular treatment versus patching for anisometropic amblyopia in children aged 4 to less than 8 years: a pilot, randomised clinical trial",
+      "url": "https://bjo.bmj.com/content/early/2026/12/07/bjo-2026-330381",
+      "motif": "child",
+      "motifFallback": true,
+      "motifNamedIn": "claim",
+      "motifDrafted": "child",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "child",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "vr",
+          "named": "claim",
+          "rejected": "adult-on-children"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Relationship between physical activity and stem cell production: A systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157347/",
+      "motif": "runner",
+      "motifFallback": true,
+      "motifNamedIn": "claim",
+      "motifDrafted": "runner",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "strength",
+          "named": "claim",
+          "rejected": "population-clash"
+        },
+        {
+          "attempt": 2,
+          "motif": "olderex",
+          "named": "claim",
+          "rejected": "not-named"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Postoperative rehabilitation behaviors and patient-reported outcomes after full-endoscopic lumbar discectomy: a multicenter prospective cohort study",
+      "url": "https://link.springer.com/article/10.1007/s00586-026-10569-0",
+      "motif": "matex",
+      "motifNamedIn": "claim",
+      "motifDrafted": "matex",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "spine",
+          "named": "context",
+          "rejected": "off-headline"
+        },
+        {
+          "attempt": 2,
+          "motif": "matex",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Five Wearable Inertial Measurement Units Estimate Cumulative Internal Knee Load in Early Knee Osteoarthritis in Real Time",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26369822v1?rss=1",
+      "motif": "legsensor",
+      "motifNamedIn": "claim",
+      "motifDrafted": "legsensor",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "legsensor",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}

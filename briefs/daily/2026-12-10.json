@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-09T21:32:33.240Z",
+ "windowHours": 26,
+ "windowStart": "2026-12-08T21:33:14.509Z",
+ "windowEnd": "2026-12-09T21:32:32.033Z",
+ "lead": {
+  "titleZh": "膝骨关节炎运动干预系统综述领衔，6项临床证据更新",
+  "titleEn": "Systematic review on exercise for knee osteoarthritis leads 6 updated clinical evidence items",
+  "paragraphZh": "今日共纳入6项临床研究，涵盖4个亚专业。最高分为92分，是一项关于运动干预对膝骨关节炎老年人跌倒风险影响的系统综述，建议临床优先关注。整体证据流集中在肌骨、运动及老年康复领域，多中心队列与系统综述为今日主要证据形态。",
+  "paragraphEn": "Today features 6 clinical studies across 4 specialties. The top-scoring item is a systematic review on exercise interventions for fall-related risk factors in older adults with knee osteoarthritis, scored at 92 and recommended for priority review. The evidence stream centers on musculoskeletal, sports, and geriatric rehabilitation."
+ },
+ "stats": {
+  "events": 6,
+  "specialties": 4,
+  "multiSource": 0,
+  "sources": 5,
+  "topScore": 92
+ },
+ "sections": [
+  {
+   "category": "orthopedic",
+   "label": "骨科与肌骨",
+   "items": [
+    {
+     "id": "news-1796851945896-24",
+     "title": "Postoperative rehabilitation behaviors and patient-reported outcomes after full-endoscopic lumbar discectomy: a multicenter prospective cohort study",
+     "summary": "A multicenter prospective cohort of 619 patients post-endoscopic lumbar discectomy found that prolonged lumbar bracing without regular core exercise was associated with higher 3-month ODI and back pain scores.",
+     "category": "orthopedic",
+     "source": "Eur Spine J",
+     "sourceUrl": "https://link.springer.com/article/10.1007/s00586-026-10569-0",
+     "publishedAt": "2026-12-08T00:00:00.000Z",
+     "firstSeen": "2026-12-09T21:32:25.896Z",
+     "curatedScore": 76,
+     "curatedReason": "全内窥镜腰椎间盘切除术后，长时间佩戴腰围（>4周且≥8小时/天）在无规律核心运动的患者中与3个月时较高的腰痛VAS评分及ODI功能障碍指数相关。术后早期应鼓励在医师指导下开展主动核心稳定训练，避免长期依赖被动腰围限制。",
+     "titleZh": "全内窥镜腰椎间盘切除术后康复行为与患者报告结局的多中心前瞻性队列研究",
+     "summaryZh": "一项纳入619例患者的多中心前瞻性队列研究发现，内窥镜腰椎间盘切除术后若长期佩戴腰围且缺乏规律核心运动，与3个月时较高的ODI功能障碍评分相关。",
+     "curatedReasonEn": "Prolonged lumbar bracing without regular core exercise after endoscopic discectomy was associated with slightly higher 3-month disability and pain scores. Encourage early active core stabilization rather than reliance on prolonged bracing.",
+     "limitation": "多中心前瞻性队列研究存在回忆偏倚及残余混杂的可能性，且组间差值未达个体临床最小有意义变化阈值。",
+     "limitationEn": "Multicenter prospective cohort design susceptible to recall bias and residual confounding, with group differences falling below established individual clinical change benchmarks.",
+     "tags": [
+      "research",
+      "spine"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "European Spine Journal"
+    }
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "运动康复",
+   "items": [
+    {
+     "id": "news-1796851329237-21",
+     "title": "Five Wearable Inertial Measurement Units Estimate Cumulative Internal Knee Load in Early Knee Osteoarthritis in Real Time",
+     "summary": "In 10 individuals with early knee OA, five wearable inertial sensors estimated real-time stance-phase knee impulse with moderate-to-good agreement with reference data (ICC 0.71-0.76), whereas peak force showed poorer agreement (ICC 0.39-0.48).",
+     "category": "sports",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.09.26369822v1?rss=1",
+     "publishedAt": "2026-12-09T00:00:00.000Z",
+     "firstSeen": "2026-12-09T21:22:09.237Z",
+     "curatedScore": 74,
+     "curatedReason": "佩戴5个惯性测量单元能够以实时方式估算早期膝骨关节炎患者日常生活中的累积膝关节负荷，其中支撑相冲量（Stance-phase impulse）与参考波形具有高度一致性（组内相关系数0.71-0.76），而峰值力则未能保持良好吻合。你在临床生物力学评估中，可利用此类可穿戴设备追踪患者支撑相冲量以监控膝关节负荷。",
+     "titleZh": "五个可穿戴惯性测量单元实时估计早期膝骨关节炎患者累积内部膝关节负荷",
+     "summaryZh": "在10名早期膝骨关节炎患者中，5个可穿戴惯性传感器可实时估算支撑相膝关节冲量，其与参考数据的组内相关系数为0.71-0.76，而峰值力的一致性较差（0.39-0.48）。",
+     "curatedReasonEn": "Five wearable inertial measurement units can estimate cumulative knee load in real time during daily activities, with stance-phase impulse demonstrating strong agreement with ambulatory references (ICC 0.71-0.76) while peak force does not. Focus on stance-phase impulse rather than peak force when monitoring real-world knee loading with wearable sensors.",
+     "limitation": "仅纳入10名早期膝骨关节炎患者，尚需更大规模的家庭纵向研究验证其能否准确检测病情进展。",
+     "limitationEn": "Small cohort of 10 participants with early knee OA; longitudinal home-based validation is still required.",
+     "tags": [
+      "research",
+      "knee",
+      "sports"
+     ],
+     "studyDesign": "观察研究",
+     "tech": true
+    },
+    {
+     "id": "news-1796851945896-25",
+     "title": "Morphological and functional characteristics in water polo players with and without a history of shoulder injury: a cross-sectional comparative study",
+     "summary": "A cross-sectional comparative study of 34 water polo players showed that a history of dominant shoulder injury was associated with reduced internal rotation and lower KJOC scores.",
+     "category": "sports",
+     "source": "BMC Musculoskelet Disord",
+     "sourceUrl": "https://link.springer.com/article/10.1186/s12891-026-10822-z",
+     "publishedAt": "2026-12-08T00:00:00.000Z",
+     "firstSeen": "2026-12-09T21:32:25.896Z",
+     "curatedScore": 72,
+     "curatedReason": "有肩部损伤史的水球运动员表现出明显的肩关节内旋活动度受限及姿势代偿。在进行水球运动员肩袖管理时，应重点筛查并纠正GIRD（盂肱关节内旋缺失）及躯干旋转失衡。",
+     "titleZh": "有无肩部损伤史水球运动员形态与功能特征的横断面比较研究",
+     "summaryZh": "一项对34名水球运动员的横断面比较研究显示，优势侧肩部损伤史与内旋活动度减少及KJOC评分降低显著相关。",
+     "curatedReasonEn": "Water polo players with a history of shoulder injury exhibited reduced internal rotation and postural compensations. Screen for glenohumeral internal rotation deficit and thoracic mobility when managing overhead aquatic athletes.",
+     "limitation": "横断面设计无法推断因果关系，且样本局限于特定俱乐部男性运动员。",
+     "limitationEn": "Cross-sectional design precludes causal inference, and the sample was limited to male club players.",
+     "tags": [
+      "research",
+      "shoulder"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "BMC Musculoskeletal Disorders"
+    }
+   ]
+  },
+  {
+   "category": "pediatric",
+   "label": "儿童康复",
+   "items": [
+    {
+     "id": "news-1796851945896-27",
+     "title": "Virtual reality-based and home-based binocular treatment versus patching for anisometropic amblyopia in children aged 4 to less than 8 years: a pilot, randomised clinical trial",
+     "summary": "A pilot RCT of 90 children aged 4 to <8 years demonstrated that 16 weeks of home-based binocular VR treatment was noninferior to patching in improving best-corrected visual acuity and stereoacuity.",
+     "category": "pediatric",
+     "source": "BJSM",
+     "sourceUrl": "https://bjo.bmj.com/content/early/2026/12/07/bjo-2026-330381",
+     "publishedAt": "2026-12-07T00:00:00.000Z",
+     "firstSeen": "2026-12-09T21:32:25.896Z",
+     "curatedScore": 88,
+     "curatedReason": "对于4至8岁屈光参差性弱视儿童，为期16周的居家双眼VR游戏训练在矫正视力（BCVA）和立体视改善方面不逊于传统遮盖疗法，且依从性高、时间成本更低。建议将视功能VR训练作为传统遮盖疗法的有效替代或补充方案。",
+     "titleZh": "基于虚拟现实的居家双眼疗法对比遮盖疗法治疗4至8岁屈光参差性弱视儿童的随机对照试验",
+     "summaryZh": "一项针对90名4至8岁屈光参差性弱视儿童的试点随机对照试验表明，16周居家双眼VR治疗在提升最佳矫正视力和立体视方面不逊于遮盖疗法。",
+     "curatedReasonEn": "A 16-week home-based binocular VR training program was noninferior to patching in improving best-corrected visual acuity and stereoacuity in children with anisometropic amblyopia. Consider binocular VR as an effective, high-compliance alternative to traditional occlusion therapy.",
+     "limitation": "属于试点随机对照试验，随访周期相对较短（16周），且未完全排除双眼视力训练长期回退的可能。",
+     "limitationEn": "Pilot RCT with a relatively short 16-week follow-up period, leaving long-term visual stability to be determined.",
+     "tags": [
+      "research",
+      "pediatric"
+     ],
+     "studyDesign": "RCT",
+     "journal": "British Journal of Sports Medicine",
+     "tech": true
+    }
+   ]
+  },
+  {
+   "category": "geriatric",
+   "label": "老年康复",
+   "items": [
+    {
+     "id": "news-1796851329236-3",
+     "title": "Effects of exercise-based interventions on fall-related risk factors in older adults with knee osteoarthritis: A systematic review and meta-analysis.",
+     "summary": "A meta-analysis of 24 RCTs found that exercise-based interventions significantly improved fall-related risk factors (SMD = 0.45, 95% CI 0.26-0.64) and balance performance (SMD = 0.58, 95% CI 0.20-0.95) in older adults with knee osteoarthritis.",
+     "category": "geriatric",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43153902/",
+     "publishedAt": "2026-12-09T00:00:00.000Z",
+     "firstSeen": "2026-12-09T21:22:09.236Z",
+     "curatedScore": 92,
+     "curatedReason": "这项纳入24项随机对照试验的系统综述证实，运动干预能显著改善膝骨关节炎患者的跌倒相关危险因素（SMD = 0.45）与动态平衡能力（SMD = 0.58），其中多组分训练和抗阻训练效果最突出。你在为膝骨关节炎患者制定康复处方时，应将抗阻与多组分平衡训练作为核心常规方案以降低跌倒风险。",
+     "titleZh": "基于运动的干预对膝骨关节炎老年人跌倒相关危险因素影响的系统综述与荟萃分析",
+     "summaryZh": "一项纳24项随机对照试验的荟萃分析发现，运动干预能显著改善膝骨关节炎老年人的跌倒相关危险因素（SMD=0.45）和平衡能力（SMD=0.58）。",
+     "curatedReasonEn": "This systematic review and meta-analysis of 24 RCTs confirms that exercise significantly improves fall-related risk factors (SMD = 0.45) and balance (SMD = 0.58) in older adults with knee osteoarthritis, with multicomponent and resistance programmes showing the strongest effects. Integrate targeted resistance and multicomponent balance regimens into standard KOA care to mitigate fall risks.",
+     "limitation": "纳入研究所呈现的异质性较大，且整体证据质量评级介于低到中等。",
+     "limitationEn": "Substantial statistical heterogeneity across studies and low-to-moderate overall certainty of evidence.",
+     "tags": [
+      "research",
+      "geriatric"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "Physiotherapy"
+    },
+    {
+     "id": "news-1796851945896-5",
+     "title": "Relationship between physical activity and stem cell production: A systematic review.",
+     "summary": "A systematic review of 19 articles found that increased physical activity via endurance or resistance exercise enhances stem cell production and mobilization across the lifespan.",
+     "category": "geriatric",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43157347/",
+     "publishedAt": "2026-12-09T00:00:00.000Z",
+     "firstSeen": "2026-12-09T21:32:25.896Z",
+     "curatedScore": 85,
+     "curatedReason": "系统综述表明，有氧运动与抗阻训练均能跨年龄段促进内源性干细胞的生成与动员。为老年患者制定运动处方时，可采用渐进负荷与中高强度方案以最大化组织修复潜力。",
+     "titleZh": "身体活动与干细胞产生关系的系统综述",
+     "summaryZh": "一项纳入19篇文献的系统综述发现，通过耐力或抗阻运动增加身体活动可促进全生命周期的干细胞产生与动员。",
+     "curatedReasonEn": "A systematic review indicates that both aerobic and resistance exercise enhance stem cell production and mobilization across the lifespan. Utilize progressively loaded, higher-intensity exercise to maximize tissue repair and functional capacity in older adults.",
+     "limitation": "纳入研究所涉及的运动处方及干细胞检测指标存在异质性。",
+     "limitationEn": "Included studies exhibited heterogeneity in exercise prescriptions and stem cell biomarker measurements.",
+     "tags": [
+      "research",
+      "geriatric"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "The South African journal of physiotherapy"
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}
