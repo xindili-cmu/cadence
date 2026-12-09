@@ -1628,6 +1628,53 @@
         "reimbursement",
         "regulation"
       ]
+    },
+    {
+      "id": "news-1796851329236-3",
+      "title": "Effects of exercise-based interventions on fall-related risk factors in older adults with knee osteoarthritis: A systematic review and meta-analysis.",
+      "summary": "A meta-analysis of 24 RCTs found that exercise-based interventions significantly improved fall-related risk factors (SMD = 0.45, 95% CI 0.26-0.64) and balance performance (SMD = 0.58, 95% CI 0.20-0.95) in older adults with knee osteoarthritis.",
+      "category": "geriatric",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43153902/",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "firstSeen": "2026-12-09T21:22:09.236Z",
+      "curatedScore": 92,
+      "curatedReason": "这项纳入24项随机对照试验的系统综述证实，运动干预能显著改善膝骨关节炎患者的跌倒相关危险因素（SMD = 0.45）与动态平衡能力（SMD = 0.58），其中多组分训练和抗阻训练效果最突出。你在为膝骨关节炎患者制定康复处方时，应将抗阻与多组分平衡训练作为核心常规方案以降低跌倒风险。",
+      "titleZh": "基于运动的干预对膝骨关节炎老年人跌倒相关危险因素影响的系统综述与荟萃分析",
+      "summaryZh": "一项纳24项随机对照试验的荟萃分析发现，运动干预能显著改善膝骨关节炎老年人的跌倒相关危险因素（SMD=0.45）和平衡能力（SMD=0.58）。",
+      "curatedReasonEn": "This systematic review and meta-analysis of 24 RCTs confirms that exercise significantly improves fall-related risk factors (SMD = 0.45) and balance (SMD = 0.58) in older adults with knee osteoarthritis, with multicomponent and resistance programmes showing the strongest effects. Integrate targeted resistance and multicomponent balance regimens into standard KOA care to mitigate fall risks.",
+      "limitation": "纳入研究所呈现的异质性较大，且整体证据质量评级介于低到中等。",
+      "limitationEn": "Substantial statistical heterogeneity across studies and low-to-moderate overall certainty of evidence.",
+      "tags": [
+        "research",
+        "geriatric"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "Physiotherapy"
+    },
+    {
+      "id": "news-1796851329237-21",
+      "title": "Five Wearable Inertial Measurement Units Estimate Cumulative Internal Knee Load in Early Knee Osteoarthritis in Real Time",
+      "summary": "In 10 individuals with early knee OA, five wearable inertial sensors estimated real-time stance-phase knee impulse with moderate-to-good agreement with reference data (ICC 0.71-0.76), whereas peak force showed poorer agreement (ICC 0.39-0.48).",
+      "category": "sports",
+      "source": "medRxiv",
+      "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.09.26369822v1?rss=1",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "firstSeen": "2026-12-09T21:22:09.237Z",
+      "curatedScore": 74,
+      "curatedReason": "佩戴5个惯性测量单元能够以实时方式估算早期膝骨关节炎患者日常生活中的累积膝关节负荷，其中支撑相冲量（Stance-phase impulse）与参考波形具有高度一致性（组内相关系数0.71-0.76），而峰值力则未能保持良好吻合。你在临床生物力学评估中，可利用此类可穿戴设备追踪患者支撑相冲量以监控膝关节负荷。",
+      "titleZh": "五个可穿戴惯性测量单元实时估计早期膝骨关节炎患者累积内部膝关节负荷",
+      "summaryZh": "在10名早期膝骨关节炎患者中，5个可穿戴惯性传感器可实时估算支撑相膝关节冲量，其与参考数据的组内相关系数为0.71-0.76，而峰值力的一致性较差（0.39-0.48）。",
+      "curatedReasonEn": "Five wearable inertial measurement units can estimate cumulative knee load in real time during daily activities, with stance-phase impulse demonstrating strong agreement with ambulatory references (ICC 0.71-0.76) while peak force does not. Focus on stance-phase impulse rather than peak force when monitoring real-world knee loading with wearable sensors.",
+      "limitation": "仅纳入10名早期膝骨关节炎患者，尚需更大规模的家庭纵向研究验证其能否准确检测病情进展。",
+      "limitationEn": "Small cohort of 10 participants with early knee OA; longitudinal home-based validation is still required.",
+      "tags": [
+        "research",
+        "knee",
+        "sports"
+      ],
+      "studyDesign": "观察研究",
+      "tech": true
     }
   ]
 }
