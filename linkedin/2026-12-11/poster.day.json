@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-11",
+  "lead": {
+    "categoryId": "neurological",
+    "claim": "Add virtual reality to balance training to boost stability in obese adults.",
+    "context": "Why this matters: This randomized controlled trial of 60 obese adults evaluated whether adding 8 weeks of virtual reality training to balance exercises improves balance, mobility, and quality of life.",
+    "journal": "BMC Sports Sci Med Rehabil",
+    "motif": "vr",
+    "tech": true,
+    "signal": 88,
+    "url": "https://link.springer.com/article/10.1186/s13102-026-02330-3"
+  },
+  "supporting": [
+    {
+      "categoryId": "sports",
+      "claim": "Do not let machine learning models replace clinical judgment in workload management.",
+      "context": "Why this matters: This scoping review examined 46 studies on machine learning applications in athlete training-load monitoring, highlighting high risks of data leakage and low implementation readiness.",
+      "journal": "BMC Sports Sci Med Rehabil",
+      "motif": "data",
+      "tech": true,
+      "signal": 76,
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02324-1"
+    },
+    {
+      "categoryId": "neurological",
+      "claim": "Use this minimal clinically important difference to track mobility after stroke.",
+      "context": "Why this matters: This study estimated the minimal clinically important difference of the Timed Up and Go test in subacute stroke survivors using external anchors.",
+      "journal": "Archives of PM&R",
+      "motif": "brain",
+      "signal": 75,
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01022-1/fulltext?rss=yes"
+    },
+    {
+      "categoryId": "neurological",
+      "claim": "Multimodal recovery tracking shows feasibility in a tiny spinal cord injury sample.",
+      "context": "Why this matters: This longitudinal observational study tracked 10 participants with spinal cord injury undergoing 40 Lokomat sessions to assess functional and physiological recovery patterns.",
+      "journal": "medRxiv",
+      "motif": "wheelchair",
+      "tech": true,
+      "signal": 65,
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369820v1?rss=1"
+    }
+  ]
+}

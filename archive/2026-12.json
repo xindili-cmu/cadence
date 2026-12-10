@@ -1792,6 +1792,77 @@
       ],
       "studyDesign": "观察研究",
       "tech": true
+    },
+    {
+      "id": "news-1796938614519-19",
+      "title": "Impact of adding virtual reality training to balance exercise training program on balance, postural stability, mobility and quality of life in obese patients: a prospective randomized controlled trial",
+      "summary": "A randomized controlled trial of 60 obese adults demonstrated that adding 8 weeks of virtual reality training to balance exercises significantly improved single leg stance (MD 9.66 s, 95% CI 8.26 to 11.06) and TUG performance (MD -4.72 s, 95% CI -6.01 to -3.44) compared to balance training alone.",
+      "category": "neurological",
+      "source": "BMC Sports Sci Med Rehabil",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s13102-026-02330-3",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "firstSeen": "2026-12-10T21:36:54.519Z",
+      "curatedScore": 88,
+      "curatedReason": "8周虚拟现实训练联合常规平衡训练显著改善了肥胖成人的静态与动态平衡能力，数据支持将其作为肥胖康复的有效辅助手段。",
+      "titleZh": "虚拟现实训练联合平衡运动对肥胖患者平衡与移动能力的影响：随机对照试验",
+      "summaryZh": "一项纳入60名肥胖成人的随机对照试验显示，在平衡训练中加入8周虚拟现实训练可显著改善单腿站立时间（MD 9.66秒）及起立行走测试表现（MD -4.72秒）。",
+      "curatedReasonEn": "Eight weeks of virtual reality training combined with conventional balance exercises significantly improved static and dynamic balance in obese adults, supporting its use as an effective adjunct.",
+      "limitation": "随访周期较短，样本仅涵盖20至40岁年轻肥胖成人，长期保持效果及对老年肥胖者的适用性仍需验证。",
+      "limitationEn": "The follow-up period was short, and the sample was restricted to adults aged 20-40 years, limiting long-term effect data and generalizability to older obese populations.",
+      "tags": [
+        "research",
+        "sports"
+      ],
+      "studyDesign": "RCT",
+      "journal": "BMC Sports Science, Medicine and Rehabilitation",
+      "tech": true
+    },
+    {
+      "id": "news-1796938614519-20",
+      "title": "Machine learning for training-load monitoring in athletes: a scoping review of applications, data sources, algorithms, and translational readiness",
+      "summary": "A scoping review of 46 studies examined machine learning applications in athlete training-load monitoring, finding high risk of data leakage in 21 studies and low overall implementation readiness.",
+      "category": "sports",
+      "source": "BMC Sports Sci Med Rehabil",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s13102-026-02324-1",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "firstSeen": "2026-12-10T21:36:54.519Z",
+      "curatedScore": 76,
+      "curatedReason": "系统梳理了机器学习在运动员训练负荷监测中的应用现状，指出多数模型尚缺乏前瞻性验证，避免盲目迷信算法预测结果。",
+      "titleZh": "机器学习在运动员训练负荷监测中的应用：范围综述",
+      "summaryZh": "一项纳46项研究的范围综述评估了机器学习在运动员训练负荷监测中的应用，发现多数研究存在数据泄露风险且转化成熟度较低。",
+      "curatedReasonEn": "Maps machine learning applications in athlete training-load monitoring, highlighting that most models lack prospective validation and should not replace clinical decision-making.",
+      "limitation": "纳入研究的异质性较高，且多数处于模型开发阶段，距离一线临床高精度决策仍有差距。",
+      "limitationEn": "High heterogeneity among included studies and limited prospective validation restrict immediate clinical translation for workload management.",
+      "tags": [
+        "research",
+        "sports"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "BMC Sports Science, Medicine and Rehabilitation",
+      "tech": true
+    },
+    {
+      "id": "news-1796938614518-16",
+      "title": "Minimal Clinically Important Difference of the Timed Up and Go Test in Subacute Stroke Survivors",
+      "summary": "This study estimated the minimal clinically important difference of the Timed Up and Go test in subacute stroke survivors using external anchors.",
+      "category": "neurological",
+      "source": "Archives of PM&R",
+      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01022-1/fulltext?rss=yes",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "firstSeen": "2026-12-10T21:36:54.518Z",
+      "curatedScore": 75,
+      "curatedReason": "明确了亚急性卒中患者起立行走测试的最小临床重要差值，为下阶段步态与动态平衡评估提供了客观阈值。",
+      "titleZh": "亚急性卒中患者起立行走测试的最小临床重要差值",
+      "summaryZh": "本研究通过外部锚点评估了亚急性卒中患者起立行走测试（TUG）的最小临床重要差值（MCID）。",
+      "curatedReasonEn": "Establishes the minimal clinically important difference for the Timed Up and Go test in subacute stroke survivors, providing a quantitative threshold for functional mobility tracking.",
+      "limitation": "受试者局限于亚急性卒中群体，外推至慢性期或其他神经病变需谨慎。",
+      "limitationEn": "Restricted to subacute stroke survivors, limiting direct extrapolation to chronic populations or other neurological conditions.",
+      "tags": [
+        "research",
+        "stroke"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Archives of Physical Medicine and Rehabilitation"
     }
   ]
 }

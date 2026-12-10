@@ -1,0 +1,80 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-10T21:37:19.440Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Impact of adding virtual reality training to balance exercise training program on balance, postural stability, mobility and quality of life in obese patients: a prospective randomized controlled trial",
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02330-3",
+      "motif": "vr",
+      "motifNamedIn": "claim",
+      "motifDrafted": "vr",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "vr",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Machine learning for training-load monitoring in athletes: a scoping review of applications, data sources, algorithms, and translational readiness",
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02324-1",
+      "motif": "data",
+      "motifNamedIn": "claim",
+      "motifDrafted": "data",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "data",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Minimal Clinically Important Difference of the Timed Up and Go Test in Subacute Stroke Survivors",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01022-1/fulltext?rss=yes",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "scale",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 2,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Multimodal data-driven characterization of the recovery process of individuals with Spinal Cord Injury after robotic-assisted gait training",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369820v1?rss=1",
+      "motif": "wheelchair",
+      "motifNamedIn": "claim",
+      "motifDrafted": "wheelchair",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "exoskeleton",
+          "named": "title",
+          "rejected": "off-headline"
+        },
+        {
+          "attempt": 2,
+          "motif": "wheelchair",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}
