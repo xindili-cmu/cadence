@@ -1,0 +1,8 @@
+linkedin-poster-claims.js failed at 2026-12-11T21:33:04.104Z
+
+draft still breaks 2 rule(s) after retry:
+  - paper 1 claim reuses the raw title (89% of its words come from it) — rewrite it as a plain-language clinical claim
+  - paper 1 motif "bedside" shows patient on the edge of a hospital bed, supported by a clinician, but neither your claim, your context nor the paper's title is about that — pick a picture of something they name, or clinician when nothing fits
+
+The carousel for 2026-12-12 was NOT drafted. Fix the cause, then run:
+  node scripts/linkedin-poster-claims.js 2026-12-12 && node scripts/linkedin-poster.js 2026-12-12
