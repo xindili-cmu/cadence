@@ -1,0 +1,95 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-12T21:32:09.683Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Adapted resistance training with instability for postural control in Parkinson's disease with freezing of gait: an exploratory analysis of a randomized trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172160/",
+      "motif": "balance",
+      "motifNamedIn": "claim",
+      "motifDrafted": "balance",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "balance",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "From pain to participation: exploring patients' views of rehabilitation following reverse shoulder arthroplasty.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173464/",
+      "motif": "shoulder",
+      "motifNamedIn": "claim",
+      "motifDrafted": "shoulder",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "shoulder",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Long-term follow-up of cognitive, emotional and behavioral functioning and health-related quality of life after Prolonged Disorders of Consciousness: a prospective cohort study",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01019-1/fulltext?rss=yes",
+      "motif": "clinician",
+      "motifDrafted": "clinician",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 2,
+          "motif": "clinician"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "From Commitment to Action: Testing an Expanded Health Action Process Approach to Physical Activity in Individuals with Physical Disabilities",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01026-9/fulltext?rss=yes",
+      "motif": "clinician",
+      "motifDrafted": "clinician",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "wheelchair",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 2,
+          "motif": "clinician"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Motor Skills and Health-Related Physical Fitness of School-Aged Children at Risk for Developmental Coordination Disorder and Typically Developing Peers in Rural Indonesia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170987/",
+      "motif": "child",
+      "motifNamedIn": "claim",
+      "motifDrafted": "child",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "child",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}
