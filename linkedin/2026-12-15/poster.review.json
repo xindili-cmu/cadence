@@ -1,0 +1,69 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-14T21:33:09.201Z",
+  "provider": "gemini",
+  "attempts": 1,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Effectiveness of dynamic neuromuscular stabilization exercises on clinical variables in postoperative rehabilitation of patients with lumbar disc herniation: a randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181767/",
+      "motif": "spine",
+      "motifNamedIn": "claim",
+      "motifDrafted": "spine",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "spine",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "High-intensity focused ultrasound ablation with the Neurolyser XR device of medial branch nerves for the treatment of lumbar zygapophyseal joint pain: a randomized, double-blinded, sham-controlled study",
+      "url": "https://rapm.bmj.com/content/early/2026/12/07/rapm-2025-107555",
+      "motif": "spine",
+      "motifNamedIn": "claim",
+      "motifDrafted": "spine",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "spine",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Oz-anode/Fpzcathode Transcranial Direct Current Stimulation for Dysphagia after brainstem infarction: A randomized Sham-Controlled Trial with Geniohyoid Ultrasonography.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182801/",
+      "motif": "swallow",
+      "motifNamedIn": "claim",
+      "motifDrafted": "swallow",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "swallow",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "High-grade Obturator Externus Myotendinous Injury in an Active Soccer Player: A Case Report.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182009/",
+      "motif": "ball",
+      "motifNamedIn": "context",
+      "motifDrafted": "ball",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "ball",
+          "named": "context"
+        }
+      ]
+    }
+  ]
+}
