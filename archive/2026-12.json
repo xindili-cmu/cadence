@@ -2364,6 +2364,98 @@
       ],
       "studyDesign": "观察研究",
       "journal": "Disability and rehabilitation"
+    },
+    {
+      "id": "news-1797370322017-20",
+      "title": "IMU-derived gait parameters during preferred-speed walking are associated with fall risk in older adults: a systematic review and meta-analysis",
+      "summary": "A systematic review and meta-analysis of 20 studies found that IMU-derived spatiotemporal parameters, particularly cadence (MD = -3.60 steps/min), stride length (MD = -0.129 m), and walking speed (MD = -0.120 m/s), significantly differentiate older adult fallers from non-fallers.",
+      "category": "geriatric",
+      "source": "J NeuroEng Rehabil",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s12984-026-02200-6",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "firstSeen": "2026-12-15T21:32:02.017Z",
+      "curatedScore": 86,
+      "curatedReason": "步频、步长和步行速度是识别老年人跌倒风险的最可靠惯性传感器指标。在老年跌倒筛查中，建议优先采用腰骶部（L5）传感器进行自由生活环境下的步态参数采集。",
+      "titleZh": "惯性传感器步态参数预测老年人跌倒风险：系统综述与Meta分析",
+      "summaryZh": "一项纳入 20 项研究的系统综述与 Meta 分析发现，IMU 衍生的时空参数（如步频、步长和步行速度）可显著区分跌倒与非跌倒老年人。",
+      "curatedReasonEn": "Cadence, stride length, and walking speed derived from IMUs effectively differentiate fallers in older adults. Prioritize lower-back IMU sensors for gait and fall risk screening in clinical settings.",
+      "limitation": "纳入的 20 项研究存在方法学异质性，且部分回溯性研究可能引入偏倚。",
+      "limitationEn": "Methodological heterogeneity across the 20 included studies, with potential bias from retrospective cohorts.",
+      "tags": [
+        "research",
+        "geriatric"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "Journal of NeuroEngineering and Rehabilitation",
+      "tech": true
+    },
+    {
+      "id": "news-1797370322015-0",
+      "title": "Refining a national dataset for audit of stroke rehabilitation in acute hospitals in Ireland: a mixed-methods study.",
+      "summary": "A mixed-methods consensus study refined the Irish National Stroke Audit dataset, retaining 10 items, revising 44, and adding 27 new indicators such as post-stroke fatigue and rehabilitation timing.",
+      "category": "neurological",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43190300/",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeen": "2026-12-15T21:32:02.015Z",
+      "curatedScore": 76,
+      "curatedReason": "爱尔兰全国卒中审计纳入了疲劳管理与康复时机等 27 项新指标。急性期物理治疗科应建立标准化数据采集，将早期转诊和 caregiver 教育纳入日常质控。",
+      "titleZh": "爱尔兰修订全国急性卒中康复审计数据集：一项混合方法研究",
+      "summaryZh": "一项混合方法共识研究修订了爱尔兰国家卒中审计数据集，保留10项、修订44项，并增设了术后疲劳和康复启动时间等27项新指标。",
+      "curatedReasonEn": "The Irish National Stroke Audit has integrated 27 new items, including post-stroke fatigue and rehabilitation timing. Acute stroke care providers should prioritize standardized data collection and routine audit adherence.",
+      "limitation": "基于专家共识与德尔菲法，未直接评估临床干预对患者预后的长期因果效应。",
+      "limitationEn": "Based on expert consensus and Delphi methods without direct evaluation of long-term patient health outcomes.",
+      "tags": [
+        "policy",
+        "stroke",
+        "workforce"
+      ],
+      "journal": "Disability and rehabilitation"
+    },
+    {
+      "id": "news-1797370322017-19",
+      "title": "Dorsolateral prefrontal to premotor cortex connectivity predicts movement-evoked chronic musculoskeletal pain",
+      "summary": "An observational study of 54 knee osteoarthritis patients using fNIRS during a 6-minute walk test demonstrated that movement-evoked pain is associated with dlPFC-PMC connectivity changes, whereas resting pain relates to sensorimotor alterations.",
+      "category": "orthopedic",
+      "source": "medRxiv",
+      "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370260v1?rss=1",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeen": "2026-12-15T21:32:02.017Z",
+      "curatedScore": 73,
+      "curatedReason": "膝骨关节炎患者在运动诱发痛（MEP）时表现出背外侧前额叶与前运动皮层的连接改变。在解读患者运动耐受时，需区分静息痛与动态功能脑网络机制的不同。",
+      "titleZh": "膝骨关节炎患者运动诱发痛的脑皮层功能连接机制",
+      "summaryZh": "一项针对 54 名膝骨关节炎患者的观察性研究显示，运动诱发痛与背外侧前额叶和前运动皮层连接改变相关，而静息痛则与感觉运动皮层改变相关。",
+      "curatedReasonEn": "Movement-evoked pain in knee osteoarthritis is associated with dlPFC-PMC functional connectivity changes, differing from resting pain mechanisms. Evaluate dynamic pain triggers beyond static rest assessments.",
+      "limitation": "样本量较小（54例膝骨关节炎患者），且为单次步行测试的横断面脑功能成像。",
+      "limitationEn": "Small sample size of 54 knee osteoarthritis patients with cross-sectional functional neuroimaging during a single walking test.",
+      "tags": [
+        "research",
+        "knee",
+        "spine"
+      ],
+      "studyDesign": "观察研究"
+    },
+    {
+      "id": "news-1797370322017-18",
+      "title": "Greater discouragement about the future is associated with greater walking difficulty than expected from mobility assessments after stroke: an observational study",
+      "summary": "An observational study of 176 stroke survivors found that 37.5% demonstrated discordance between perceived and objective walking difficulty, with future discouragement significantly associated with underestimating walking ability (OR 0.38, 95% CI 0.21 to 0.70).",
+      "category": "neurological",
+      "source": "medRxiv",
+      "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370372v1?rss=1",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeen": "2026-12-15T21:32:02.017Z",
+      "curatedScore": 72,
+      "curatedReason": "37.5% 的卒中患者存在主观步行困难与客观步行能力的不一致。对表现出未来绝望感的患者，需警惕其低估自身步行功能，应结合情绪状态评估制定康复目标。",
+      "titleZh": "卒中后主观步行困难与客观评估的不一致性：情绪因素的影响",
+      "summaryZh": "一项针对 176 名卒中幸存者的观察性研究发现，37.5% 的患者主观步行困难与客观评估存在不一致，对未来的绝望感显著增加低估步行能力的风险（OR 0.38，95% CI 0.21 至 0.70）。",
+      "curatedReasonEn": "Discordance between perceived and objective walking difficulty occurs in 37.5% of stroke survivors, with future discouragement linked to underestimation. Address psychological barriers alongside physical mobility assessments.",
+      "limitation": "观察性研究设计，样本量为 176 例，且未进行长期前瞻性随访。",
+      "limitationEn": "Observational design with 176 participants and lack of long-term prospective follow-up.",
+      "tags": [
+        "research",
+        "stroke"
+      ],
+      "studyDesign": "观察研究"
     }
   ]
 }

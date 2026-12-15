@@ -1,0 +1,70 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-15T21:32:57.024Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "IMU-derived gait parameters during preferred-speed walking are associated with fall risk in older adults: a systematic review and meta-analysis",
+      "url": "https://link.springer.com/article/10.1186/s12984-026-02200-6",
+      "motif": "legsensor",
+      "motifNamedIn": "claim",
+      "motifDrafted": "legsensor",
+      "motifTries": [
+        {
+          "attempt": 2,
+          "motif": "legsensor",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Exploring dietary practices and nutrition-related experiences among people living with multiple sclerosis: a qualitative study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186072/",
+      "motif": "brain",
+      "motifFallback": true,
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 2,
+          "motif": "talk",
+          "rejected": "not-named"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Dorsolateral prefrontal to premotor cortex connectivity predicts movement-evoked chronic musculoskeletal pain",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370260v1?rss=1",
+      "motif": "knee",
+      "motifNamedIn": "claim",
+      "motifDrafted": "knee",
+      "motifTries": [
+        {
+          "attempt": 2,
+          "motif": "knee",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Greater discouragement about the future is associated with greater walking difficulty than expected from mobility assessments after stroke: an observational study",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370372v1?rss=1",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 2,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}
