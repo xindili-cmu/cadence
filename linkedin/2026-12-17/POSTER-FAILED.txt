@@ -1,0 +1,7 @@
+linkedin-poster-claims.js failed at 2026-12-16T21:34:21.050Z
+
+draft still breaks 1 rule(s) after retry:
+  - paper 5 claim reuses the raw title (80% of its words come from it) — rewrite it as a plain-language clinical claim
+
+The carousel for 2026-12-17 was NOT drafted. Fix the cause, then run:
+  node scripts/linkedin-poster-claims.js 2026-12-17 && node scripts/linkedin-poster.js 2026-12-17

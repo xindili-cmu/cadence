@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-16T21:33:25.457Z",
+ "windowHours": 26,
+ "windowStart": "2026-12-15T21:32:49.482Z",
+ "windowEnd": "2026-12-16T21:33:24.189Z",
+ "lead": {
+  "titleZh": "软体机器人外骨骼卒中步态系统评价及神经康复进展",
+  "titleEn": "Soft Robotic Exosuits for Stroke Gait and Neurorehabilitation Updates",
+  "paragraphZh": "今日共收录15条临床证据，神经康复领域依然是信息密集区。头条推荐分85分的系统综述，重点关注软体机器人外骨骼对卒中患者步态恢复的治疗和矫形效果。同时，脑损伤后的数字节奏家庭干预RCT及前交叉韧带重建术后运动疗法联合教育的述评也值得临床关注。",
+  "paragraphEn": "Today's edition covers 15 evidence items across 6 specialties, led by a system review scoring 85 on soft robotic exosuits for post-stroke gait recovery. Other notable publications include an RCT on digital rhythm home intervention after brain injury and a synopsis on supervised exercise therapy for ACL reconstruction."
+ },
+ "stats": {
+  "events": 15,
+  "specialties": 6,
+  "multiSource": 0,
+  "sources": 4,
+  "topScore": 85
+ },
+ "sections": [
+  {
+   "category": "orthopedic",
+   "label": "骨科与肌骨",
+   "items": [
+    {
+     "id": "news-1797456769270-0",
+     "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
+     "summary": "Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction.",
+     "category": "orthopedic",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43193260/",
+     "publishedAt": "2026-12-15T00:00:00.000Z",
+     "firstSeen": "2026-12-16T19:04:13.886Z",
+     "curatedScore": 82,
+     "curatedReason": "这项针对前交叉韧带重建术后年轻成人的研究表明，监督下运动疗法联合健康教育在术后4个月改善了患者报告的膝关节结局。对于术后康复期患者，应该将规范的监督式运动处方作为核心干预手段。",
+     "titleZh": "监督下运动疗法联合教育改善前交叉韧带重建术后患者的膝关节结局",
+     "summaryZh": "监督下的运动疗法联合教育改善了前交叉韧带重建术后持续存在膝关节问题年轻成人在4个月时的患者报告膝关节结局。",
+     "curatedReasonEn": "This trial shows that supervised exercise therapy combined with education improves patient-reported knee outcomes at 4 months post-ACL reconstruction. Incorporate structured supervised exercise programs into standard post-operative rehabilitation protocols.",
+     "limitation": "随访时间较短，且局限于前交叉韧带重建术后的年轻成人人群。",
+     "limitationEn": "The follow-up period is relatively short and restricted to young adults after anterior cruciate ligament reconstruction.",
+     "tags": [
+      "research",
+      "knee"
+     ],
+     "studyDesign": "述评",
+     "journal": "Journal of physiotherapy"
+    }
+   ]
+  },
+  {
+   "category": "neurological",
+   "label": "神经康复",
+   "items": [
+    {
+     "id": "news-1797447853888-2",
+     "title": "Therapeutic and orthotic effects of soft robotic exosuits for post-stroke gait recovery: a systematic review.",
+     "summary": "A systematic review of 16 studies found soft robotic exosuits significantly reduced walking energy cost by ~15% and improved gait speed and endurance in stroke survivors, with excellent safety.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196734/",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "firstSeen": "2026-12-16T19:04:13.888Z",
+     "curatedScore": 85,
+     "curatedReason": "软体外骨骼能将卒中患者的步行能耗降低约15%，并实打实地提升步速与耐力。放手把这项技术用在临床训练和居家康复里，安全性完全过关。",
+     "titleZh": "软体机器人外骨骼用于卒中步态恢复的治疗和矫形效果：一项系统评价",
+     "titleEn": "Therapeutic and orthotic effects of soft robotic exosuits for post-stroke gait recovery: a systematic review",
+     "summaryZh": "对16项研究的系统评价发现，软体机器人外骨骼可显著降低卒中幸存者约15%的步行能量消耗，并改善步态速度和耐力，安全性极佳。",
+     "curatedReasonEn": "This systematic review provides strong evidence that soft robotic exosuits offer significant therapeutic and orthotic benefits for post-stroke gait recovery, reducing metabolic cost and improving gait speed and endurance. The findings support their integration into both clinical and home-based rehabilitation settings.",
+     "limitation": "本系统评价综合了16项研究的数据，这些研究的方法学和参与者群体可能存在差异。",
+     "limitationEn": "The review synthesized data from 16 studies, which may have varying methodologies and participant populations.",
+     "tags": [
+      "research",
+      "neurological",
+      "stroke"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "Disability and rehabilitation",
+     "tech": true
+    },
+    {
+     "id": "news-1797456769272-22",
+     "title": "Digital rhythm-based home intervention after acquired brain injury: A randomized controlled trial",
+     "summary": "In a randomized waitlist-controlled trial of 66 individuals with chronic acquired brain injury, a 4-week digital rhythm-based home intervention significantly improved paced tapping synchronization consistency (b = 0.45, Holm-adjusted p = .023, dppc2 = 0.37).",
+     "category": "neurological",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370232v1",
+     "publishedAt": "2026-12-13T00:00:00.000Z",
+     "firstSeen": "2026-12-16T21:32:49.272Z",
+     "curatedScore": 84,
+     "curatedReason": "这项随机对照试验表明，为期4周的数字节奏家庭干预显著改善了获得性脑损伤患者的跨步同步一致性。对于慢性获得性脑损伤患者的传感器运动康复，可将基于数字节奏的居家训练作为安全有效的辅助干预手段。",
+     "titleZh": "获得性脑损伤后的数字节奏家庭干预：一项随机对照试验",
+     "summaryZh": "在一项包含66名慢性获得性脑损伤患者的随机等待对照试验中，为期4周的数字节奏居家干预显著改善了步态敲击同步一致性（b = 0.45，校正p = .023）。",
+     "curatedReasonEn": "This RCT demonstrates that a 4-week digital rhythm-based home intervention significantly improves sensorimotor synchronization consistency in individuals with acquired brain injury. Implement digital rhythm-based home programs as a feasible adjunct for sensorimotor rehabilitation in chronic brain injury.",
+     "limitation": "长期认知改善效果仍属初步，依赖于等待对照组设计。",
+     "limitationEn": "Long-term cognitive improvement effects remain preliminary based on a waitlist-controlled trial design.",
+     "tags": [
+      "research",
+      "brain-injury"
+     ],
+     "studyDesign": "RCT"
+    },
+    {
+     "id": "news-1797456769272-20",
+     "title": "Greater OFF Burden Is Associated with Faster Decline in Balance and Freezing in Parkinsons Disease",
+     "summary": "In 723 Parkinson's disease participants, greater average OFF burden was associated with faster PIGD decline (ON 0.071 points/year, OFF 0.095 points/year; both p < 0.001), independent of disease duration.",
+     "category": "neurological",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370063v1",
+     "publishedAt": "2026-12-13T00:00:00.000Z",
+     "firstSeen": "2026-12-16T21:32:49.272Z",
+     "curatedScore": 78,
+     "curatedReason": "这项纳入723名帕金森病患者的研究显示，更大的OFF期负担与平衡能力和冻结步态的更快退化相关。在评估帕金森病患者的长期运动功能下降风险时，应将OFF期负担作为重要的筛查指标。",
+     "titleZh": "帕金森病中更大的OFF期负担与平衡能力及冻结步态的更快退化相关",
+     "summaryZh": "在723名帕金森病患者中，较高的平均OFF期负担与姿势不稳定及步态困难（PIGD）更快的退化相关（ON状态下0.071分/年，OFF状态下0.095分/年；均p < 0.001）。",
+     "curatedReasonEn": "This study of 723 Parkinson's disease participants shows that greater OFF burden is associated with faster decline in balance and freezing of gait. Use OFF burden assessments to identify patients at high risk of mobility decline and potential candidates for device-aided therapy.",
+     "limitation": "为观察性队列研究，且主要依赖特定注册数据库的临床随访数据。",
+     "limitationEn": "Observational cohort design relying on registry data which may limit causal inference.",
+     "tags": [
+      "research",
+      "parkinson"
+     ],
+     "studyDesign": "观察研究"
+    },
+    {
+     "id": "news-1797447853888-3",
+     "title": "Effects of lower limb loading during sit-to-stand on mobility of ambulatory individuals with spinal cord injury: a single-session and two-week randomized controlled trial.",
+     "summary": "A 2-week RCT found that lower limb loading during sit-to-stand training with verbal or visual feedback improved mobility in ambulatory individuals with SCI, with no significant difference between feedback types.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196611/",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "firstSeen": "2026-12-16T19:04:13.888Z",
+     "curatedScore": 78,
+     "curatedReason": "对不完全SCI患者做起立坐下训练时，加上下肢负重就能改善机体移动能力。至于用言语还是视觉反馈根本无所谓，两个效果没差，怎么顺手怎么来。",
+     "titleZh": "下肢负重辅助站立训练对脊髓损伤可行走个体活动能力的影响：一项单次试验与两周随机对照试验",
+     "titleEn": "Effects of lower limb loading during sit-to-stand on mobility of ambulatory individuals with spinal cord injury: a single-session and two-week randomized controlled trial",
+     "summaryZh": "一项为期两周的随机对照试验发现，下肢负重辅助站立训练（LLL-STS）结合口头或视觉反馈，能够改善脊髓损伤可行走个体的活动能力，且两种反馈方式无显著差异。",
+     "curatedReasonEn": "This RCT suggests that lower limb loading during sit-to-stand (LLL-STS) training, whether with verbal or visual feedback, can be a practical strategy to improve mobility in ambulatory individuals with spinal cord injury. While both methods showed improvements, neither was significantly superior, indicating flexibility in application.",
+     "limitation": "The 2-week follow-up is relatively short, and the sample size decreased significantly for the longer-term assessment.",
+     "limitationEn": "The 2-week follow-up is relatively short, and the sample size decreased significantly for the longer-term assessment.",
+     "tags": [
+      "research",
+      "neurological",
+      "spinal-cord"
+     ],
+     "studyDesign": "RCT",
+     "journal": "Physiotherapy theory and practice"
+    },
+    {
+     "id": "news-1797447853888-4",
+     "title": "Central Pattern Generator Activating Strategies for Improving Function After Stroke: A Systematic Review of Randomized Controlled Trials.",
+     "summary": "A systematic review of 8 RCTs found interventions targeting central pattern generators had mixed effects on stroke survivors' gait and balance, with some showing improvements in balance, ADL, and functional ambulation.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43196279/",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "firstSeen": "2026-12-16T19:04:13.888Z",
+     "curatedScore": 75,
+     "curatedReason": "靶向中央模式发生器（CPG）的干预对卒中患者的步态和平衡改善效果参差不齐。别把这套方案当成万灵药，现阶段只能作为改善ADL和平衡的备选尝试。",
+     "titleZh": "中枢模式生成器激活策略改善卒中后功能：一项随机对照试验系统评价",
+     "titleEn": "Central Pattern Generator Activating Strategies for Improving Function After Stroke: A Systematic Review of Randomized Controlled Trials",
+     "summaryZh": "一项针对8项随机对照试验的系统评价发现，激活中枢模式生成器的干预措施对卒中幸存者的步态和平衡效果不一，但部分干预显示出在平衡、日常生活活动和功能性行走方面的改善。",
+     "curatedReasonEn": "This systematic review of RCTs indicates that interventions targeting central pattern generators (CPGs) show varied but promising results for improving gait and balance in stroke survivors, with some interventions demonstrating benefits in balance, ADL, and functional ambulation.",
+     "limitation": "纳入的8项RCT存在较高的临床和方法学异质性，无法进行meta分析并限制了直接比较。",
+     "limitationEn": "High clinical and methodological heterogeneity across the eight included RCTs prevents meta-analysis and limits direct comparisons.",
+     "tags": [
+      "research",
+      "neurological",
+      "stroke"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "NeuroRehabilitation"
+    },
+    {
+     "id": "news-1797456769272-21",
+     "title": "Subthalamic Deep Brain Stimulation Modulates Disparity-Driven but not Blur-Driven Vergence in Parkinsons Disease",
+     "summary": "In 28 Parkinson's disease participants with bilateral STN DBS, stimulation increased vergence gain and shortened latency under binocular viewing but showed limited effects under monocular blur-only viewing.",
+     "category": "neurological",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370184v1",
+     "publishedAt": "2026-12-13T00:00:00.000Z",
+     "firstSeen": "2026-12-16T21:32:49.272Z",
+     "curatedScore": 72,
+     "curatedReason": "STN DBS 确实能改善双眼视差驱动的辐辏，但对单眼模糊调节几乎无效。给这类患者做视觉运动训练时，别把双眼和单眼视觉刺激混为一谈，必须针对性地设计双眼视差训练。",
+     "titleZh": "丘脑底核深部脑刺激调节帕金森病中视差驱动而非模糊驱动的辐辏功能",
+     "summaryZh": "在28名伴双侧STN DBS的帕金森病患者中，电刺激在双眼视觉下增加了辐辏增益并缩短了潜伏期，但在单眼模糊视觉下无此改变。",
+     "curatedReasonEn": "STN DBS selectively improves disparity-driven vergence while leaving blur-driven vergence largely unaffected. Do not treat binocular and monocular visual demands interchangeably when programming rehabilitation for these patients.",
+     "limitation": "样本量较小（28名患者），且未评估长期功能性视觉结局。",
+     "limitationEn": "Small sample size of 28 participants without evaluation of long-term functional visual outcomes.",
+     "tags": [
+      "research",
+      "parkinson",
+      "vestibular"
+     ],
+     "studyDesign": "观察研究"
+    }
+   ]
+  },
+  {
+   "category": "pediatric",
+   "label": "儿童康复",
+   "items": [
+    {
+     "id": "news-1797456769272-23",
+     "title": "Causal modeling quantifies drivers of gross motor function in a population-based cerebral palsy registry",
+     "summary": "Using causal Bayesian networks on data from 1,093 children with cerebral palsy, researchers quantified that unilateral lesions and gray matter injury significantly lowered the odds of assisted ambulation through CP subtype (ORs 0.18-0.21 and 0.52).",
+     "category": "pediatric",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370440v1",
+     "publishedAt": "2026-12-15T00:00:00.000Z",
+     "firstSeen": "2026-12-16T21:32:49.272Z",
+     "curatedScore": 75,
+     "curatedReason": "这项基于欧洲脑瘫监测登记处1093名儿童的因果建模研究量化了粗大运动功能的驱动因素。在评估脑瘫儿童的辅助步行概率时，应重点关注细分类型及单侧病变与灰质损伤的因果权重。",
+     "titleZh": "因果建模量化欧洲脑瘫登记数据库中粗大运动功能的驱动因素",
+     "summaryZh": "通过对1093名脑瘫儿童数据构建因果贝叶斯网络，研究量化了单侧病变和灰质损伤通过脑瘫亚型降低辅助步行几率的因果效应（OR值为0.18-0.21及0.52）。",
+     "curatedReasonEn": "This causal modeling study of 1,093 children with cerebral palsy quantified drivers of gross motor function. Utilize causal insights regarding lesion subtypes when prognosticating gross motor outcomes and ambulation in cerebral palsy.",
+     "limitation": "数据来源于特定欧洲登记系统，外推至其他医疗环境时需谨慎。",
+     "limitationEn": "Data derived from a specific European CP registry, which may limit generalizability to other geographic settings.",
+     "tags": [
+      "research"
+     ],
+     "studyDesign": "观察研究"
+    },
+    {
+     "id": "news-1797404528539-3",
+     "title": "Standardized Pediatric Outcome Measures in Physical Therapy Part 3: Learning and Practice Expectations.",
+     "summary": "A survey of educators (n = 44) and clinicians (n = 213) evaluating entry-level physical therapists' competence with 19 pediatric outcome measures found significant differences favoring higher expectations from educators.",
+     "category": "pediatric",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43191197/",
+     "publishedAt": "2026-12-15T00:00:00.000Z",
+     "firstSeen": "2026-12-16T07:02:08.539Z",
+     "curatedScore": 72,
+     "curatedReason": "这份关于儿科物理治疗结局测量（OM）期望的调查显示，教育者对学生和新毕业生的知识与表现期望显著高于临床实际。在教学规划中，应弥合这一教学与临床的认知落差，提升新晋治疗师的实际应用信心。",
+     "titleZh": "物理治疗标准儿科结局测量第三部分：学习与执业期望",
+     "summaryZh": "一项针对教育者（n = 44）与临床医师（n = 213）的调查评估了初级物理治疗师对19项儿科结局测量的胜任力期望，发现教育者的期望显著高于临床医师。",
+     "curatedReasonEn": "This survey reveals significant gaps between educators' and clinicians' expectations of entry-level competency in pediatric outcome measures. Use these findings to align academic instruction with clinical reality when preparing students for independent practice.",
+     "limitation": "基于电子问卷调查，主观填报可能存在一定认知偏差。",
+     "limitationEn": "Subject to potential respondent and self-reporting bias inherent in electronic survey designs.",
+     "tags": [
+      "research",
+      "education"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Pediatric physical therapy : the official publication of the Section on Pediatrics of the American Physical Therapy Association"
+    },
+    {
+     "id": "news-1797447853888-24",
+     "title": "Reference values for lower extremity motor coordination in typically developing children: a cross-sectional study",
+     "summary": "A cross-sectional study established reference values for lower extremity motor coordination in typically developing children, providing normative data for assessment.",
+     "category": "pediatric",
+     "source": "Archives of PM&R",
+     "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01054-3/fulltext?rss=yes",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "firstSeen": "2026-12-16T19:04:13.888Z",
+     "curatedScore": 65,
+     "curatedReason": "这项横断面研究给出了儿童下肢运动协调的常模数据，拿它来作为儿童发育评估和追踪的客观参照标准。",
+     "titleZh": "正常发育儿童下肢运动协调性参考值：一项横断面研究",
+     "titleEn": "Reference values for lower extremity motor coordination in typically developing children: a cross-sectional study",
+     "summaryZh": "一项横断面研究确定了正常发育儿童下肢运动协调性的参考值，为评估提供了常模数据。",
+     "curatedReasonEn": "This cross-sectional study provides reference values for lower extremity motor coordination in typically developing children. These normative data can be useful for pediatric physical therapists in assessing and tracking motor development.",
+     "limitation": "This study provides reference values for typically developing children and may not directly apply to pediatric populations with motor impairments.",
+     "limitationEn": "This study provides reference values for typically developing children and may not directly apply to pediatric populations with motor impairments.",
+     "tags": [
+      "research",
+      "pediatric"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Archives of Physical Medicine and Rehabilitation"
+    }
+   ]
+  },
+  {
+   "category": "cardiopulmonary",
+   "label": "心肺康复",
+   "items": [
+    {
+     "id": "news-1797447853888-25",
+     "title": "A Multimodal Perioperative Respiratory Rehabilitation Program for Patients Undergoing Lung Cancer Resection: A Randomized Controlled Trial",
+     "summary": "A randomized controlled trial is evaluating a multimodal perioperative respiratory rehabilitation program for patients undergoing lung cancer resection to assess its effects on pulmonary function and recovery.",
+     "category": "cardiopulmonary",
+     "source": "Archives of PM&R",
+     "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01052-X/fulltext?rss=yes",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "firstSeen": "2026-12-16T19:04:13.888Z",
+     "curatedScore": 70,
+     "curatedReason": "这项RCT在评估肺癌术后围术期呼吸康复的效果，先关注最终疗效数据，再决定是否调整现有的心肺康复方案。",
+     "titleZh": "肺癌切除术患者的多模式围手术期呼吸康复计划的效果：一项随机对照试验",
+     "titleEn": "A Multimodal Perioperative Respiratory Rehabilitation Program for Patients Undergoing Lung Cancer Resection: A Randomized Controlled Trial",
+     "summaryZh": "一项随机对照试验正在评估一项针对接受肺癌切除术患者的多模式围手术期呼吸康复计划的效果，以评估其对肺功能和恢复的影响。",
+     "curatedReasonEn": "This RCT evaluates a multimodal perioperative respiratory rehabilitation program for lung cancer resection patients. While results are pending, the study design addresses key outcomes relevant to cardiopulmonary rehabilitation in surgical oncology.",
+     "limitation": "本文描述了一项RCT的研究设计，结果尚未公布。",
+     "limitationEn": "This paper describes the study design for an RCT; results are not yet available.",
+     "tags": [
+      "research",
+      "cardiopulmonary"
+     ],
+     "studyDesign": "RCT",
+     "journal": "Archives of Physical Medicine and Rehabilitation"
+    }
+   ]
+  },
+  {
+   "category": "manual-modality",
+   "label": "手法与理疗",
+   "items": [
+    {
+     "id": "news-1797447853888-23",
+     "title": "Effect of transcranial direct current stimulation in patients with low back pain: A systematic review and three-level meta-analysis",
+     "summary": "A systematic review and meta-analysis found transcranial direct current stimulation (tDCS) shows promise for low back pain, with potential moderators and dose-response relationships needing further study.",
+     "category": "manual-modality",
+     "source": "Archives of PM&R",
+     "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01056-7/fulltext?rss=yes",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "firstSeen": "2026-12-16T19:04:13.888Z",
+     "curatedScore": 75,
+     "curatedReason": "这项Meta分析表明tDCS对腰痛有潜在干预价值，你可以将其作为慢性疼痛患者的辅助治疗手段进行尝试，但具体剂量和反应关系仍待明确。",
+     "titleZh": "经颅直流电刺激治疗腰痛患者的效果：一项系统评价和三级荟萃分析",
+     "titleEn": "Effect of transcranial direct current stimulation in patients with low back pain: A systematic review and three-level meta-analysis",
+     "summaryZh": "一项系统评价和荟萃分析表明，经颅直流电刺激（tDCS）在治疗腰痛方面显示出潜力，但其潜在的调节因素和剂量-反应关系尚需进一步研究。",
+     "curatedReasonEn": "This systematic review and meta-analysis evaluates the efficacy of transcranial direct current stimulation (tDCS) for low back pain, suggesting it may be a viable adjunct therapy. Further exploration of moderators and dose-response relationships is indicated.",
+     "limitation": "该综述关于剂量-反应关系和调节变量的发现仍需进一步研究。",
+     "limitationEn": "The review's findings on dose-response relationships and moderators require further investigation.",
+     "tags": [
+      "research",
+      "manual-modality",
+      "orthopedic",
+      "spine"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "Archives of Physical Medicine and Rehabilitation"
+    }
+   ]
+  },
+  {
+   "category": "practice",
+   "label": "行业与执业",
+   "items": [
+    {
+     "id": "news-1797456769272-26",
+     "title": "HIPAA Privacy Rule Finalized: What Physical Therapists Need to Know for 2027",
+     "summary": "On November 19, 2026, HHS OCR issued a final rule modifying the HIPAA Privacy Rule to improve patient access and care coordination, with a compliance deadline of July 19, 2027.",
+     "category": "practice",
+     "source": "APTA",
+     "sourceUrl": "https://www.apta.org/article/2026/12/15/hipaa-privacy-rule-finalized",
+     "publishedAt": "2026-12-15T00:00:00.000Z",
+     "firstSeen": "2026-12-16T21:32:49.272Z",
+     "curatedScore": 75,
+     "curatedReason": "美国卫生和人类服务部民权办公室发布了修改后的HIPAA隐私规则最终版，物理治疗诊所必须在2027年年月日前更新其合规政策。管理人员应立即审查诊所的患者隐私与信息披露流程以符合新规。",
+     "titleZh": "HIPAA隐私规则最终敲定：物理治疗师在2027年需要了解的内容",
+     "summaryZh": "美国卫生和人类服务部民权办公室发布了修改HIPAA隐私规则的最终规定，旨在改善患者获取健康信息的途径，合规截止日期为2027年年月日。",
+     "curatedReasonEn": "HHS OCR issued a final rule modifying the HIPAA Privacy Rule, requiring physical therapy practices to comply by July 19, 2027. Review and update clinic patient privacy and health information disclosure policies ahead of the compliance deadline.",
+     "tags": [
+      "policy",
+      "regulation",
+      "telehealth"
+     ]
+    }
+   ]
+  }
+ ],
+ "flashes": [
+  {
+   "title": "Rehab in Rehab: Addressing Substance use Disorder in Acute Traumatic Spinal Cord Injury-Prevalence, Readiness, and Interest in Treatment.",
+   "titleZh": "康复中的康复：急性创伤性脊髓损伤中的物质使用障碍——患病率、准备度和治疗兴趣",
+   "source": "PubMed",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43194277/",
+   "publishedAt": "2026-12-16T00:00:00.000Z",
+   "journal": "American journal of physical medicine & rehabilitation"
+  },
+  {
+   "title": "Timing and Content of Rehabilitation in Critically Ill Patients with Acute Disorders of Consciousness: A Retrospective Cohort Study",
+   "titleZh": "危重症患者急性意识障碍的康复时机与内容：一项回顾性队列研究",
+   "source": "Archives of PM&R",
+   "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01029-4/fulltext?rss=yes",
+   "publishedAt": "2026-12-16T00:00:00.000Z",
+   "journal": "Archives of Physical Medicine and Rehabilitation"
+  }
+ ]
+}
