@@ -1,0 +1,54 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-17T21:33:00.762Z",
+  "provider": "gemini",
+  "attempts": 1,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "What Makes Physical Therapy Intensive? An Evidence-Informed Redefinition and Framework for Pediatric Physical Therapy Practice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197882/",
+      "motif": "child",
+      "motifNamedIn": "claim",
+      "motifDrafted": "child",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "child",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Adaptations in muscle function during Anterior Crucial Ligament rehabilitation: A multi-site wearable ultrasound pilot study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198316/",
+      "motif": "knee",
+      "motifNamedIn": "claim",
+      "motifDrafted": "knee",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "knee",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Rethinking Low Back Pain Management: Perspectives from Danish General Practice - A Future Workshop Study",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370510v1",
+      "motif": "spine",
+      "motifNamedIn": "claim",
+      "motifDrafted": "spine",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "spine",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}

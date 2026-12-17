@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-17T21:32:58.275Z",
+ "windowHours": 26,
+ "windowStart": "2026-12-16T21:33:24.189Z",
+ "windowEnd": "2026-12-17T21:32:37.416Z",
+ "lead": {
+  "titleZh": "儿科高强度干预框架发布，3条临床进展速递",
+  "titleEn": "Pediatric Intensive Physical Therapy Framework Released with 3 Clinical Updates",
+  "paragraphZh": "今日共收录 3 条临床进展，覆盖骨科、运动与儿童康复领域。其中最高分为 81 分，重点关注儿科物理治疗中高强度干预的循证重新定义与实践框架。其余两项观察研究分别涉及前交叉韧带康复的肌肉功能适应及丹麦全科医学的腰痛管理视角。",
+  "paragraphEn": "Today's briefing covers 3 clinical updates across orthopedic, sports, and pediatric rehabilitation. The highest score of 81 highlights an evidence-informed redefinition and framework for intensive interventions in pediatric physical therapy. Two observational studies also address muscle function adaptations during ACL rehabilitation and general practice perspectives on low back pain."
+ },
+ "stats": {
+  "events": 3,
+  "specialties": 3,
+  "multiSource": 0,
+  "sources": 2,
+  "topScore": 81
+ },
+ "sections": [
+  {
+   "category": "orthopedic",
+   "label": "骨科与肌骨",
+   "items": [
+    {
+     "id": "news-1797543149926-21",
+     "title": "Rethinking Low Back Pain Management: Perspectives from Danish General Practice - A Future Workshop Study",
+     "summary": "A qualitative Future Workshop study of 40 healthcare professionals in Danish general practice found that improving low back pain management relies primarily on organizational restructuring, coordinated care pathways, and broader societal involvement rather than expanded medical treatments.",
+     "category": "orthopedic",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370510v1",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "firstSeen": "2026-12-17T21:32:29.926Z",
+     "curatedScore": 72,
+     "curatedReason": "这项丹麦全科医学的质性研究表明，改善腰痛管理需要组织架构重塑和跨学科协作，而非盲目增加医疗干预。在临床管理中，应更多聚焦于患者教育与跨部门协同路径。",
+     "titleZh": "重新思考腰痛管理：来自丹麦全科医学的视角与未来研讨会研究",
+     "summaryZh": "一项针对 40 名丹麦全科医疗专业人员的质性研究发现，改善腰痛管理主要依赖于组织重塑、协调的护理路径和更广泛的社会参与，而非扩大医疗干预。",
+     "curatedReasonEn": "This qualitative study from Danish general practice indicates that improving low back pain management requires organizational restructuring and interdisciplinary collaboration rather than expanded medical interventions. Focus your practice planning on patient education and coordinated care pathways.",
+     "limitation": "基于丹麦全科医疗体系的质性访谈，其组织架构变革建议向其他医疗体系外推时存在局限性。",
+     "limitationEn": "Based on qualitative interviews within the Danish general practice system, organizational recommendations have limited direct generalizability to other healthcare systems.",
+     "tags": [
+      "research",
+      "spine"
+     ],
+     "studyDesign": "观察研究"
+    }
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "运动康复",
+   "items": [
+    {
+     "id": "news-1797496734126-5",
+     "title": "Adaptations in muscle function during Anterior Crucial Ligament rehabilitation: A multi-site wearable ultrasound pilot study.",
+     "summary": "A multi-site wearable ultrasound pilot study evaluating 1 ACL-injured participant and 4 healthy controls demonstrated that distributed ultrasound tracking detected longitudinal restoration of vastus lateralis contractile displacement symmetry (increasing alongside SMFA scores, beta=8.8, p<0.001) during rehabilitation.",
+     "category": "sports",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43198316/",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "firstSeen": "2026-12-17T08:38:54.126Z",
+     "curatedScore": 75,
+     "curatedReason": "仅凭1名ACL损伤患者的试点数据，根本撑不起可穿戴超声在临床常规监测中的落地。这项技术目前只能提示股外侧肌收缩不对称的动态变化，别过早拿它替代体格检查。",
+     "titleZh": "前交叉韧带康复期间肌肉功能的适应性变化：多位点可穿戴超声试验研究",
+     "summaryZh": "一项多位点可穿戴超声试验评估了1名ACL损伤患者和4名健康对照，结果表明分布式超声追踪能够检测到康复过程中股外侧肌收缩位移对称性的纵向恢复（并伴随SMFA评分增加，beta=8.8，p<0.001）。",
+     "curatedReasonEn": "Pilot data from a single ACL-injured participant cannot justify routine clinical deployment of wearable ultrasound. Treat this merely as a hint regarding vastus lateralis displacement symmetry rather than a replacement for hands-on assessment.",
+     "limitation": "属于单病例重复测量试点研究（仅1例ACL损伤与4名健康对照），样本量极小。",
+     "limitationEn": "Pilot study with a single ACL-injured participant and four controls, limiting statistical power and broad clinical extrapolation.",
+     "tags": [
+      "research",
+      "knee",
+      "sports"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Clinical biomechanics (Bristol, Avon)",
+     "tech": true
+    }
+   ]
+  },
+  {
+   "category": "pediatric",
+   "label": "儿童康复",
+   "items": [
+    {
+     "id": "news-1797470917963-4",
+     "title": "What Makes Physical Therapy Intensive? An Evidence-Informed Redefinition and Framework for Pediatric Physical Therapy Practice.",
+     "summary": "A clinical perspective proposes redefining intensive pediatric physical therapy from time-based parameters to a 4-component framework emphasizing active participation, tailored approaches, intentional intervention selection, and appropriate dose.",
+     "category": "pediatric",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43197882/",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "firstSeen": "2026-12-17T01:28:37.963Z",
+     "curatedScore": 81,
+     "curatedReason": "儿童高强度物理治疗不应只看频次和时长。应当以主动参与、任务相关性和生理挑战为核心重构干预框架。",
+     "titleZh": "儿科物理治疗中的高强度干预：循证重新定义与临床实践框架",
+     "summaryZh": "一份临床视角文献提出将高强度儿科物理治疗从基于时间的参数重新定义为强调主动参与、个性化方法、有意识干预选择和合适剂量的四要素框架。",
+     "curatedReasonEn": "Intensive pediatric therapy requires shifting from time-based parameters to a framework centered on active participation, task relevance, and physiologic challenge.",
+     "limitation": "属于实践框架与观点综述，缺乏直接的干预对照试验数据支持。",
+     "limitationEn": "Grounded in perspective and literature synthesis rather than direct empirical trial data.",
+     "tags": [
+      "guideline",
+      "pediatric"
+     ],
+     "journal": "Physical therapy"
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}
