@@ -2856,6 +2856,61 @@
         "pediatric"
       ],
       "journal": "Physical therapy"
+    },
+    {
+      "id": "news-1797496734126-5",
+      "title": "Adaptations in muscle function during Anterior Crucial Ligament rehabilitation: A multi-site wearable ultrasound pilot study.",
+      "summary": "A multi-site wearable ultrasound pilot study evaluating 1 ACL-injured participant and 4 healthy controls demonstrated that distributed ultrasound tracking detected longitudinal restoration of vastus lateralis contractile displacement symmetry (increasing alongside SMFA scores, beta=8.8, p<0.001) during rehabilitation.",
+      "category": "sports",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43198316/",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeen": "2026-12-17T08:38:54.126Z",
+      "curatedScore": 75,
+      "curatedReason": "仅凭1名ACL损伤患者的试点数据，根本撑不起可穿戴超声在临床常规监测中的落地。这项技术目前只能提示股外侧肌收缩不对称的动态变化，别过早拿它替代体格检查。",
+      "titleZh": "前交叉韧带康复期间肌肉功能的适应性变化：多位点可穿戴超声试验研究",
+      "summaryZh": "一项多位点可穿戴超声试验评估了1名ACL损伤患者和4名健康对照，结果表明分布式超声追踪能够检测到康复过程中股外侧肌收缩位移对称性的纵向恢复（并伴随SMFA评分增加，beta=8.8，p<0.001）。",
+      "curatedReasonEn": "Pilot data from a single ACL-injured participant cannot justify routine clinical deployment of wearable ultrasound. Treat this merely as a hint regarding vastus lateralis displacement symmetry rather than a replacement for hands-on assessment.",
+      "limitation": "属于单病例重复测量试点研究（仅1例ACL损伤与4名健康对照），样本量极小。",
+      "limitationEn": "Pilot study with a single ACL-injured participant and four controls, limiting statistical power and broad clinical extrapolation.",
+      "tags": [
+        "research",
+        "knee",
+        "sports"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Clinical biomechanics (Bristol, Avon)",
+      "tech": true
+    },
+    {
+      "id": "news-1797496734125-3",
+      "title": "Timing and Content of Rehabilitation in Critically Ill Patients with Acute Disorders of Consciousness: A Retrospective Cohort Study.",
+      "summary": "A retrospective cohort study of 119 critically ill patients with acute disorders of consciousness found a median time to first PT/OT of 11 days, with 77% of early sessions being passive, and noted no documented contraindications to earlier therapy in two-thirds of patients with delayed initiation.",
+      "category": "neurological",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43198760/",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeen": "2026-12-16T19:04:13.888Z",
+      "curatedScore": 70,
+      "curatedReason": "ICU里七成以上早期治疗还是被动模式，且三分之二的延迟康复缺乏真实禁忌证。面对这类重症意识障碍患者，别再无故拖延主动干预的启动时机了。",
+      "titleZh": "危重意识障碍患者康复时机与内容的队列研究",
+      "summaryZh": "一项针对119名急性意识障碍危重患者的回顾性队列研究显示，首次PT/OT的中位时间为11天，早期治疗中有77%为被动治疗，且在延迟启动治疗的患者中有三分之二未记录到禁忌证。",
+      "curatedReasonEn": "The majority of early sessions in critical care remain passive, yet two-thirds of delayed cases lack documented contraindications. Stop stalling active interventions in severe disorders of consciousness when clinical status permits.",
+      "limitation": "单中心回顾性队列研究，且未评估标准化早期康复的具体临床疗效。",
+      "limitationEn": "Single-center retrospective cohort design without direct evaluation of clinical efficacy for standardized early rehabilitation.",
+      "tags": [
+        "research",
+        "brain-injury"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Archives of physical medicine and rehabilitation",
+      "related": [
+        {
+          "source": "Archives of PM&R",
+          "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01029-4/fulltext?rss=yes",
+          "title": "Timing and Content of Rehabilitation in Critically Ill Patients with Acute Disorders of Consciousness: A Retrospective Cohort Study"
+        }
+      ]
     }
   ]
 }
