@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17T08:39:11.289Z",
+    "lastUpdated": "2026-12-17T16:43:01.719Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -113,9 +113,9 @@
           "titleZh": "持续性髂胫束综合征跑者步宽步态再训练：前瞻性病例报告"
         }
       ],
-      "heat": 6.24,
-      "themeZh": "前交叉韧带损伤与下肢肌肉功能康复",
-      "themeEn": "ACL Injury and Lower Limb Muscle Rehabilitation"
+      "heat": 5.55,
+      "themeZh": "前交叉韧带损伤与下肢肌肉康复评估",
+      "themeEn": "ACL injury and lower limb muscle rehabilitation"
     },
     {
       "id": "news-1796851945896-27",
@@ -185,9 +185,9 @@
           "titleZh": "物理治疗标准儿科结局测量第三部分：学习与执业期望"
         }
       ],
-      "heat": 4.99,
+      "heat": 4.44,
       "themeZh": "儿童运动发育障碍与步态评估",
-      "themeEn": "Pediatric Motor Development and Gait Assessment"
+      "themeEn": "Pediatric motor coordination and gait assessment"
     },
     {
       "id": "news-1796755652943-3",
@@ -267,9 +267,9 @@
           "titleZh": "卒中后主观步行困难与客观评估的不一致性：情绪因素的影响"
         }
       ],
-      "heat": 4.37,
-      "themeZh": "卒中后吞咽与上肢运动功能康复",
-      "themeEn": "Stroke Recovery for Swallowing and Upper Limb Function"
+      "heat": 3.89,
+      "themeZh": "卒中后吞咽与上肢神经康复疗效",
+      "themeEn": "Post-stroke swallowing and upper limb neurorehabilitation"
     },
     {
       "id": "news-1797258821399-0",
@@ -326,9 +326,9 @@
           "titleZh": "壶铃训练在肌肉骨骼康复中的临床疗效、患者报告指标及表现参数：一项系统综述"
         }
       ],
-      "heat": 3.74,
-      "themeZh": "脊柱与腰背痛的物理治疗干预",
-      "themeEn": "Physical Therapy for Spine and Low Back Pain"
+      "heat": 3.33,
+      "themeZh": "脊柱与腰背痛的物理康复干预",
+      "themeEn": "Physical rehabilitation for spinal and low back pain"
     },
     {
       "id": "news-1796765571689-15",
@@ -383,12 +383,35 @@
           "titleZh": "康复中的康复：急性创伤性脊髓损伤中的物质使用障碍——患病率、准备度和治疗兴趣"
         }
       ],
-      "heat": 3.12,
-      "themeZh": "脑损伤与脊髓损伤后的综合康复",
-      "themeEn": "Comprehensive Rehabilitation After Brain and Spinal Cord Injury"
+      "heat": 2.78,
+      "themeZh": "脑损伤与脊髓损伤综合康复干预",
+      "themeEn": "Comprehensive rehabilitation for brain and spinal cord injuries"
     }
   ],
   "items": [
+    {
+      "id": "news-1796706684487-2",
+      "title": "Falls Risk Associated With Referral Diagnosis for Older Adults Receiving Outpatient Physical Therapy Services.",
+      "summary": "A retrospective study of older adult outpatient physical therapy episodes across 6 states identified that 45% presented with increased falls risk, with neurological diagnoses and lower extremity issues showing the highest risk scores.",
+      "category": "geriatric",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43147286/",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "firstSeen": "2026-12-08T05:11:24.487Z",
+      "curatedScore": 72,
+      "curatedReason": "老年患者门诊物理治疗中，近一半存在跌落风险，其中神经系统疾病及下肢问题患者的风险最高。接诊 75 岁以上或神经系统疾病患者时，务必将跌落筛查作为常规并落实相应干预。",
+      "titleZh": "老年门诊物理治疗患者转诊诊断与跌落风险的相关性研究",
+      "summaryZh": "一项跨 6 个州的老年门诊物理治疗回顾性研究发现，45% 的患者存在较高的跌落风险，其中神经系统疾病和下肢问题患者的风险评分最高。",
+      "curatedReasonEn": "Nearly half of older adults referred for outpatient physical therapy present with a high falls risk, particularly those with neurological conditions and lower extremity issues. Prioritize routine falls screening and targeted interventions for patients aged 75 and older or those with neurological diagnoses.",
+      "limitation": "回顾性描述性设计，未能直接评估干预措施对实际跌倒率的前瞻性影响。",
+      "limitationEn": "Retrospective descriptive design without prospective evaluation of intervention impact on actual fall rates.",
+      "tags": [
+        "research",
+        "geriatric"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Journal of geriatric physical therapy (2001)"
+    },
     {
       "id": "news-1796679137857-0",
       "title": "Hamstring stretching as an adjunct to physiotherapy in athletes with chronic non-specific low back pain: a randomized controlled trial.",
@@ -2139,29 +2162,6 @@
       ],
       "studyDesign": "观察研究",
       "journal": "Disability and rehabilitation"
-    },
-    {
-      "id": "news-1796706684485-0",
-      "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties.",
-      "summary": "A systematic review and meta-analysis of 10 randomized controlled trials found statistically significant pooled effects favoring motor control exercises for transversus abdominis activation capacity (MD = 3.41 mmHg) and trunk flexor endurance (MD = 8.83 s), though evidence certainty was very low across all outcomes.",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43106617/",
-      "publishedAt": "2026-11-29T00:00:00.000Z",
-      "firstSeen": "2026-12-08T05:11:24.485Z",
-      "curatedScore": 75,
-      "curatedReason": "尽管核心肌肉控制练习在腹横肌激活和躯干屈肌耐力上显示出统计学显著差异，但由于证据质量极低且敏感性分析不稳健，目前无法宣称其优于常规力量训练。在缺乏高确定性证据前，不要盲目放弃通用力量训练。",
-      "titleZh": "核心肌肉控制练习与一般力量训练治疗非特异性慢性腰痛的系统评价与Meta分析",
-      "summaryZh": "一项纳入10项随机对照试验的系统评价与Meta分析发现，核心肌肉控制练习在腹横肌激活能力和躯干屈肌耐力方面优于一般力量训练，但所有结局的证据质量均为极低。",
-      "curatedReasonEn": "Although motor control exercises showed statistically significant effects on transversus abdominis activation and trunk flexor endurance, the very low certainty of evidence prevents claiming superiority over general strength training. Do not abandon general strength training in favor of motor control exercises until higher-quality evidence emerges.",
-      "limitation": "所有结局指标的证据质量均被评为极低，且多数结局仅基于单项研究报告。",
-      "limitationEn": "The certainty of evidence was rated as very low across all outcomes, with most outcomes assessed in single reports.",
-      "tags": [
-        "research",
-        "spine"
-      ],
-      "studyDesign": "系统综述",
-      "journal": "BMC musculoskeletal disorders"
     }
   ]
 }
