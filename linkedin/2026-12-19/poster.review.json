@@ -1,0 +1,86 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-18T21:32:11.926Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Cerebellar Vermis Intermittent Theta-Burst Stimulation for Post-Stroke Balance Dysfunction: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209058/",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 2,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Characteristics and health service use of adolescents with low back pain: Retrospective analysis of a national dataset.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207368/",
+      "motif": "child",
+      "motifNamedIn": "claim",
+      "motifDrafted": "child",
+      "motifTries": [
+        {
+          "attempt": 2,
+          "motif": "child",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "A multicenter interpretable machine learning model for tracheostomy decannulation in patients with neurological disorders",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01053-1/fulltext?rss=yes",
+      "motif": "data",
+      "motifNamedIn": "claim",
+      "motifDrafted": "data",
+      "motifTries": [
+        {
+          "attempt": 2,
+          "motif": "data",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Assessment and management of perineal scars and their associated symptoms after vaginal birth: perspectives and clinical practices of pelvic and women's health physiotherapists.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209388/",
+      "motif": "manual",
+      "motifFallback": true,
+      "motifNamedIn": "claim",
+      "motifDrafted": "manual",
+      "motifTries": [
+        {
+          "attempt": 2,
+          "motif": "pelvis",
+          "named": "context",
+          "rejected": "off-headline"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Shared and Unique Predictors of Depressive Symptoms and Wellbeing Among Adults with Spinal Cord Injury",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01057-9/fulltext?rss=yes",
+      "motif": "wheelchair",
+      "motifNamedIn": "claim",
+      "motifDrafted": "wheelchair",
+      "motifTries": [
+        {
+          "attempt": 2,
+          "motif": "wheelchair",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}

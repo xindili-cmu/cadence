@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-19",
+  "lead": {
+    "categoryId": "neurological",
+    "claim": "Cerebellar stimulation boosts post-stroke balance training.",
+    "context": "This randomized controlled trial explored whether cerebellar vermis intermittent theta-burst stimulation combined with physical therapy improved balance in stroke patients.",
+    "journal": "NNR",
+    "motif": "brain",
+    "signal": 88,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209058/"
+  },
+  "supporting": [
+    {
+      "categoryId": "orthopedic",
+      "claim": "Adolescent back pain care shows rising opioid prescriptions.",
+      "context": "This retrospective analysis of a national dataset examined health service use and conservative care characteristics among US adolescents with low back pain.",
+      "journal": "PM&R",
+      "motif": "child",
+      "signal": 75,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207368/"
+    },
+    {
+      "categoryId": "neurological",
+      "claim": "Machine learning predicts tracheostomy decannulation in neurology.",
+      "context": "This multicenter study developed and validated an interpretable machine learning model to predict decannulation for patients with neurological disorders.",
+      "journal": "Archives of PM&R",
+      "motif": "data",
+      "tech": true,
+      "signal": 74,
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01053-1/fulltext?rss=yes"
+    },
+    {
+      "categoryId": "orthopedic",
+      "claim": "Physiotherapists use manual techniques for postpartum scars.",
+      "context": "This international survey of pelvic and women's health physiotherapists explored current clinical practices for assessing and managing perineal scars after vaginal birth.",
+      "journal": "Physiotherapy theory and practice",
+      "motif": "manual",
+      "signal": 72,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209388/"
+    },
+    {
+      "categoryId": "neurological",
+      "claim": "Depression and well-being have unique predictors in spinal cord injury.",
+      "context": "This study aimed to identify shared and unique predictors of depressive symptoms and psychological well-being among adults with spinal cord injury.",
+      "journal": "Archives of PM&R",
+      "motif": "wheelchair",
+      "signal": 70,
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01057-9/fulltext?rss=yes"
+    }
+  ]
+}
