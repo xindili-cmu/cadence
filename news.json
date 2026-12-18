@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-18T01:34:43.632Z",
+    "lastUpdated": "2026-12-18T08:29:37.317Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -82,9 +82,9 @@
           "titleZh": "物理治疗标准儿科结局测量第三部分：学习与执业期望"
         }
       ],
-      "heat": 3.91,
-      "themeZh": "儿童运动发育与肌肉骨骼康复评估",
-      "themeEn": "Pediatric Motor Development and Musculoskeletal Assessment"
+      "heat": 3.54,
+      "themeZh": "儿童发育评估与运动康复",
+      "themeEn": "Pediatric developmental assessment and motor rehabilitation"
     },
     {
       "id": "news-1797456769270-0",
@@ -159,9 +159,9 @@
           "titleZh": "膝骨关节炎患者运动诱发痛的脑皮层功能连接机制"
         }
       ],
-      "heat": 3.91,
-      "themeZh": "前交叉韧带损伤与运动康复评估",
-      "themeEn": "ACL Injury and Sports Rehabilitation Assessment"
+      "heat": 3.54,
+      "themeZh": "前交叉韧带损伤与运动康复",
+      "themeEn": "ACL injury and movement rehabilitation"
     },
     {
       "id": "news-1797258821399-0",
@@ -225,9 +225,9 @@
           "titleZh": "壶铃训练在肌肉骨骼康复中的临床疗效、患者报告指标及表现参数：一项系统综述"
         }
       ],
-      "heat": 3.42,
-      "themeZh": "腰背痛物理治疗与神经肌肉干预",
-      "themeEn": "Physical Therapy and Neuromuscular Intervention for Low Back Pain"
+      "heat": 3.1,
+      "themeZh": "腰背痛物理治疗与神经肌肉调控",
+      "themeEn": "Low back pain physical therapy and neuromuscular control"
     },
     {
       "id": "news-1796755652943-3",
@@ -307,66 +307,53 @@
           "titleZh": "卒中后主观步行困难与客观评估的不一致性：情绪因素的影响"
         }
       ],
-      "heat": 3.42,
-      "themeZh": "卒中后神经康复与运动功能恢复",
-      "themeEn": "Neurorehabilitation and Motor Recovery After Stroke"
+      "heat": 3.1,
+      "themeZh": "卒中后神经康复与脑功能调控",
+      "themeEn": "Post-stroke neurorehabilitation and brain modulation"
     },
     {
-      "id": "news-1796765571689-15",
-      "title": "Graded exposure therapy compared to enhanced usual care and prescribed aerobic exercise for adults with persisting symptoms after concussion: A randomized controlled trial",
-      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01028-2/fulltext?rss=yes",
-      "category": "sports",
+      "id": "news-1797024755746-21",
+      "title": "Frailty recovery after major abdominal surgery following perioperative multimodal rehabilitation: a secondary analysis of a randomized controlled trial",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s12877-026-08839-z",
+      "category": "geriatric",
       "publishedAt": "2026-12-16T00:00:00.000Z",
-      "sourceCount": 5,
+      "sourceCount": 4,
       "sources": [
+        "BMC Geriatrics",
         "Archives of Physical Medicine and Rehabilitation",
-        "medRxiv",
-        "Archives of physical medicine and rehabilitation",
-        "Disability and rehabilitation",
-        "American journal of physical medicine & rehabilitation"
+        "BMC Sports Science, Medicine and Rehabilitation",
+        "medRxiv"
       ],
-      "tag": "sports",
+      "tag": "geriatric",
       "kind": "theme",
       "members": [
         {
+          "source": "BMC Geriatrics",
+          "journal": "BMC Geriatrics",
+          "title": "Frailty recovery after major abdominal surgery following perioperative multimodal rehabilitation: a secondary analysis of a randomized controlled trial",
+          "titleZh": "围术期多模式康复对老年腹部大手术后衰弱逆转的影响：一项随机对照试验的二次分析"
+        },
+        {
           "source": "Archives of PM&R",
           "journal": "Archives of Physical Medicine and Rehabilitation",
-          "title": "Graded exposure therapy compared to enhanced usual care and prescribed aerobic exercise for adults with persisting symptoms after concussion: A randomized controlled trial",
-          "titleZh": "渐进暴露疗法与增强常规护理及有氧运动对脑震荡后持续症状成人的疗效比较：一项随机对照试验"
+          "title": "A Multimodal Perioperative Respiratory Rehabilitation Program for Patients Undergoing Lung Cancer Resection: A Randomized Controlled Trial",
+          "titleZh": "肺癌切除术患者的多模式围手术期呼吸康复计划的效果：一项随机对照试验"
+        },
+        {
+          "source": "BMC Sports Sci Med Rehabil",
+          "journal": "BMC Sports Science, Medicine and Rehabilitation",
+          "title": "Impact of adding virtual reality training to balance exercise training program on balance, postural stability, mobility and quality of life in obese patients: a prospective randomized controlled trial",
+          "titleZh": "虚拟现实训练联合平衡运动对肥胖患者平衡与移动能力的影响：随机对照试验"
         },
         {
           "source": "medRxiv",
-          "title": "Digital rhythm-based home intervention after acquired brain injury: A randomized controlled trial",
-          "titleZh": "获得性脑损伤后的数字节奏家庭干预：一项随机对照试验"
-        },
-        {
-          "source": "Archives of PM&R",
-          "journal": "Archives of Physical Medicine and Rehabilitation",
-          "title": "Long-term follow-up of cognitive, emotional and behavioral functioning and health-related quality of life after Prolonged Disorders of Consciousness: a prospective cohort study",
-          "titleZh": "意识障碍苏醒患者认知、情绪与生活质量的长期随访前瞻性队列研究"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Archives of physical medicine and rehabilitation",
-          "title": "Timing and Content of Rehabilitation in Critically Ill Patients with Acute Disorders of Consciousness: A Retrospective Cohort Study.",
-          "titleZh": "危重意识障碍患者康复时机与内容的队列研究"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Disability and rehabilitation",
-          "title": "\"We're social beings…we're not islands\": perspectives on factors affecting friendships after spinal cord injury and acquired brain injury.",
-          "titleZh": "“我们是社会人而非孤岛”：脊髓损伤与获得性脑损伤后影响友谊因素的质性研究"
-        },
-        {
-          "source": "PubMed",
-          "journal": "American journal of physical medicine & rehabilitation",
-          "title": "Rehab in Rehab: Addressing Substance use Disorder in Acute Traumatic Spinal Cord Injury-Prevalence, Readiness, and Interest in Treatment.",
-          "titleZh": "康复中的康复：急性创伤性脊髓损伤中的物质使用障碍——患病率、准备度和治疗兴趣"
+          "title": "Effects of a step-based physical activity program compared with usual care on functional capacity and heart-brain outcomes in individuals with heart failure with reduced ejection fraction: protocol for the STEP-IN multicenter randomized controlled trial",
+          "titleZh": "基于步数的目标导向物理活动项目对射血分数减低型心力衰竭患者功能容量及心脑结局影响的多中心随机对照试验方案"
         }
       ],
-      "heat": 2.44,
-      "themeZh": "脑损伤与脊髓损伤综合康复干预",
-      "themeEn": "Comprehensive Rehabilitation for Brain and Spinal Cord Injury"
+      "heat": 1.77,
+      "themeZh": "围手术期多模式康复与心肺功能训练",
+      "themeEn": "Perioperative multimodal rehabilitation and cardiopulmonary training"
     }
   ],
   "items": [
@@ -392,6 +379,31 @@
       ],
       "studyDesign": "述评",
       "journal": "Journal of physiotherapy"
+    },
+    {
+      "id": "news-1797582576011-19",
+      "title": "A multicenter interpretable machine learning model for tracheostomy decannulation in patients with neurological disorders",
+      "summary": "A multicenter study developed and validated an interpretable machine learning model to predict tracheostomy decannulation in patients with neurological disorders.",
+      "category": "neurological",
+      "source": "Archives of PM&R",
+      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01053-1/fulltext?rss=yes",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeen": "2026-12-18T08:29:36.011Z",
+      "curatedScore": 74,
+      "curatedReason": "该多中心研究开发并验证了针对神经系统疾病患者气管切开拔管的可解释机器学习模型。在临床决策中，该工具可作为神经康复预后评估的参考。",
+      "titleZh": "神经系统疾病患者气管切开拔管的多中心可解释机器学习模型",
+      "titleEn": "A multicenter interpretable machine learning model for tracheostomy decannulation in patients with neurological disorders",
+      "summaryZh": "开发并验证了一个多中心可解释机器学习模型，用于预测神经系统疾病患者的气管切开拔管结局。",
+      "curatedReasonEn": "This multicenter study develops and validates an interpretable machine learning model to predict tracheostomy decannulation in neurological populations, offering predictive support for clinical decision-making.",
+      "limitation": "基于回顾性多中心数据，模型在不同临床环境中的外部普适性仍需前瞻性验证。",
+      "limitationEn": "Derived from retrospective multicenter data, requiring prospective validation across diverse clinical settings.",
+      "tags": [
+        "research",
+        "brain-injury"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Archives of Physical Medicine and Rehabilitation",
+      "tech": true
     },
     {
       "id": "news-1797543149926-21",
@@ -2118,29 +2130,6 @@
       ],
       "studyDesign": "观察研究",
       "journal": "American journal of physical medicine & rehabilitation"
-    },
-    {
-      "id": "news-1796755652943-2",
-      "title": "\"We're social beings…we're not islands\": perspectives on factors affecting friendships after spinal cord injury and acquired brain injury.",
-      "summary": "Focus groups and semi-structured interviews with individuals with neurological injuries, family, friends, and clinicians identified complex personal and environmental factors influencing friendships across the rehabilitation continuum, emphasizing the need to integrate social networks into clinical care.",
-      "category": "neurological",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152198/",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "firstSeen": "2026-12-08T18:47:32.943Z",
-      "curatedScore": 72,
-      "curatedReason": "定性研究无法提供干预因果关系，别生搬硬套什么“社交网络临床路径”。它只是在提醒你：随口问一句患者的社交近况，往往比只盯着功能量表更能发现他们重返社会的隐痛。",
-      "titleZh": "“我们是社会人而非孤岛”：脊髓损伤与获得性脑损伤后影响友谊因素的质性研究",
-      "summaryZh": "通过对脊髓损伤、脑损伤患者及其亲友和临床医生的焦点小组访谈，本研究揭示了贯穿康复全过程影响友谊轨迹的复杂个人与环境因素，强调应将社交关系纳入康复对话。",
-      "curatedReasonEn": "Qualitative findings cannot establish causal intervention effects, so don't force rigid social-network clinical pathways. This simply reminds you that casually asking about a patient's social circle often reveals barriers to community reintegration that functional scales miss.",
-      "limitation": "属于定性研究，样本主要局限于特定地区（澳大利亚昆士兰），外推性受限。",
-      "limitationEn": "As a qualitative study with participants recruited specifically from Queensland, Australia, generalizability to other healthcare settings is limited.",
-      "tags": [
-        "research",
-        "spinal-cord"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "Disability and rehabilitation"
     }
   ]
 }
