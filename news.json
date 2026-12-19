@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-18T21:31:59.150Z",
+    "lastUpdated": "2026-12-19T01:25:44.891Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -20,16 +20,14 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43209058/",
       "category": "neurological",
       "publishedAt": "2026-12-18T00:00:00.000Z",
-      "sourceCount": 8,
+      "sourceCount": 6,
       "sources": [
         "Neurorehabilitation and neural repair",
         "American journal of physical medicine & rehabilitation",
         "NeuroRehabilitation",
         "Archives of physical medicine and rehabilitation",
         "BMC Sports Science, Medicine and Rehabilitation",
-        "Bulletin of Faculty of Physical Therapy",
-        "Archives of Physical Medicine and Rehabilitation",
-        "medRxiv"
+        "Bulletin of Faculty of Physical Therapy"
       ],
       "tag": "stroke",
       "kind": "theme",
@@ -81,22 +79,63 @@
           "journal": "Bulletin of Faculty of Physical Therapy",
           "title": "Efficacy of the CoDuSe program on functional balance and walking perception in multiple sclerosis: a systematic review and meta-analysis",
           "titleZh": "CoDuSe项目对多发性硬化患者功能平衡和步行感知疗效的系统综述与荟萃分析"
-        },
-        {
-          "source": "Archives of PM&R",
-          "journal": "Archives of Physical Medicine and Rehabilitation",
-          "title": "Graded exposure therapy compared to enhanced usual care and prescribed aerobic exercise for adults with persisting symptoms after concussion: A randomized controlled trial",
-          "titleZh": "渐进暴露疗法与增强常规护理及有氧运动对脑震荡后持续症状成人的疗效比较：一项随机对照试验"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Digital rhythm-based home intervention after acquired brain injury: A randomized controlled trial",
-          "titleZh": "获得性脑损伤后的数字节奏家庭干预：一项随机对照试验"
         }
       ],
-      "heat": 5.86,
+      "heat": 4.16,
       "themeZh": "卒中后神经调控与运动功能康复",
       "themeEn": "Neuromodulation and Motor Recovery After Stroke"
+    },
+    {
+      "id": "news-1796851329236-3",
+      "title": "Effects of exercise-based interventions on fall-related risk factors in older adults with knee osteoarthritis: A systematic review and meta-analysis.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43153902/",
+      "category": "geriatric",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "sourceCount": 5,
+      "sources": [
+        "Physiotherapy",
+        "Journal of NeuroEngineering and Rehabilitation",
+        "BMC Geriatrics",
+        "Journal of geriatric physical therapy (2001)",
+        "Disability and rehabilitation"
+      ],
+      "tag": "geriatric",
+      "kind": "theme",
+      "members": [
+        {
+          "source": "PubMed",
+          "journal": "Physiotherapy",
+          "title": "Effects of exercise-based interventions on fall-related risk factors in older adults with knee osteoarthritis: A systematic review and meta-analysis.",
+          "titleZh": "基于运动的干预对膝骨关节炎老年人跌倒相关危险因素影响的系统综述与荟萃分析"
+        },
+        {
+          "source": "J NeuroEng Rehabil",
+          "journal": "Journal of NeuroEngineering and Rehabilitation",
+          "title": "IMU-derived gait parameters during preferred-speed walking are associated with fall risk in older adults: a systematic review and meta-analysis",
+          "titleZh": "惯性传感器步态参数预测老年人跌倒风险：系统综述与Meta分析"
+        },
+        {
+          "source": "BMC Geriatrics",
+          "journal": "BMC Geriatrics",
+          "title": "The BE-EMPOWERed program: a before-and-after study on improving uptake and clinical outcomes of multifactorial falls prevention in community-dwelling older people",
+          "titleZh": "BE-EMPOWERed项目：改善社区老年人多因素跌倒预防依从性及临床结局的前后对照研究"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Journal of geriatric physical therapy (2001)",
+          "title": "Falls Risk Associated With Referral Diagnosis for Older Adults Receiving Outpatient Physical Therapy Services.",
+          "titleZh": "老年门诊物理治疗患者转诊诊断与跌落风险的相关性研究"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Disability and rehabilitation",
+          "title": "Research structure and emerging frontiers of the ICF generic qualifier and ICF-based measurement tools: a bibliometric analysis (2002-2025).",
+          "titleZh": "ICF通用限定符及测量工具的研究结构与新兴前沿：文献计量学分析（2002-2025）"
+        }
+      ],
+      "heat": 3.46,
+      "themeZh": "老年人群跌倒风险评估与运动干预",
+      "themeEn": "Fall Risk Assessment and Exercise Interventions in Older Adults"
     },
     {
       "id": "news-1796851945896-24",
@@ -145,9 +184,9 @@
           "titleZh": "阴道分娩后会阴瘢痕及其相关症状的评估与管理：盆底与女性健康物理治疗师的实践视角"
         }
       ],
-      "heat": 3.66,
-      "themeZh": "脊柱与骨关节术后康复及患者体验",
-      "themeEn": "Postoperative Rehabilitation and Patient Perspectives"
+      "heat": 3.46,
+      "themeZh": "脊柱与骨关节术后康复及患者管理",
+      "themeEn": "Postoperative Rehabilitation and Patient Management in Musculoskeletal Conditions"
     },
     {
       "id": "news-1797111119684-15",
@@ -214,81 +253,9 @@
           "titleZh": "从转诊率到统计可靠性：急性卒中和神经科护理中床位替代性康复的报告不一致性——评论 Trussell 等人的研究。"
         }
       ],
-      "heat": 3.66,
-      "themeZh": "意识障碍与脊髓损伤的综合康复结局",
-      "themeEn": "Rehabilitation Outcomes in Consciousness and Spinal Cord Disorders"
-    },
-    {
-      "id": "news-1796851945896-27",
-      "title": "Virtual reality-based and home-based binocular treatment versus patching for anisometropic amblyopia in children aged 4 to less than 8 years: a pilot, randomised clinical trial",
-      "sourceUrl": "https://bjo.bmj.com/content/early/2026/12/07/bjo-2026-330381",
-      "category": "pediatric",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "sourceCount": 8,
-      "sources": [
-        "British Journal of Sports Medicine",
-        "Gait & posture",
-        "Physical therapy",
-        "Archives of Physical Medicine and Rehabilitation",
-        "medRxiv",
-        "Musculoskeletal science & practice",
-        "Disability and rehabilitation",
-        "Pediatric physical therapy : the official publication of the Section on Pediatrics of the American Physical Therapy Association"
-      ],
-      "tag": "pediatric",
-      "kind": "theme",
-      "members": [
-        {
-          "source": "BJSM",
-          "journal": "British Journal of Sports Medicine",
-          "title": "Virtual reality-based and home-based binocular treatment versus patching for anisometropic amblyopia in children aged 4 to less than 8 years: a pilot, randomised clinical trial",
-          "titleZh": "基于虚拟现实的居家双眼疗法对比遮盖疗法治疗4至8岁屈光参差性弱视儿童的随机对照试验"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Gait & posture",
-          "title": "Does idiopathic toe walking severity extend beyond the ankle? Kinematics, kinetics and patient-reported outcomes in children.",
-          "titleZh": "特发性足尖步态的严重程度是否超出踝关节？儿童运动学、动力学及患者报告结局"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Physical therapy",
-          "title": "Motor Skills and Health-Related Physical Fitness of School-Aged Children at Risk for Developmental Coordination Disorder and Typically Developing Peers in Rural Indonesia.",
-          "titleZh": "印度尼西亚农村地区发育协调障碍高风险学龄儿童与典型发育同龄人的运动技能及健康相关体适能"
-        },
-        {
-          "source": "Archives of PM&R",
-          "journal": "Archives of Physical Medicine and Rehabilitation",
-          "title": "Reference values for lower extremity motor coordination in typically developing children: a cross-sectional study",
-          "titleZh": "正常发育儿童下肢运动协调性参考值：一项横断面研究"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Causal modeling quantifies drivers of gross motor function in a population-based cerebral palsy registry",
-          "titleZh": "因果建模量化欧洲脑瘫登记数据库中粗大运动功能的驱动因素"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Musculoskeletal science & practice",
-          "title": "Does Physical Therapy Residency training improve patient reported outcomes in risk-stratified patient populations?",
-          "titleZh": "物理治疗住院医师培训能改善风险分层患者的报告结局吗？"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Disability and rehabilitation",
-          "title": "Mixed-methods evaluation of a knowledge broker training program for pediatric physical therapy clinicians.",
-          "titleZh": "儿科物理治疗师知识经纪人培训项目的混合方法评估"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Pediatric physical therapy : the official publication of the Section on Pediatrics of the American Physical Therapy Association",
-          "title": "Standardized Pediatric Outcome Measures in Physical Therapy Part 3: Learning and Practice Expectations.",
-          "titleZh": "物理治疗标准儿科结局测量第三部分：学习与执业期望"
-        }
-      ],
-      "heat": 2.93,
-      "themeZh": "儿童运动发育障碍与步态特征评估",
-      "themeEn": "Pediatric Motor Development and Gait Assessment"
+      "heat": 3.46,
+      "themeZh": "严重脑损伤与脊髓损伤的综合康复",
+      "themeEn": "Comprehensive Rehabilitation for Severe Brain and Spinal Cord Injuries"
     },
     {
       "id": "news-1797456769270-0",
@@ -363,9 +330,9 @@
           "titleZh": "膝骨关节炎患者运动诱发痛的脑皮层功能连接机制"
         }
       ],
-      "heat": 2.93,
-      "themeZh": "前交叉韧带损伤后生物力学与康复评估",
-      "themeEn": "Biomechanical Assessment and Rehabilitation After ACL Injury"
+      "heat": 2.77,
+      "themeZh": "前交叉韧带损伤与运动损伤康复评估",
+      "themeEn": "Rehabilitation Assessment for Anterior Cruciate Ligament Injuries"
     }
   ],
   "items": [
@@ -391,6 +358,53 @@
       ],
       "studyDesign": "述评",
       "journal": "Journal of physiotherapy"
+    },
+    {
+      "id": "news-1796382362819-2",
+      "title": "Return to high-demand occupations after meniscal repair: A retrospective cohort study on efficacy, rehabilitation compliance, and occupational impact in tactical athletes.",
+      "summary": "A retrospective cohort of 48 tactical athletes showed a functional recovery gap after meniscal repair, with return to daily life taking 4.1 months versus 9.4 months for high-intensity training, and 64.6% subsequently changing duties.",
+      "category": "sports",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43133782/",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "firstSeen": "2026-12-04T11:06:02.819Z",
+      "curatedScore": 75,
+      "curatedReason": "这项针对战术运动员的队列研究揭示了半月板缝合术后存在明显的职业功能恢复鸿沟，执法人员转岗率高达64.6%。下次为高强度职业患者制定重返岗位计划时，别低估康复周期与职业特异性需求。",
+      "titleZh": "半月板缝合术后重返高强度职业：战术运动员疗效、依从性及职业影响的回顾性队列研究",
+      "summaryZh": "一项针对 48 名男性特勤人员关节镜下半月板修复术后的回顾性队列研究显示，恢复日常生活（4.1 个月）与高强度训练（9.4 个月）之间存在约 5.3 个月的功能恢复差距，其中 64.6% 的人调换了岗位，41.7% 获得了伤残等级评定。",
+      "curatedReasonEn": "This cohort study in tactical athletes reveals a substantial functional recovery gap following meniscal repair, with 64.6% of law enforcement officers requiring duty changes. Account for occupational specificity when planning return-to-duty timelines.",
+      "limitation": "回顾性队列设计样本量较小（48例男性），且局限于特定战术职业人群，外推至普通大众需谨慎。",
+      "limitationEn": "Retrospective design with a small sample of 48 male tactical athletes limits direct generalizability to the general population.",
+      "tags": [
+        "research",
+        "knee"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Physiotherapy theory and practice"
+    },
+    {
+      "id": "news-1797643543599-3",
+      "title": "Research structure and emerging frontiers of the ICF generic qualifier and ICF-based measurement tools: a bibliometric analysis (2002-2025).",
+      "summary": "A bibliometric analysis of 308 documents from 2002 to 2025 demonstrates the maturation of ICF generic qualifiers and measurement tools in rehabilitation research.",
+      "category": "geriatric",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43210920/",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeen": "2026-12-19T01:25:43.599Z",
+      "curatedScore": 72,
+      "curatedReason": "这篇文献计量学分析梳理了ICF通用限定符及相关测量工具近二十年的研究脉络与前沿，提示临床团队在选择评估工具时应优先考虑具有健全心理测量学验证的ICF量表。",
+      "titleZh": "ICF通用限定符及测量工具的研究结构与新兴前沿：文献计量学分析（2002-2025）",
+      "summaryZh": "对 2002 至 2025 年间 308 篇文献的计量学分析表明，ICF 通用限定词及测量工具研究已进入成熟的高产期，数字健康整合与心理社会因素成为新兴前沿。",
+      "curatedReasonEn": "This bibliometric analysis maps the intellectual structure of ICF generic qualifiers and tools, highlighting the need to prioritize psychometrically validated ICF instruments in clinical practice.",
+      "limitation": "基于文献计量学与关键词共现分析，未直接评估特定临床干预效果。",
+      "limitationEn": "Based on bibliometric and co-occurrence analysis without direct evaluation of clinical intervention efficacy.",
+      "tags": [
+        "research",
+        "geriatric"
+      ],
+      "studyDesign": "综述",
+      "journal": "Disability and rehabilitation",
+      "tech": true
     },
     {
       "id": "news-1797629517560-19",
@@ -1302,56 +1316,6 @@
       ],
       "studyDesign": "观察研究",
       "journal": "Disability and rehabilitation"
-    },
-    {
-      "id": "news-1796419950419-0",
-      "title": "Step-Width Gait Retraining for Persistent Iliotibial Band Syndrome in a Recreational Runner: A Prospective Case Report.",
-      "summary": "A case report found that retraining a recreational runner with ITBS to increase step width reduced peak hip adduction angle and improved pain and function over 8 weeks, with sustained benefits at 16-week follow-up.",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43134407/",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "firstSeen": "2026-12-04T21:32:30.419Z",
-      "curatedScore": 72,
-      "curatedReason": "面对顽固的 ITBS，直接把调整跑步步宽作为干预突破口，能有效减少髋内收并改善疼痛。别被个案设计束缚，临床上完全可以直接尝试这一步态改造。",
-      "titleZh": "持续性髂胫束综合征跑者步宽步态再训练：前瞻性病例报告",
-      "titleEn": "Step-Width Gait Retraining for Persistent Iliotibial Band Syndrome in a Recreational Runner: A Prospective Case Report.",
-      "summaryZh": "一项病例报告发现，通过为患有持续性髂胫束综合征（ITBS）的休闲跑者进行步宽再训练，可减少峰值髋内收角，并在 8 周内改善疼痛和功能，16 周随访时效果持续。",
-      "curatedReasonEn": "This case report suggests that increasing step width during running may be an effective intervention for persistent ITBS, leading to reduced hip adduction and improved pain and function. While promising for individual cases, its generalizability is limited by the case study design.",
-      "limitation": "本研究为单例报告，限制了结果的普适性。",
-      "limitationEn": "This is a single case report, limiting generalizability.",
-      "tags": [
-        "research",
-        "orthopedic",
-        "spine"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "International journal of sports physical therapy"
-    },
-    {
-      "id": "news-1796419950421-3",
-      "title": "Reference Values of the Closed Kinetic Chain Upper Extremity Stability Test (CKCUEST) for National-Level Handball Players.",
-      "summary": "A retrospective study established reference values for the CKCUEST in 156 French national-level handball players, finding significant differences based on sex, age category, and playing position.",
-      "category": "sports",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43134898/",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "firstSeen": "2026-12-04T21:32:30.421Z",
-      "curatedScore": 72,
-      "curatedReason": "不必再摸索手球运动员的 CKCUEST 正常值了，这 156 名国手的数据明确了分性别、年龄和场上位置的差异。你的重返赛场评估可以直接参考这套数据。",
-      "titleZh": "国家级手球运动员闭链上肢稳定性测试（CKCUEST）的参考值",
-      "titleEn": "Reference Values of the Closed Kinetic Chain Upper Extremity Stability Test (CKCUEST) for National-Level Handball Players.",
-      "summaryZh": "一项针对 156 名法国国家级手球运动员的回顾性研究，建立了闭链上肢稳定性测试（CKCUEST）的参考值，并发现其在性别、年龄组和比赛位置上存在显著差异。",
-      "curatedReasonEn": "Stop guessing normative values for the CKCUEST in handball players; these data from 156 national-level athletes clarify sex, age, and position-specific differences. Your return-to-sport assessments can directly use these benchmarks.",
-      "limitation": "本研究采用回顾性观察设计，且对象局限于法国国家级运动员。",
-      "limitationEn": "The study was a retrospective observational design and focused on French national-level players.",
-      "tags": [
-        "research",
-        "sports",
-        "shoulder"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "International journal of sports physical therapy"
     },
     {
       "id": "news-1797283954453-20",
