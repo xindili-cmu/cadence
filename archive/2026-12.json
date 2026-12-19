@@ -3137,6 +3137,51 @@
       "studyDesign": "综述",
       "journal": "Disability and rehabilitation",
       "tech": true
+    },
+    {
+      "id": "news-1797667579417-19",
+      "title": "Can we rely on perceived exertion to assess resistance training intensity in geriatric rehabili-tation? Test-retest reliability and construct validity of patient-rated perceived exertion",
+      "summary": "In 69 geriatric patients, patient-rated RPE showed poor test-retest reliability (ICC=0.23), whereas the 10RM test showed excellent reliability (ICC=0.93).",
+      "category": "geriatric",
+      "source": "medRxiv",
+      "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370748v1?rss=1",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeen": "2026-12-19T08:06:19.417Z",
+      "curatedScore": 82,
+      "curatedReason": "在老年康复中，主观 RPE 的重测信度（ICC=0.23）根本无法支撑精准的负荷监控，别再拿它当回事了。面对老年患者，老老实实采用信度极佳（ICC=0.93）的 10RM 测试来量化强度。",
+      "titleZh": "我们能否依靠主观用力感觉评估老年康复中的抗阻训练强度？",
+      "summaryZh": "在 69 名老年患者中，患者自评 RPE 的重测信度较差（ICC=0.23），而 10RM 测试表现出极佳信度（ICC=0.93），不支持将 RPE 作为独立的强度评估工具。",
+      "curatedReasonEn": "Patient-rated RPE is too unreliable (ICC=0.23) for geriatric load monitoring, so stop relying on it. Ditch subjective RPE in older adults and use the 10RM test instead, which demonstrated excellent reliability (ICC=0.93).",
+      "limitation": "纳入的 69 名老年患者来自特定康复机构，结果向更广泛虚弱人群外推时需谨慎。",
+      "limitationEn": "The 69 geriatric patients were drawn from specific rehab facilities, warranting caution when extrapolating to broader frail populations.",
+      "tags": [
+        "research",
+        "geriatric"
+      ],
+      "studyDesign": "观察研究"
+    },
+    {
+      "id": "news-1797667579417-2",
+      "title": "Phase-specific proximal-to-distal lower-limb reorganization during gait in benign paroxysmal positional vertigo.",
+      "summary": "Acute unilateral BPPV involves increased lower-limb ROM and rigid, phase-specific inter-joint coordination shifts correlating with dizziness severity and fall risk in 15 patients and 15 healthy controls.",
+      "category": "neurological",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43211295/",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeen": "2026-12-19T08:06:19.417Z",
+      "curatedScore": 78,
+      "curatedReason": "这项研究发现急性单侧良性阵发性眩晕患者在步态中表现出多关节活动度增大及特定的下肢运动协调模式，且与头晕严重程度和跌倒风险相关。在对眩晕患者进行步态和平衡康复时，直接针对这些下肢运动学异常进行靶向干预。",
+      "titleZh": "急性良性阵发性眩晕患者步态中的时相特异性下肢近端至远端重组",
+      "summaryZh": "急性单侧良性阵发性眩晕患者表现出下肢活动度增大及刚性的时相特异性关节协调改变，这些改变与眩晕严重程度及跌倒风险相关。",
+      "curatedReasonEn": "Acute unilateral BPPV patients exhibit increased lower-limb ROM and specific inter-joint coordination shifts during gait that correlate with dizziness severity and fall risk. Directly target these kinematic abnormalities when designing gait and balance rehabilitation for dizzy patients.",
+      "limitation": "样本量较小（15例患者和15名健康对照），且为单中心横断面步态分析。",
+      "limitationEn": "Small sample size (15 patients and 15 healthy controls) in a single-center cross-sectional gait analysis.",
+      "tags": [
+        "research",
+        "vestibular"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Gait & posture"
     }
   ]
 }
