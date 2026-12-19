@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-19T21:31:55.602Z",
+ "windowHours": 50,
+ "windowStart": "2026-12-18T21:32:04.789Z",
+ "windowEnd": "2026-12-19T21:31:54.657Z",
+ "lead": {
+  "titleZh": "老年康复抗阻训练强度评估与神经康复循证进展",
+  "titleEn": "Resistance training intensity assessment in geriatric rehab and neurorehabilitation evidence",
+  "paragraphZh": "今日共更新4条文献，覆盖2个专科方向。其中最高分82分的观察研究探讨了老年康复中主观用力感觉评估抗阻训练强度的效度，神经康复领域则包含了关于卒中后跌倒恐惧平衡训练的系统综述，建议优先关注。",
+  "paragraphEn": "Today's update includes 4 items across 2 specialties. The highest-scoring item is an observational study with a score of 82 evaluating perceived exertion for resistance training intensity in geriatric rehabilitation, alongside a systematic review on balance training for fear of falling after stroke."
+ },
+ "stats": {
+  "events": 4,
+  "specialties": 2,
+  "multiSource": 0,
+  "sources": 2,
+  "topScore": 82
+ },
+ "sections": [
+  {
+   "category": "neurological",
+   "label": "神经康复",
+   "items": [
+    {
+     "id": "news-1797667579417-2",
+     "title": "Phase-specific proximal-to-distal lower-limb reorganization during gait in benign paroxysmal positional vertigo.",
+     "summary": "Acute unilateral BPPV involves increased lower-limb ROM and rigid, phase-specific inter-joint coordination shifts correlating with dizziness severity and fall risk in 15 patients and 15 healthy controls.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43211295/",
+     "publishedAt": "2026-12-18T00:00:00.000Z",
+     "firstSeen": "2026-12-19T08:06:19.417Z",
+     "curatedScore": 78,
+     "curatedReason": "这项研究发现急性单侧良性阵发性眩晕患者在步态中表现出多关节活动度增大及特定的下肢运动协调模式，且与头晕严重程度和跌倒风险相关。在对眩晕患者进行步态和平衡康复时，直接针对这些下肢运动学异常进行靶向干预。",
+     "titleZh": "急性良性阵发性眩晕患者步态中的时相特异性下肢近端至远端重组",
+     "summaryZh": "急性单侧良性阵发性眩晕患者表现出下肢活动度增大及刚性的时相特异性关节协调改变，这些改变与眩晕严重程度及跌倒风险相关。",
+     "curatedReasonEn": "Acute unilateral BPPV patients exhibit increased lower-limb ROM and specific inter-joint coordination shifts during gait that correlate with dizziness severity and fall risk. Directly target these kinematic abnormalities when designing gait and balance rehabilitation for dizzy patients.",
+     "limitation": "样本量较小（15例患者和15名健康对照），且为单中心横断面步态分析。",
+     "limitationEn": "Small sample size (15 patients and 15 healthy controls) in a single-center cross-sectional gait analysis.",
+     "tags": [
+      "research",
+      "vestibular"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Gait & posture"
+    },
+    {
+     "id": "news-1797690080235-2",
+     "title": "Balance training for fear of falling after stroke: a systematic review and meta-analysis.",
+     "summary": "A systematic review and meta-analysis of 13 randomized controlled trials involving 713 participants found no statistically significant difference between balance training and control interventions on fear of falling using the ABC scale (SMD = 0.638, p = .079) or FES-I (SMD = -0.382, p = .220), with very low-certainty evidence.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213045/",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "firstSeen": "2026-12-19T14:21:20.235Z",
+     "curatedScore": 75,
+     "curatedReason": "现有平衡训练对卒中后跌倒恐惧的缓解效果在统计学上尚不显著，且证据质量评级为极低。不要把平衡训练直接当作缓解跌倒恐惧的特效处方，未来的康复方案需更精准地将跌倒恐惧设为主要结局。",
+     "titleZh": "卒中后跌倒恐惧的平衡训练：系统综述与Meta分析",
+     "summaryZh": "一项纳入13项随机对照试验（共713名受试者）的系统综述与Meta分析发现，平衡训练在改善卒中患者跌倒恐惧方面与对照组相比无统计学显著差异（ABC量表p = .079；FES-I量表p = .220），且证据质量极低。",
+     "curatedReasonEn": "Balance training currently shows no statistically significant reduction in fear of falling after stroke based on very low-certainty evidence. Do not rely on standard balance programs to directly lower fear of falling without targeted psychological components.",
+     "limitation": "纳入的 13 项随机对照试验均未将跌倒恐惧设为主要结局，且整体存在较高的偏倚风险。",
+     "limitationEn": "None of the included trials designated fear of falling as a primary outcome, and overall risk of bias was high.",
+     "tags": [
+      "research",
+      "stroke"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "Physiotherapy theory and practice"
+    }
+   ]
+  },
+  {
+   "category": "geriatric",
+   "label": "老年康复",
+   "items": [
+    {
+     "id": "news-1797667579417-19",
+     "title": "Can we rely on perceived exertion to assess resistance training intensity in geriatric rehabili-tation? Test-retest reliability and construct validity of patient-rated perceived exertion",
+     "summary": "In 69 geriatric patients, patient-rated RPE showed poor test-retest reliability (ICC=0.23), whereas the 10RM test showed excellent reliability (ICC=0.93).",
+     "category": "geriatric",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370748v1?rss=1",
+     "publishedAt": "2026-12-18T00:00:00.000Z",
+     "firstSeen": "2026-12-19T08:06:19.417Z",
+     "curatedScore": 82,
+     "curatedReason": "在老年康复中，主观 RPE 的重测信度（ICC=0.23）根本无法支撑精准的负荷监控，别再拿它当回事了。面对老年患者，老老实实采用信度极佳（ICC=0.93）的 10RM 测试来量化强度。",
+     "titleZh": "我们能否依靠主观用力感觉评估老年康复中的抗阻训练强度？",
+     "summaryZh": "在 69 名老年患者中，患者自评 RPE 的重测信度较差（ICC=0.23），而 10RM 测试表现出极佳信度（ICC=0.93），不支持将 RPE 作为独立的强度评估工具。",
+     "curatedReasonEn": "Patient-rated RPE is too unreliable (ICC=0.23) for geriatric load monitoring, so stop relying on it. Ditch subjective RPE in older adults and use the 10RM test instead, which demonstrated excellent reliability (ICC=0.93).",
+     "limitation": "纳入的 69 名老年患者来自特定康复机构，结果向更广泛虚弱人群外推时需谨慎。",
+     "limitationEn": "The 69 geriatric patients were drawn from specific rehab facilities, warranting caution when extrapolating to broader frail populations.",
+     "tags": [
+      "research",
+      "geriatric"
+     ],
+     "studyDesign": "观察研究"
+    },
+    {
+     "id": "news-1797643543599-3",
+     "title": "Research structure and emerging frontiers of the ICF generic qualifier and ICF-based measurement tools: a bibliometric analysis (2002-2025).",
+     "summary": "A bibliometric analysis of 308 documents from 2002 to 2025 demonstrates the maturation of ICF generic qualifiers and measurement tools in rehabilitation research.",
+     "category": "geriatric",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43210920/",
+     "publishedAt": "2026-12-18T00:00:00.000Z",
+     "firstSeen": "2026-12-19T01:25:43.599Z",
+     "curatedScore": 72,
+     "curatedReason": "这篇文献计量学分析梳理了ICF通用限定符及相关测量工具近二十年的研究脉络与前沿，提示临床团队在选择评估工具时应优先考虑具有健全心理测量学验证的ICF量表。",
+     "titleZh": "ICF通用限定符及测量工具的研究结构与新兴前沿：文献计量学分析（2002-2025）",
+     "summaryZh": "对 2002 至 2025 年间 308 篇文献的计量学分析表明，ICF 通用限定词及测量工具研究已进入成熟的高产期，数字健康整合与心理社会因素成为新兴前沿。",
+     "curatedReasonEn": "This bibliometric analysis maps the intellectual structure of ICF generic qualifiers and tools, highlighting the need to prioritize psychometrically validated ICF instruments in clinical practice.",
+     "limitation": "基于文献计量学与关键词共现分析，未直接评估特定临床干预效果。",
+     "limitationEn": "Based on bibliometric and co-occurrence analysis without direct evaluation of clinical intervention efficacy.",
+     "tags": [
+      "research",
+      "geriatric"
+     ],
+     "studyDesign": "综述",
+     "journal": "Disability and rehabilitation",
+     "tech": true
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}

@@ -1,0 +1,69 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-19T21:31:57.234Z",
+  "provider": "gemini",
+  "attempts": 1,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Can we rely on perceived exertion to assess resistance training intensity in geriatric rehabili-tation? Test-retest reliability and construct validity of patient-rated perceived exertion",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370748v1?rss=1",
+      "motif": "cane",
+      "motifNamedIn": "claim",
+      "motifDrafted": "cane",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "cane",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Phase-specific proximal-to-distal lower-limb reorganization during gait in benign paroxysmal positional vertigo.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211295/",
+      "motif": "ear",
+      "motifNamedIn": "claim",
+      "motifDrafted": "ear",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "ear",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Balance training for fear of falling after stroke: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213045/",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Research structure and emerging frontiers of the ICF generic qualifier and ICF-based measurement tools: a bibliometric analysis (2002-2025).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210920/",
+      "motif": "scale",
+      "motifNamedIn": "claim",
+      "motifDrafted": "scale",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "scale",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}
