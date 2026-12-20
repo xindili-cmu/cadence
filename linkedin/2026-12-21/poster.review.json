@@ -1,0 +1,85 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-20T21:32:43.019Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Effects of dynamic neuromuscular stabilization on anticipatory postural adjustments, trunk control, and pulmonary function in patients with subacute stroke: A randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216300/",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Physical therapists' perspectives on mental health and psychosocial concerns in Parkinson's disease.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217658/",
+      "motif": "clinician",
+      "motifDrafted": "clinician",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "clinician"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Factors Associated With Preferred Involvement in Shared Decision Making for Patients With Musculoskeletal Pain Attending Physical Therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217681/",
+      "motif": "talk",
+      "motifNamedIn": "context",
+      "motifDrafted": "talk",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "talk",
+          "named": "context"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Therapeutic Ultrasound for Neurological Disorders: Mechanisms, Translational Evidence, and Emerging Clinical Applications.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216243/",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Excessive daytime sleepiness across rehabilitation populations: a proposed cross-diagnostic screening framework.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216107/",
+      "motif": "clinician",
+      "motifDrafted": "clinician",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "scale",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 2,
+          "motif": "clinician"
+        }
+      ]
+    }
+  ]
+}
