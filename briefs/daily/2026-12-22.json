@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-21T21:32:47.323Z",
+ "windowHours": 26,
+ "windowStart": "2026-12-20T21:32:33.217Z",
+ "windowEnd": "2026-12-21T21:32:43.933Z",
+ "lead": {
+  "titleZh": "高压氧对脑损伤认知障碍的系统综述",
+  "titleEn": "Systematic Review on Hyperbaric Oxygen for Cognitive Impairment in Acquired Brain Injury",
+  "paragraphZh": "今日监测7条文献，覆盖4个专科。最高分为85分，是一项关于高压氧治疗获得性脑损伤后认知障碍的系统综述。整体信号集中在神经康复与运动康复领域，多中心数据提示数据采集与临床决策路径仍需关注。",
+  "paragraphEn": "Today's scan covers 7 events across 4 specialties. The highest score of 85 goes to a systematic review on hyperbaric oxygen therapy for cognitive impairment following acquired brain injury. Signals are concentrated in neurorehabilitation and sports physical therapy."
+ },
+ "stats": {
+  "events": 7,
+  "specialties": 4,
+  "multiSource": 1,
+  "sources": 3,
+  "topScore": 85
+ },
+ "sections": [
+  {
+   "category": "orthopedic",
+   "label": "骨科与肌骨",
+   "items": [
+    {
+     "id": "news-1797888740969-0",
+     "title": "\"Mind the Gap\": Description and Evaluation of Dual-Design Data Collection in the AIM-Back Cluster-Randomized Pragmatic Trial.",
+     "summary": "A dual-design data collection method combining electronic health records and patient surveys (n = 1817 and n = 996 respectively) demonstrated that integrating patient-reported surveys reduced 3-month loss to follow-up from 50.6% to 15.8% and improved data completeness in a pragmatic physical therapy back pain trial.",
+     "category": "orthopedic",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43220491/",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "firstSeen": "2026-12-21T21:32:20.969Z",
+     "curatedScore": 82,
+     "curatedReason": "别再放任腰痛临床试验的随访流失率不管了。把患者自填调查直接内嵌进电子病历系统，能把 3 个月失访率降到 15.8%，这是保障真实世界数据不崩盘的硬道理。",
+     "titleZh": "\"警惕差距\"：AIM-Back集群随机务实试验中双重设计数据采集的描述与评估",
+     "summaryZh": "这项针对下腰痛物理治疗的务实试验对比了电子病历与患者调查的双重数据采集方法（n=1817与n=996）。结果表明，结合调查数据可将3个月随访流失率从50.6%降至15.8%，显著增强了真实世界干预研究的证据稳健性。",
+     "curatedReasonEn": "Stop letting follow-up attrition in back pain trials go unaddressed. Embedding patient surveys directly into electronic health records slashes 3-month loss to follow-up down to 15.8%, making it a non-negotiable standard for safeguarding real-world data integrity.",
+     "limitation": "试验随访流失率较高且依从性存在差异，提示务实性研究在真实世界数据完整性上仍面临挑战。",
+     "limitationEn": "High attrition rates in the electronic health record cohort highlight the ongoing challenge of missing data in pragmatic clinical trial designs.",
+     "tags": [
+      "research",
+      "spine"
+     ],
+     "studyDesign": "RCT",
+     "journal": "Physical therapy"
+    }
+   ]
+  },
+  {
+   "category": "neurological",
+   "label": "神经康复",
+   "items": [
+    {
+     "id": "news-1797810136752-19",
+     "title": "Hyperbaric oxygen therapy for cognitive impairment in patients with acquired brain injury: A systematic review and meta-analysis of randomized controlled trials.",
+     "summary": "This systematic review and meta-analysis of randomized controlled trials evaluates the efficacy of hyperbaric oxygen therapy for cognitive impairment in patients with acquired brain injury.",
+     "category": "neurological",
+     "source": "Archives of PM&R",
+     "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01058-0/fulltext?rss=yes",
+     "publishedAt": "2026-12-20T00:00:00.000Z",
+     "firstSeen": "2026-12-20T23:42:16.752Z",
+     "curatedScore": 85,
+     "curatedReason": "面对高压氧治疗获得性脑损伤认知障碍时显著的疗效异质性，切勿将其盲目作为常规认知康复的一线替代方案。在设计干预路径时，应当守住现有标准康复的底线。",
+     "titleZh": "高压氧治疗获得性脑损伤后认知障碍：随机对照试验的系统综述与Meta分析",
+     "summaryZh": "该系统综述与Meta分析评估了高压氧治疗获得性脑损伤后认知障碍的临床疗效。",
+     "curatedReasonEn": "Given the significant heterogeneity in treatment efficacy, do not blindly position hyperbaric oxygen therapy as a frontline replacement for standard cognitive rehabilitation. Maintain standard protocols as your clinical baseline.",
+     "limitation": "纳入的RCT之间存在临床与方法学异质性",
+     "limitationEn": "Subject to methodological and clinical heterogeneity across the included RCTs.",
+     "tags": [
+      "research",
+      "brain-injury",
+      "neurological"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "Archives of Physical Medicine and Rehabilitation"
+    },
+    {
+     "id": "news-1797888740970-3",
+     "title": "Beyond conventional mobility outcomes: what do non-linear measures reveal about gait and balance in multiple sclerosis? A scoping review.",
+     "summary": "A scoping review of 45 reports mapped Lyapunov- and entropy-based non-linear measures of gait and postural control in multiple sclerosis, finding that while they distinguish patients from healthy controls, limited measurement-property evidence and methodological heterogeneity preclude routine clinical adoption.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219916/",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "firstSeen": "2026-12-21T21:32:20.970Z",
+     "curatedScore": 75,
+     "curatedReason": "非线性步态与姿势控制指标在区分多发性硬化患者与健康人方面表现出潜力，但缺乏纵向信度与外部验证。现阶段不宜将其直接作为临床常规评估依据。",
+     "titleZh": "超越常规流动性结果：非线性指标揭示了多发性硬化症患者的步态和平衡有什么特点？范围综述",
+     "summaryZh": "这篇范围综述纳入45项研究，评估了多发性硬化患者的步态与姿势控制非线性指标。结果表明，Lyapunov和熵等指标虽能反映动力学特征并区分患者，但由于方法学异质性高且缺乏信效度证据，暂无法常规用于临床监测。",
+     "curatedReasonEn": "Non-linear gait and postural control measures show potential in distinguishing individuals with multiple sclerosis from healthy controls, but lack longitudinal reliability and external validation. Avoid adopting these metrics for routine clinical monitoring until standardized measurement properties are established.",
+     "limitation": "纳入研究多为小样本、实验室环境下的横断面设计，且多发性硬化患者多为轻中度残疾。",
+     "limitationEn": "Included studies were predominantly small, laboratory-based cross-sectional cohorts involving patients with mild-to-moderate disability.",
+     "tags": [
+      "research",
+      "ms"
+     ],
+     "studyDesign": "综述",
+     "journal": "Disability and rehabilitation"
+    },
+    {
+     "id": "news-1797832501970-2",
+     "title": "Length of Stay and Readiness for Transition to Community Living in Spinal Cord Injury and Disorder Rehabilitation: Clinician Perspectives Across Veterans Health Administration and Private Sector Settings.",
+     "summary": "A qualitative comparison of 17 rehabilitation clinicians across VHA and private sector settings showed that insurance authorization, bed capacity, and caregiver support infrastructure shape length of stay and transition readiness in spinal cord injury care.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217985/",
+     "publishedAt": "2026-12-20T00:00:00.000Z",
+     "firstSeen": "2026-12-20T23:42:16.752Z",
+     "curatedScore": 75,
+     "curatedReason": "别把脊髓损伤的出院时间完全归结为临床指标。这家定性研究提示，支付授权、床位周转和家庭照护能力才是真正左右住院时长的无形之手；在面对不同体制的患者时，你的资源评估必须前置。",
+     "titleZh": "脊髓损伤康复中的住院时长与社区过渡准备：VHA与私立医疗系统临床医师的视角",
+     "summaryZh": "对VHA与私立医疗系统17名康复医师的定性比较显示，保险授权、床位容量与照顾者支持基础设施共同塑造了脊髓损伤患者的住院时长与过渡准备。",
+     "curatedReasonEn": "Don't pin spinal cord injury discharge timelines solely on clinical metrics. This qualitative study highlights how insurance authorization, bed capacity, and family support infrastructure heavily dictate length of stay, forcing you to factor systemic bottlenecks into your transition planning.",
+     "limitation": "定性研究设计样本量较小（17名临床医师），基于访谈的主观感知可能存在选择偏倚。",
+     "limitationEn": "Small qualitative sample size (17 clinicians) with potential selection bias inherent to focus group interviews.",
+     "tags": [
+      "research",
+      "spinal-cord",
+      "practice",
+      "reimbursement"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Archives of physical medicine and rehabilitation",
+     "related": [
+      {
+       "source": "Archives of PM&R",
+       "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01055-5/fulltext?rss=yes",
+       "title": "Length of Stay and Readiness for Transition to Community Living in Spinal Cord Injury and Disorder Rehabilitation: Clinician Perspectives Across Veterans Health Administration and Private Sector Settings"
+      }
+     ]
+    },
+    {
+     "id": "news-1797888740970-23",
+     "title": "Interpretable Detection of Fronto-Central N1 Candidates: A Biomechanically Anchored EEG Band-Power Framework for Sway-Referenced Stance",
+     "summary": "An interpretable EEG band-power framework anchored to center-of-pressure velocity detected sway-referenced stance instability in 14 healthy controls (AUC = 0.770) and 14 stroke participants (AUC = 0.63), revealing distinct neural reliance on fronto-central gamma/theta in health versus alpha/delta power in stroke.",
+     "category": "neurological",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370814v1?rss=1",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "firstSeen": "2026-12-21T21:32:20.970Z",
+     "curatedScore": 74,
+     "curatedReason": "生物力学锚定的EEG频段功率框架在健康人群中展现出对步态不稳前额中央N1电位的有效检测能力，但在卒中患者中的表现相对保守。跨人群的神经机制差异提示临床脑电评估需考虑卒中后特异性。",
+     "titleZh": "前额中央N1候选成分的可解释性检测：基于生物力学锚定的摇晃参考姿势EEG频段功率框架",
+     "summaryZh": "本研究开发了一种基于压力中心动力学的EEG频段功率框架，用于检测姿势不稳引起的N1电位。在健康对照组（AUC=0.770）与卒中参与者（AUC=0.63）中均表现出一定效能，并揭示了两组间神经电生理机制的差异。",
+     "curatedReasonEn": "A biomechanically anchored EEG framework successfully detected fronto-central N1 potentials during sway-referenced stance in healthy adults (AUC = 0.770) but showed modest performance in stroke participants (AUC = 0.63). Accounting for disease-specific neural reorganization is necessary before applying automated balance-instability detection in neurological populations.",
+     "limitation": "卒中队列样本量较小（n=14），且研究基于特定晃动参考姿势范式，外部泛化能力尚待验证。",
+     "limitationEn": "The stroke cohort sample size was small (n = 14) and findings were derived from a single laboratory sway-referenced paradigm.",
+     "tags": [
+      "research",
+      "stroke"
+     ],
+     "studyDesign": "观察研究"
+    }
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "运动康复",
+   "items": [
+    {
+     "id": "news-1797868117141-2",
+     "title": "Return-to-play rate and time to return to play after anterior cruciate ligament reconstruction in professional football players: a systematic review and meta-analysis.",
+     "summary": "A systematic review and meta-analysis of 20 studies involving 1,992 professional football players showed a pooled return-to-sport rate of 92% (95% CI: 88%-94%) after ACL reconstruction, with a mean recovery time of 261.24 days (95% CI: 232.96-288.51).",
+     "category": "sports",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43218439/",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "firstSeen": "2026-12-21T15:48:37.141Z",
+     "curatedScore": 82,
+     "curatedReason": "职业足球运动员前交叉韧带重建后重返赛场比例高达92%，平均恢复周期为261.24天（约8.7个月）。正式比赛的复出时间显著长于单纯恢复训练，合并其他手术也会延长整体进程。为运动员制定复出计划时，需将比赛回归与合并手术的耗时差异纳入考量。",
+     "titleZh": "职业足球运动员前交叉韧带重建术后重返赛场率与恢复周期的系统评价与Meta分析",
+     "summaryZh": "一项纳入20项研究共1,992名职业足球运动员的系统评价与Meta分析显示，前交叉韧带重建术后综合重返运动率为92%（95% CI: 88%-94%），平均恢复时间为261.24天（95% CI: 232.96-288.51）。",
+     "curatedReasonEn": "Professional football players achieved a pooled return-to-sport rate of 92% after ACL reconstruction, with a mean recovery duration of 261.24 days. Return to official match play and concomitant procedures significantly extended timelines. Account for these specific delays when counseling athletes on realistic return-to-play milestones.",
+     "limitation": "纳入研究均为职业足球运动员，样本异质性较高（I²=82%-99%），外推至非职业人群需谨慎。",
+     "limitationEn": "High heterogeneity across included studies and restriction to professional football players limit direct generalizability to non-elite populations.",
+     "tags": [
+      "research",
+      "knee",
+      "sports"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "BMC musculoskeletal disorders"
+    }
+   ]
+  },
+  {
+   "category": "geriatric",
+   "label": "老年康复",
+   "items": [
+    {
+     "id": "news-1797888740970-4",
+     "title": "A Competency-Based Opportunity: Preparing Entry-Level Physical Therapists for an Aging Nation.",
+     "summary": "This manuscript examines the alignment between Competency-Based Education frameworks and revised entry-level geriatric physical therapy competencies, advocating for a shift toward observable performance standards in managing aging populations.",
+     "category": "geriatric",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43221248/",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "firstSeen": "2026-12-21T21:32:20.970Z",
+     "curatedScore": 76,
+     "curatedReason": "能力本位教育（CBE）的推行为老年物理治疗教育设定了新的实体标准。应将老年核心胜任力深度嵌入日常大纲，以应对人口老龄化带来的临床挑战。",
+     "titleZh": "基于能力的机遇：为老龄化国家培养入门级物理治疗师",
+     "summaryZh": "本文探讨了能力本位教育（CBE）框架与老年物理治疗入门核心胜任力的协同作用，倡导将教育重点从知识累积转向可观察的临床表现，以确保毕业生具备妥善照护老年群体的胜任力。",
+     "curatedReasonEn": "The integration of Competency-Based Education and revised geriatric competencies establishes a new benchmark for entry-level physical therapist training. Curricula should transition from knowledge accumulation to observable performance to meet the complex demands of an aging population.",
+     "tags": [
+      "policy",
+      "education"
+     ],
+     "journal": "Journal of geriatric physical therapy (2001)"
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}

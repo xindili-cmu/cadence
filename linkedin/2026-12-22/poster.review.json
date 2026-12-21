@@ -1,0 +1,121 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-21T21:33:31.218Z",
+  "provider": "gemini",
+  "attempts": 4,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Hyperbaric oxygen therapy for cognitive impairment in patients with acquired brain injury: A systematic review and meta-analysis of randomized controlled trials.",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01058-0/fulltext?rss=yes",
+      "motif": "lungs",
+      "motifFallback": true,
+      "motifNamedIn": "claim",
+      "motifDrafted": "lungs",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "context",
+          "rejected": "off-headline"
+        },
+        {
+          "attempt": 2,
+          "motif": "brain",
+          "named": "context",
+          "rejected": "off-headline"
+        },
+        {
+          "attempt": 4,
+          "motif": "brain",
+          "named": "context",
+          "rejected": "off-headline"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "\"Mind the Gap\": Description and Evaluation of Dual-Design Data Collection in the AIM-Back Cluster-Randomized Pragmatic Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43220491/",
+      "motif": "scale",
+      "motifNamedIn": "claim",
+      "motifDrafted": "scale",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "spine",
+          "named": "context",
+          "rejected": "off-headline"
+        },
+        {
+          "attempt": 2,
+          "motif": "scale",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Return-to-play rate and time to return to play after anterior cruciate ligament reconstruction in professional football players: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218439/",
+      "motif": "ball",
+      "motifNamedIn": "claim",
+      "motifDrafted": "ball",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "knee",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "ball",
+          "named": "context",
+          "rejected": "off-headline"
+        },
+        {
+          "attempt": 4,
+          "motif": "ball",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Beyond conventional mobility outcomes: what do non-linear measures reveal about gait and balance in multiple sclerosis? A scoping review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219916/",
+      "motif": "walker",
+      "motifNamedIn": "claim",
+      "motifDrafted": "walker",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "balance",
+          "named": "context",
+          "rejected": "off-headline"
+        },
+        {
+          "attempt": 2,
+          "motif": "walker",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Length of Stay and Readiness for Transition to Community Living in Spinal Cord Injury and Disorder Rehabilitation: Clinician Perspectives Across Veterans Health Administration and Private Sector Settings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217985/",
+      "motif": "wheelchair",
+      "motifNamedIn": "claim",
+      "motifDrafted": "wheelchair",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "wheelchair",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}
