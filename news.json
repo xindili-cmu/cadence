@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-22T06:51:56.072Z",
+    "lastUpdated": "2026-12-22T15:59:27.585Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -24,12 +24,12 @@
       "sources": [
         "Physiotherapy",
         "Musculoskeletal science & practice",
-        "Gait & posture",
         "medRxiv",
         "BMC musculoskeletal disorders",
-        "Journal of physiotherapy",
-        "Clinical biomechanics (Bristol, Avon)",
+        "Sports medicine (Auckland, N.Z.)",
         "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine",
+        "Clinical biomechanics (Bristol, Avon)",
+        "Journal of physiotherapy",
         "American journal of physical medicine & rehabilitation"
       ],
       "tag": "geriatric",
@@ -48,12 +48,6 @@
           "titleZh": "基线失眠症状对膝髋关节骨关节炎运动疗法后疼痛的影响：基于GLA:D®注册库的6138例患者队列研究"
         },
         {
-          "source": "PubMed",
-          "journal": "Gait & posture",
-          "title": "Physiotherapy-induced changes in lower-limb muscle synergies in medial knee osteoarthritis across different walking speeds.",
-          "titleZh": "不同步行速度下物理治疗对内侧膝骨关节炎下肢肌肉协同作用的影响"
-        },
-        {
           "source": "medRxiv",
           "title": "Dorsolateral prefrontal to premotor cortex connectivity predicts movement-evoked chronic musculoskeletal pain",
           "titleZh": "膝骨关节炎患者运动诱发痛的脑皮层功能连接机制"
@@ -66,15 +60,9 @@
         },
         {
           "source": "PubMed",
-          "journal": "Journal of physiotherapy",
-          "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
-          "titleZh": "监督下运动疗法联合教育改善前交叉韧带重建术后患者的膝关节结局"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Clinical biomechanics (Bristol, Avon)",
-          "title": "Adaptations in muscle function during Anterior Crucial Ligament rehabilitation: A multi-site wearable ultrasound pilot study.",
-          "titleZh": "前交叉韧带康复期间肌肉功能的适应性变化：多位点可穿戴超声试验研究"
+          "journal": "Sports medicine (Auckland, N.Z.)",
+          "title": "Movement Assessment to Inform Rehabilitation After Anterior Cruciate Ligament Injury: from Biomechanical Evidence to Clinical Practice.",
+          "titleZh": "前交叉韧带损伤后康复的动作评估：从生物力学证据到临床实践"
         },
         {
           "source": "PubMed",
@@ -84,14 +72,26 @@
         },
         {
           "source": "PubMed",
+          "journal": "Clinical biomechanics (Bristol, Avon)",
+          "title": "Adaptations in muscle function during Anterior Crucial Ligament rehabilitation: A multi-site wearable ultrasound pilot study.",
+          "titleZh": "前交叉韧带康复期间肌肉功能的适应性变化：多位点可穿戴超声试验研究"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Journal of physiotherapy",
+          "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
+          "titleZh": "监督下运动疗法联合教育改善前交叉韧带重建术后患者的膝关节结局"
+        },
+        {
+          "source": "PubMed",
           "journal": "American journal of physical medicine & rehabilitation",
           "title": "High-grade Obturator Externus Myotendinous Injury in an Active Soccer Player: A Case Report.",
           "titleZh": "一名活跃足球运动员的重度闭孔外肌肌腱损伤：病例报告"
         }
       ],
-      "heat": 5.76,
-      "themeZh": "骨关节炎与ACL术后运动康复研究",
-      "themeEn": "Exercise therapy for osteoarthritis and ACL"
+      "heat": 5.05,
+      "themeZh": "骨关节炎运动康复与十字韧带重建评估",
+      "themeEn": "Osteoarthritis exercise rehabilitation and ACL reconstruction assessment"
     },
     {
       "id": "news-1797087335519-1",
@@ -99,11 +99,12 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43172160/",
       "category": "neurological",
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "sources": [
         "Clinical biomechanics (Bristol, Avon)",
         "medRxiv",
         "Physiotherapy theory and practice",
+        "Gait & posture",
         "Disability and rehabilitation"
       ],
       "tag": "parkinson",
@@ -133,20 +134,100 @@
         },
         {
           "source": "PubMed",
+          "journal": "Gait & posture",
+          "title": "Phase-specific proximal-to-distal lower-limb reorganization during gait in benign paroxysmal positional vertigo.",
+          "titleZh": "急性良性阵发性眩晕患者步态中的时相特异性下肢近端至远端重组"
+        },
+        {
+          "source": "PubMed",
           "journal": "Disability and rehabilitation",
           "title": "Beyond conventional mobility outcomes: what do non-linear measures reveal about gait and balance in multiple sclerosis? A scoping review.",
           "titleZh": "超越常规流动性结果：非线性指标揭示了多发性硬化症患者的步态和平衡有什么特点？范围综述"
+        },
+        {
+          "source": "medRxiv",
+          "title": "Interpretable Detection of Fronto-Central N1 Candidates: A Biomechanically Anchored EEG Band-Power Framework for Sway-Referenced Stance",
+          "titleZh": "前额中央N1候选成分的可解释性检测：基于生物力学锚定的摇晃参考姿势EEG频段功率框架"
+        }
+      ],
+      "heat": 2.81,
+      "themeZh": "帕金森病与多发性硬化步态平衡障碍研究",
+      "themeEn": "Gait and balance disorders in Parkinson disease and multiple sclerosis"
+    },
+    {
+      "id": "news-1797832501970-2",
+      "title": "Length of Stay and Readiness for Transition to Community Living in Spinal Cord Injury and Disorder Rehabilitation: Clinician Perspectives Across Veterans Health Administration and Private Sector Settings.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217985/",
+      "category": "neurological",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "sourceCount": 5,
+      "sources": [
+        "Archives of physical medicine and rehabilitation",
+        "American journal of physical medicine & rehabilitation",
+        "Archives of Physical Medicine and Rehabilitation",
+        "Disability and rehabilitation",
+        "medRxiv"
+      ],
+      "tag": "spinal-cord",
+      "kind": "theme",
+      "members": [
+        {
+          "source": "PubMed",
+          "journal": "Archives of physical medicine and rehabilitation",
+          "title": "Length of Stay and Readiness for Transition to Community Living in Spinal Cord Injury and Disorder Rehabilitation: Clinician Perspectives Across Veterans Health Administration and Private Sector Settings.",
+          "titleZh": "脊髓损伤康复中的住院时长与社区过渡准备：VHA与私立医疗系统临床医师的视角"
+        },
+        {
+          "source": "PubMed",
+          "journal": "American journal of physical medicine & rehabilitation",
+          "title": "Rehab in Rehab: Addressing Substance use Disorder in Acute Traumatic Spinal Cord Injury-Prevalence, Readiness, and Interest in Treatment.",
+          "titleZh": "康复中的康复：急性创伤性脊髓损伤中的物质使用障碍——患病率、准备度和治疗兴趣"
+        },
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "Shared and Unique Predictors of Depressive Symptoms and Wellbeing Among Adults with Spinal Cord Injury",
+          "titleZh": "脊髓损伤成人抑郁症状和健康福祉的共享与独特预测因素"
+        },
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "Long-term follow-up of cognitive, emotional and behavioral functioning and health-related quality of life after Prolonged Disorders of Consciousness: a prospective cohort study",
+          "titleZh": "意识障碍苏醒患者认知、情绪与生活质量的长期随访前瞻性队列研究"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Archives of physical medicine and rehabilitation",
+          "title": "Timing and Content of Rehabilitation in Critically Ill Patients with Acute Disorders of Consciousness: A Retrospective Cohort Study.",
+          "titleZh": "危重意识障碍患者康复时机与内容的队列研究"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Disability and rehabilitation",
+          "title": "Excessive daytime sleepiness across rehabilitation populations: a proposed cross-diagnostic screening framework.",
+          "titleZh": "康复人群中的日间过度嗜睡：跨诊断筛查框架构想"
+        },
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "A multicenter interpretable machine learning model for tracheostomy decannulation in patients with neurological disorders",
+          "titleZh": "神经系统疾病患者气管切开拔管的多中心可解释机器学习模型"
         },
         {
           "source": "PubMed",
           "journal": "Disability and rehabilitation",
           "title": "Exploring dietary practices and nutrition-related experiences among people living with multiple sclerosis: a qualitative study.",
           "titleZh": "多发性硬化症患者的饮食习惯和营养相关经验探索：一项定性研究"
+        },
+        {
+          "source": "medRxiv",
+          "title": "The Clinical Needs of People with Myalgic Encephalomyelitis/ Chronic Fatigue Syndrome; Results of a Mixed Methods Survey",
+          "titleZh": "肌痛性脑脊髓炎/慢性疲劳综合征患者的临床需求：一项混合方法调查结果"
         }
       ],
-      "heat": 2.56,
-      "themeZh": "帕金森病与多发性硬化步态平衡障碍康复",
-      "themeEn": "Gait and balance rehabilitation in Parkinson's disease"
+      "heat": 2.81,
+      "themeZh": "脊髓损伤与意识障碍康复转归评估",
+      "themeEn": "Spinal cord injury and disorders of consciousness rehabilitation outcomes"
     },
     {
       "id": "news-1797626363380-3",
@@ -213,90 +294,9 @@
           "titleZh": "经颅直流电刺激治疗腰痛患者的效果：一项系统评价和三级荟萃分析"
         }
       ],
-      "heat": 2.26,
-      "themeZh": "脑卒中与脑损伤后平衡及步态康复干预",
-      "themeEn": "Neuromodulation and balance training after stroke"
-    },
-    {
-      "id": "news-1796968739469-2",
-      "title": "Minimal Clinically Important Difference of the Timed Up and Go Test in Subacute Stroke Survivors.",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43166621/",
-      "category": "neurological",
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "sourceCount": 5,
-      "sources": [
-        "Archives of physical medicine and rehabilitation",
-        "medRxiv",
-        "Disability and rehabilitation",
-        "American journal of physical medicine & rehabilitation",
-        "Archives of Physical Medicine and Rehabilitation"
-      ],
-      "tag": "stroke",
-      "kind": "theme",
-      "members": [
-        {
-          "source": "PubMed",
-          "journal": "Archives of physical medicine and rehabilitation",
-          "title": "Minimal Clinically Important Difference of the Timed Up and Go Test in Subacute Stroke Survivors.",
-          "titleZh": "亚急性卒中幸存者起立行走计时测试的最小临床重要差值"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Greater discouragement about the future is associated with greater walking difficulty than expected from mobility assessments after stroke: an observational study",
-          "titleZh": "卒中后主观步行困难与客观评估的不一致性：情绪因素的影响"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Disability and rehabilitation",
-          "title": "From referral rates to statistical reliability: reporting inconsistencies in bed-substitution rehabilitation in acute stroke and neurology care-a comment on Trussell et al.'s study.",
-          "titleZh": "从转诊率到统计可靠性：急性卒中和神经科护理中床位替代性康复的报告不一致性——评论 Trussell 等人的研究。"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Archives of physical medicine and rehabilitation",
-          "title": "Length of Stay and Readiness for Transition to Community Living in Spinal Cord Injury and Disorder Rehabilitation: Clinician Perspectives Across Veterans Health Administration and Private Sector Settings.",
-          "titleZh": "脊髓损伤康复中的住院时长与社区过渡准备：VHA与私立医疗系统临床医师的视角"
-        },
-        {
-          "source": "PubMed",
-          "journal": "American journal of physical medicine & rehabilitation",
-          "title": "Rehab in Rehab: Addressing Substance use Disorder in Acute Traumatic Spinal Cord Injury-Prevalence, Readiness, and Interest in Treatment.",
-          "titleZh": "康复中的康复：急性创伤性脊髓损伤中的物质使用障碍——患病率、准备度和治疗兴趣"
-        },
-        {
-          "source": "Archives of PM&R",
-          "journal": "Archives of Physical Medicine and Rehabilitation",
-          "title": "Shared and Unique Predictors of Depressive Symptoms and Wellbeing Among Adults with Spinal Cord Injury",
-          "titleZh": "脊髓损伤成人抑郁症状和健康福祉的共享与独特预测因素"
-        },
-        {
-          "source": "Archives of PM&R",
-          "journal": "Archives of Physical Medicine and Rehabilitation",
-          "title": "Long-term follow-up of cognitive, emotional and behavioral functioning and health-related quality of life after Prolonged Disorders of Consciousness: a prospective cohort study",
-          "titleZh": "意识障碍苏醒患者认知、情绪与生活质量的长期随访前瞻性队列研究"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Archives of physical medicine and rehabilitation",
-          "title": "Timing and Content of Rehabilitation in Critically Ill Patients with Acute Disorders of Consciousness: A Retrospective Cohort Study.",
-          "titleZh": "危重意识障碍患者康复时机与内容的队列研究"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Disability and rehabilitation",
-          "title": "Excessive daytime sleepiness across rehabilitation populations: a proposed cross-diagnostic screening framework.",
-          "titleZh": "康复人群中的日间过度嗜睡：跨诊断筛查框架构想"
-        },
-        {
-          "source": "Archives of PM&R",
-          "journal": "Archives of Physical Medicine and Rehabilitation",
-          "title": "A multicenter interpretable machine learning model for tracheostomy decannulation in patients with neurological disorders",
-          "titleZh": "神经系统疾病患者气管切开拔管的多中心可解释机器学习模型"
-        }
-      ],
-      "heat": 2.26,
-      "themeZh": "卒中与脊髓损伤康复结局与心理评估",
-      "themeEn": "Rehab outcomes and psychosocial factors in stroke"
+      "heat": 1.98,
+      "themeZh": "卒中后平衡障碍与脑损伤物理干预",
+      "themeEn": "Post-stroke balance dysfunction and brain injury physical interventions"
     },
     {
       "id": "news-1797611134377-0",
@@ -345,12 +345,57 @@
           "titleZh": "阴道分娩后会阴瘢痕及其相关症状的评估与管理：盆底与女性健康物理治疗师的实践视角"
         }
       ],
-      "heat": 2.26,
-      "themeZh": "肌肉骨骼疼痛与下背痛临床管理",
-      "themeEn": "Clinical management of musculoskeletal and back pain"
+      "heat": 1.98,
+      "themeZh": "腰痛管理与肌骨物理治疗临床决策",
+      "themeEn": "Low back pain management and musculoskeletal physical therapy decisions"
     }
   ],
   "items": [
+    {
+      "id": "news-1796968739469-3",
+      "title": "Movement Assessment to Inform Rehabilitation After Anterior Cruciate Ligament Injury: from Biomechanical Evidence to Clinical Practice.",
+      "summary": "This narrative review synthesizes biomechanical evidence on movement compensations post-ACL injury and proposes an evidence-informed framework for integrating movement assessment throughout rehabilitation stages.",
+      "category": "sports",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43164956/",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "firstSeen": "2026-12-11T05:58:59.469Z",
+      "curatedScore": 75,
+      "curatedReason": "这篇叙述性综述梳理了前交叉韧带损伤后的动作代偿模式，并探讨了动作评估工具在康复中的应用。将其作为纵向监测工具来指导个体化康复进阶，而不是仅用于重返赛场的终点测试。",
+      "titleZh": "前交叉韧带损伤后康复的动作评估：从生物力学证据到临床实践",
+      "summaryZh": "这篇叙述性综述综合了前交叉韧带损伤后动作代偿的生物力学证据，评估了临床筛查工具，并提出一个分阶段框架，将纵向动作评估整合至康复中。文中明确了四类关键代偿模式：肢体间负荷转移、肢体内部负荷转移、肌肉激活改变以及持续的生物力学损伤风险模式。",
+      "curatedReasonEn": "This narrative review synthesizes movement compensations after ACL injury and proposes integrating movement assessments longitudinally throughout rehabilitation rather than using them solely as a return-to-sport test.",
+      "limitation": "为叙述性综述，缺乏统一的量化干预效应量证据。",
+      "limitationEn": "As a narrative review, it lacks pooled quantitative effect sizes for specific interventions.",
+      "tags": [
+        "research",
+        "knee"
+      ],
+      "studyDesign": "综述",
+      "journal": "Sports medicine (Auckland, N.Z.)"
+    },
+    {
+      "id": "news-1797955160974-20",
+      "title": "The Clinical Needs of People with Myalgic Encephalomyelitis/ Chronic Fatigue Syndrome; Results of a Mixed Methods Survey",
+      "summary": "A mixed-methods survey of 468 adults with ME/CFS in the UK revealed high clinical needs (mean = 13 needs), highlighting requirements for knowledgeable professional support, flexible long-term management, and practical assistance.",
+      "category": "neurological",
+      "source": "medRxiv",
+      "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370752v1?rss=1",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeen": "2026-12-22T15:59:20.974Z",
+      "curatedScore": 70,
+      "curatedReason": "这项混合方法调查显示ME/CFS患者存在高度的长期临床需求，提示临床医师在接诊时需提供灵活、长期的支持与切实帮助。",
+      "titleZh": "肌痛性脑脊髓炎/慢性疲劳综合征患者的临床需求：一项混合方法调查结果",
+      "summaryZh": "这项针对468名肌痛性脑脊髓炎/慢性疲劳综合征（ME/CFS）成人的混合方法调查发现患者存在高度临床需求，平均每人报告13项需求。受访者需要由了解ME/CFS是一种躯体疾病的专业人员进行诊治，并需要灵活的长期支持、权益倡导以及针对症状和能量自我管理的实际帮助。",
+      "curatedReasonEn": "This mixed-methods survey demonstrates high long-term clinical needs among ME/CFS patients, emphasizing the need for flexible, knowledgeable, and long-term supportive care.",
+      "limitation": "基于患者自评调查，存在主观报告偏倚。",
+      "limitationEn": "Based on self-reported survey data, findings are subject to response and recall biases.",
+      "tags": [
+        "research",
+        "neurological"
+      ],
+      "studyDesign": "观察研究"
+    },
     {
       "id": "news-1796851945896-5",
       "title": "Relationship between physical activity and stem cell production: A systematic review.",
@@ -2063,55 +2108,6 @@
           "title": "Minimal Clinically Important Difference of the Timed Up and Go Test in Subacute Stroke Survivors"
         }
       ]
-    },
-    {
-      "id": "news-1796968739469-1",
-      "title": "Physiotherapy-induced changes in lower-limb muscle synergies in medial knee osteoarthritis across different walking speeds.",
-      "summary": "In 14 patients with medial knee osteoarthritis, a 4-week physiotherapy program improved WOMAC scores (decreasing by 18.2 points, p=0.002) and VAS pain (decreasing by 4.6 points, p<0.001) alongside increased synergy stability during gait, though underlying neuromuscular coordination strategies remained altered compared to healthy controls.",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165919/",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "firstSeen": "2026-12-11T05:58:59.469Z",
-      "curatedScore": 78,
-      "curatedReason": "四周物理治疗能显著改善内侧膝骨关节炎患者的临床症状与步态肌协同稳定性，但无法完全纠正异常的神经肌肉协调策略。在设计康复方案时，应意识到短期临床症状的缓解并不等于底层运动模式的完全恢复。",
-      "titleZh": "不同步行速度下物理治疗对内侧膝骨关节炎下肢肌肉协同作用的影响",
-      "summaryZh": "在14名内侧膝骨关节炎患者中，4周物理治疗显著改善了 WOMAC 评分（下降18.2分，p=0.002）和 VAS 疼痛评分（下降4.6分，p<0.001）并提高了步态肌协同稳定性，但下层神经肌肉协调策略与健康对照组相比仍存在持续差异。",
-      "curatedReasonEn": "A four-week physiotherapy program significantly improved clinical symptoms and gait synergy stability in medial knee osteoarthritis, but failed to fully normalize underlying neuromuscular coordination strategies. Short-term clinical relief should not be equated with complete restoration of motor patterns.",
-      "limitation": "样本量较小（14名膝骨关节炎患者），且干预周期仅为四周，缺乏长期随访。",
-      "limitationEn": "Small sample size of 14 KOA patients with a short four-week intervention and no long-term follow-up.",
-      "tags": [
-        "research",
-        "orthopedic",
-        "knee"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "Gait & posture"
-    },
-    {
-      "id": "news-1796968739467-0",
-      "title": "Does idiopathic toe walking severity extend beyond the ankle? Kinematics, kinetics and patient-reported outcomes in children.",
-      "summary": "A retrospective review of 41 children with bilateral idiopathic toe walking found that Type 3 limbs exhibited greater knee flexion during stance, and surgical intervention combined with rehabilitation showed higher physical function scores at a median 5-year follow-up compared to physiotherapy.",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165921/",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "firstSeen": "2026-12-11T05:58:59.467Z",
-      "curatedScore": 76,
-      "curatedReason": "最严重的特发性足尖步态会延伸至膝关节异常，提示临床检查不能只盯着踝关节。对于 Alvarez 3 型患儿，手术联合康复在物理及学校/游戏维度的报告改善显著优于单纯物理治疗，但由于非随机分组，切勿盲目将手术作为首选常规。",
-      "titleZh": "特发性足尖步态的严重程度是否超出踝关节？儿童运动学、动力学及患者报告结局",
-      "summaryZh": "一项针对41名双侧特发性足尖步态患儿的回顾性研究发现，最严重的 Alvarez 3 型患儿在支撑相早期表现出更大的膝关节屈曲，且中位5年随访显示，手术联合康复组在身体及学校/游戏维度的评分优于物理治疗组。",
-      "curatedReasonEn": "Severe idiopathic toe walking extends beyond the ankle to knee kinematics, indicating examinations must include the knee. While combined surgery and rehabilitation yielded greater patient-reported improvements than physiotherapy in Type 3 cases, non-randomized assignment warrants cautious interpretation.",
-      "limitation": "回顾性设计且未随机分组，治疗方案依病情严重程度而定，样本量较小（41名儿童）。",
-      "limitationEn": "Retrospective design with non-randomized treatment allocation based on severity and a small sample size of 41 children.",
-      "tags": [
-        "research",
-        "pediatric",
-        "foot-ankle",
-        "knee"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "Gait & posture"
     }
   ]
 }
