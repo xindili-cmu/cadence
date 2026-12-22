@@ -1,0 +1,94 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-22T21:34:37.641Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Bilateral versus Unilateral Neuromobilization in Severe Unilateral Carpal Tunnel Syndrome: An Assessor-Blinded Randomized Controlled Trial",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01059-2/fulltext?rss=yes",
+      "motif": "hand",
+      "motifNamedIn": "claim",
+      "motifDrafted": "hand",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "hand",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Influence of baseline insomnia symptoms on pain after exercise therapy and patient education for knee or hip osteoarthritis: A cohort study of 6,138 patients from the GLA:D® registry.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223090/",
+      "motif": "pelvis",
+      "motifNamedIn": "claim",
+      "motifDrafted": "pelvis",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "pelvis",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "pelvis",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Do hop tests, strength assessments, and limb symmetry indices reflect biomechanical recovery 12 months after ACL reconstruction? An exploratory study of patients discharged from NHS physiotherapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222794/",
+      "motif": "knee",
+      "motifFallback": true,
+      "motifNamedIn": "claim",
+      "motifDrafted": "knee",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "landing",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 2,
+          "motif": "legtest",
+          "named": "title",
+          "rejected": "off-headline"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "The effectiveness of virtual environment interventions in the rehabilitation of the upper limb for people with sub-acute stroke: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226243/",
+      "motif": "vr",
+      "motifNamedIn": "claim",
+      "motifDrafted": "vr",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "vr",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "The Clinical Needs of People with Myalgic Encephalomyelitis/ Chronic Fatigue Syndrome; Results of a Mixed Methods Survey",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370752v1?rss=1",
+      "motif": "clinician",
+      "motifDrafted": "clinician",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "clinician"
+        }
+      ]
+    }
+  ]
+}
