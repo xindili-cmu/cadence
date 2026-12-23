@@ -3763,6 +3763,97 @@
       ],
       "studyDesign": "观察研究",
       "tech": true
+    },
+    {
+      "id": "news-1798052936498-27",
+      "title": "Predictive Value of Diaphragmatic Dysfunction for Prognosis in Subacute Ischemic Stroke",
+      "summary": "In a retrospective study of 105 subacute ischemic stroke patients, a multivariable prediction model incorporating NLR, NIHSS, and diaphragmatic displacement achieved an AUC of 0.924 for predicting poor functional prognosis at discharge.",
+      "category": "neurological",
+      "source": "medRxiv",
+      "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.19.26370968v1?rss=1",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeen": "2026-12-23T19:08:56.498Z",
+      "curatedScore": 73,
+      "curatedReason": "该回顾性队列研究构建的列线图显示，基线 NIHSS 评分与中性粒细胞淋巴细胞比值（NLR）联合膈肌超声参数能较好地预测亚急性脑卒中患者的预后。在卒中康复评估中，可将膈肌功能作为评估整体康复预后的参考指标之一。",
+      "titleZh": "膈肌功能障碍对亚急性缺血性脑卒中预后的预测价值",
+      "summaryZh": "在一项针对105例亚急性缺血性脑卒中患者的回顾性研究中，结合了NLR、NIHSS评分及膈肌位移等参数的预测模型在预测出院不良预后时取得了0.924的AUC值。",
+      "curatedReasonEn": "This retrospective cohort study developed a prognostic nomogram incorporating baseline NIHSS, NLR, and diaphragmatic ultrasound parameters to predict subacute stroke outcomes. Consider incorporating diaphragmatic function alongside standard clinical markers when assessing overall stroke rehabilitation prognosis.",
+      "limitation": "属于单中心回顾性研究，且结局随访时间较短（4至6周），缺乏外部验证。",
+      "limitationEn": "The study is a single-center retrospective design with a short 4 to 6 week outcome window and lacks external validation.",
+      "tags": [
+        "research",
+        "neurological",
+        "stroke"
+      ],
+      "studyDesign": "观察研究"
+    },
+    {
+      "id": "news-1798052936497-2",
+      "title": "Rehabilitation in Paediatric-Onset Multiple Sclerosis: A Scoping Review and Conceptual Rehabilitation Framework.",
+      "summary": "A scoping review of eligible studies in pediatric-onset multiple sclerosis found that cognitive training and structured exercise improved attention, fatigue, mobility, and quality of life, though evidence remains methodologically constrained.",
+      "category": "neurological",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230702/",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeen": "2026-12-23T19:08:56.497Z",
+      "curatedScore": 72,
+      "curatedReason": "这份 scoping review 梳理了儿童起病多发性硬化的康复文献，提示认知训练与运动干预对改善步态和疲劳有积极迹象。由于纳入研究异质性高，现阶段将其作为制定多学科康复方案的参考，暂不作定论性处方。",
+      "titleZh": "儿童起病型多发性硬化康复：范围综述与概念框架",
+      "summaryZh": "一项针对儿童起病型多发性硬化（POMS）的范围综述纳入符合条件的研究，发现认知训练和结构化运动可改善注意力、疲劳、活动能力及生活质量，但整体证据质量仍受方法学限制。",
+      "curatedReasonEn": "This scoping review synthesizes rehabilitation literature in pediatric-onset multiple sclerosis, indicating emerging benefits of cognitive training and exercise on mobility and fatigue. Given high study heterogeneity, use these findings as a general reference for multidisciplinary planning rather than definitive prescription.",
+      "limitation": "纳入的研究整体方法学受限且缺乏大规模干预试验。",
+      "limitationEn": "The included studies are methodologically constrained and lack large-scale randomized trials.",
+      "tags": [
+        "research",
+        "pediatric",
+        "ms"
+      ],
+      "studyDesign": "综述",
+      "journal": "NeuroRehabilitation"
+    },
+    {
+      "id": "news-1798052936498-25",
+      "title": "Validation of an accelerometry-based step counter in infants with and without Down syndrome",
+      "summary": "Testing 25 typically developing infants and 22 infants with Down syndrome, researchers found that the Modus StepWatch showed excellent step-counting accuracy during natural free play, particularly when filtered for upright posture.",
+      "category": "pediatric",
+      "source": "medRxiv",
+      "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371283v1?rss=1",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeen": "2026-12-23T19:08:56.498Z",
+      "curatedScore": 72,
+      "curatedReason": "该研究验证了加速度计（Modus StepWatch）在典型发育和唐氏综合征婴儿自然活动中计步的准确性。在结合直立姿势过滤后，该工具可作为临床与科研中评估婴儿早期步行表现的有效手段。",
+      "titleZh": "基于加速度计的步数计数器在伴或不伴唐氏综合征婴儿中的效度验证",
+      "summaryZh": "通过对25名典型发育婴儿和22名唐氏综合征婴儿的研究发现，Modus StepWatch在自由玩耍期间具有良好的计步准确度，特别是在结合直立姿势过滤后表现更佳。",
+      "curatedReasonEn": "This study validated the accuracy of the Modus StepWatch for measuring stepping in infants with typical development and Down syndrome during natural activity. When combined with upright posture filtering, this tool serves as a valid option for clinical and research stepping performance assessments.",
+      "limitation": "步态分类在非直立运动时存在一定误差，需要结合姿势过滤以提高准确性。",
+      "limitationEn": "The step counter undercounted non-standard steps and overcounted during non-upright locomotion, requiring postural filtering for optimal accuracy.",
+      "tags": [
+        "research",
+        "pediatric"
+      ],
+      "studyDesign": "观察研究"
+    },
+    {
+      "id": "news-1798052936498-26",
+      "title": "Perceived and Performance Fatigability, and Their Associations With Metacognitive Beliefs, in Older Veterans with Post-COVID-19 Fatigue",
+      "summary": "In an exploratory study of 18 older veterans with and without post-COVID-19 fatigue, participants with fatigue reported higher perceived mental (SMD = 0.93) and physical fatigability (SMD = 0.67) despite similar isotonic performance fatigability, with cognitive confidence correlating with mental fatigability (R^2 = 0.441).",
+      "category": "geriatric",
+      "source": "medRxiv",
+      "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371150v1?rss=1",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeen": "2026-12-23T19:08:56.498Z",
+      "curatedScore": 70,
+      "curatedReason": "这项针对老兵长新冠疲劳的研究发现，患者的感知疲劳显著高于客观肌肉功能疲劳，且认知信心等心理信念与感知精神疲劳呈正相关。在应对长新冠疲劳时，评估不应局限于外周肌肉表现，需将认知与心理信念纳入考量。",
+      "titleZh": "老年长新冠疲劳退伍军人的感知与表现性疲劳及其与元认知信念的关系",
+      "summaryZh": "在一项针对18名老年退伍军人的探索性研究中发现，伴有长新冠疲劳者的感知精神疲劳（SMD=0.93）和躯体疲劳显著高于对照组，但客观等长运动疲劳无差异，且认知信心与感知精神疲劳相关（R^2=0.441）。",
+      "curatedReasonEn": "This exploratory study in older veterans with post-COVID-19 fatigue found that perceived fatigability far exceeded objective performance fatigability, with cognitive confidence strongly linked to perceived mental fatigue. Address cognitive and metacognitive beliefs alongside physical function when managing persistent fatigue.",
+      "limitation": "样本量较小（共18名老兵）且为探索性横断面设计，外推性有限。",
+      "limitationEn": "The exploratory design involved a small sample size of 18 veterans, limiting broader generalization.",
+      "tags": [
+        "research",
+        "geriatric"
+      ],
+      "studyDesign": "观察研究"
     }
   ]
 }
