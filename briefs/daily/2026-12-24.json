@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-23T21:33:30.968Z",
+ "windowHours": 26,
+ "windowStart": "2026-12-22T19:33:25.816Z",
+ "windowEnd": "2026-12-23T21:33:25.816Z",
+ "lead": {
+  "titleZh": "亚急性卒中上肢虚拟环境干预系统综述及13条临床进展",
+  "titleEn": "Systematic Review of Virtual Environment Upper Limb Interventions in Subacute Stroke and 13 Clinical Updates",
+  "paragraphZh": "今日共收录13条物理治疗与康复临床证据，覆盖6个专科方向，信息源自4个渠道。最高分82分的系统综述聚焦虚拟环境干预对亚急性卒中患者上肢康复的效果，另有一项81分的RCT探讨了膈肌呼吸与枕下肌释放对运动员腘绳肌的急性影响，建议优先审阅这两项高质量研究。",
+  "paragraphEn": "Today's edition features 13 clinical evidence items across 6 specialties from 4 sources. The highest scoring item at 82 is a systematic review evaluating virtual environment interventions for upper limb rehabilitation in subacute stroke, alongside an 81-score RCT examining the acute effects of diaphragmatic breathing and suboccipital release on hamstring flexibility. These two high-scoring entries warrant primary clinical attention."
+ },
+ "stats": {
+  "events": 13,
+  "specialties": 6,
+  "multiSource": 0,
+  "sources": 4,
+  "topScore": 82
+ },
+ "sections": [
+  {
+   "category": "orthopedic",
+   "label": "骨科与肌骨",
+   "items": [
+    {
+     "id": "news-1798025944617-21",
+     "title": "Patients perspectives on using the Bedside Exercises for hospital FITness (BE-FIT) - Hospital Recovery App to support surgical recovery: A qualitative descriptive study",
+     "summary": "In a qualitative study of 29 postoperative participants (mean age 59.5 years) using the BE-FIT mobile application, patients reported high satisfaction and increased motivation for early postoperative mobilization and recovery.",
+     "category": "orthopedic",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371094v1?rss=1",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "firstSeen": "2026-12-23T11:39:04.617Z",
+     "curatedScore": 70,
+     "curatedReason": "这项针对 29 名术后患者的质性研究表明，使用移动应用辅助的床边康复运动（BE-FIT）能够有效提升患者的运动动机和早期术后动员依从性。在制定住院手术患者早期下床方案时，可引入移动端数字工具以增强患者自我管理信心。",
+     "titleZh": "术后患者对“医院体能床边运动”移动应用的体验：一项质性描述研究",
+     "summaryZh": "这项针对 29 名术后患者（平均年龄 59.5 岁）的质性描述研究表明，使用 BE-FIT 移动应用辅助床边康复可获得较高满意度，并能显著提升患者早期术后动员的运动动机。",
+     "curatedReasonEn": "This qualitative study of 29 postoperative patients indicates that a mobile app for bedside recovery exercises (BE-FIT) effectively enhances patient motivation and early mobilization adherence. Consider integrating mobile digital tools to boost patient confidence and participation in early postoperative mobilization protocols.",
+     "limitation": "采用质性描述设计，样本量为 29 例且来自单一三级医疗中心，患者主观满意度可能存在选择偏倚。",
+     "limitationEn": "This is a qualitative descriptive study with 29 participants from a single tertiary-care hospital, and subjective satisfaction may be subject to selection bias.",
+     "tags": [
+      "research",
+      "orthopedic"
+     ],
+     "studyDesign": "观察研究",
+     "tech": true
+    }
+   ]
+  },
+  {
+   "category": "neurological",
+   "label": "神经康复",
+   "items": [
+    {
+     "id": "news-1797975346784-4",
+     "title": "The effectiveness of virtual environment interventions in the rehabilitation of the upper limb for people with sub-acute stroke: A systematic review and meta-analysis.",
+     "summary": "A systematic review and meta-analysis of randomized controlled trials involving 835 participants found that virtual environment interventions showed a medium effect on upper limb function post-intervention in sub-acute stroke (SMD 0.64; 95% CI 0.17 to 1.12).",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43226243/",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "firstSeen": "2026-12-22T21:35:46.784Z",
+     "curatedScore": 82,
+     "curatedReason": "对于亚急性期卒中患者，虚拟现实环境干预对上肢功能具有中等强度的改善作用，亚组分析显示中重度患者获益明显。尽管证据等级较低，但在上肢康复中引入虚拟现实技术是强化传统方案的有效补充。",
+     "titleZh": "虚拟环境干预对亚急性卒中患者上肢康复效果的系统评价与Meta分析",
+     "summaryZh": "包含RCT（835名受试者）的系统综述和Meta分析显示，虚拟环境干预对亚急性卒中患者上肢功能具有中等强度的术后改善作用（SMD 0.64），重度患者获益尤为显著。",
+     "curatedReasonEn": "Virtual environment interventions provide a medium effect on upper limb function in sub-acute stroke, particularly for moderate-to-severe impairment. Use this to augment traditional upper limb protocols.",
+     "limitation": "纳入研究的证据质量总体评级为极低（very low certainty of evidence）。",
+     "limitationEn": "Very low certainty of evidence across included trials.",
+     "tags": [
+      "research",
+      "stroke"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "Clinical rehabilitation"
+    },
+    {
+     "id": "news-1798061595391-3",
+     "title": "Prognostic Factors for Disease Course and Clinical and Functional Outcomes in Multiple Sclerosis: A Narrative Review.",
+     "summary": "A narrative review synthesizes pre-, peri-, and post-diagnosis prognostic factors in multiple sclerosis, highlighting the potential role of neurorehabilitation interventions in modifying functional outcomes like cognition, mobility, and employment.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230691/",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "firstSeen": "2026-12-23T21:33:15.391Z",
+     "curatedScore": 75,
+     "curatedReason": "多发性硬化症的疾病进展受神经康复干预的潜在影响，尽早将康复团队纳入多学科管理有助于改善患者的认知、步态和生活质量。",
+     "titleZh": "多发性硬化症病程与临床功能结局预后因素的叙述性综述",
+     "summaryZh": "一篇叙述性综述总结了多发性硬化症的预后因素，强调神经康复干预可能对改善患者认知、步态及生活质量产生积极影响。",
+     "curatedReasonEn": "Disease progression in multiple sclerosis may be positively influenced by neurorehabilitation. Early integration of a rehabilitation team helps support function across cognition, mobility, and quality of life.",
+     "limitation": "这是一篇叙述性综述，缺乏系统性定量合并分析与高质量前瞻性试验支持。",
+     "limitationEn": "This is a narrative review lacking systematic quantitative meta-analysis and high-quality prospective trials.",
+     "tags": [
+      "research",
+      "ms"
+     ],
+     "studyDesign": "综述",
+     "journal": "NeuroRehabilitation"
+    },
+    {
+     "id": "news-1798061595392-4",
+     "title": "Post-Stroke Neuroprognostication: A Structured Narrative Review and Evidence Synthesis for Rehabilitation Practice.",
+     "summary": "A structured narrative review evaluates post-stroke prognostic tools, concluding that prognosis should guide iterative goal setting and shared decision-making rather than independently dictating therapy intensity or service denial.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230661/",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "firstSeen": "2026-12-23T21:33:15.392Z",
+     "curatedScore": 75,
+     "curatedReason": "卒中后预后评估应结合临床纵向轨迹与情境决定因素，不应孤立依据单一指标来限制康复服务。应当通过长期动态评估来指导康复计划与共享决策。",
+     "titleZh": "卒中后神经预后评估：康复实践的结构化叙述性综述与证据综合",
+     "summaryZh": "一项结构化叙述性综述指出，卒中预后应结合纵向评估与情境因素，用于指导康复目标设定与共享决策，而不应用作剥夺康复服务的绝对依据。",
+     "curatedReasonEn": "Post-stroke prognostication should rely on longitudinal assessments and contextual factors rather than fixed early predictions. Do not use isolated prognostic models to deny therapy intensity or restrict rehabilitation access.",
+     "limitation": "本研究为结构化叙述性综述，未进行定量荟萃分析。",
+     "limitationEn": "This study is a structured narrative review without quantitative meta-analysis.",
+     "tags": [
+      "research",
+      "stroke"
+     ],
+     "studyDesign": "综述",
+     "journal": "NeuroRehabilitation"
+    },
+    {
+     "id": "news-1798052936498-27",
+     "title": "Predictive Value of Diaphragmatic Dysfunction for Prognosis in Subacute Ischemic Stroke",
+     "summary": "In a retrospective study of 105 subacute ischemic stroke patients, a multivariable prediction model incorporating NLR, NIHSS, and diaphragmatic displacement achieved an AUC of 0.924 for predicting poor functional prognosis at discharge.",
+     "category": "neurological",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.19.26370968v1?rss=1",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "firstSeen": "2026-12-23T19:08:56.498Z",
+     "curatedScore": 73,
+     "curatedReason": "该回顾性队列研究构建的列线图显示，基线 NIHSS 评分与中性粒细胞淋巴细胞比值（NLR）联合膈肌超声参数能较好地预测亚急性脑卒中患者的预后。在卒中康复评估中，可将膈肌功能作为评估整体康复预后的参考指标之一。",
+     "titleZh": "膈肌功能障碍对亚急性缺血性脑卒中预后的预测价值",
+     "summaryZh": "在一项针对105例亚急性缺血性脑卒中患者的回顾性研究中，结合了NLR、NIHSS评分及膈肌位移等参数的预测模型在预测出院不良预后时取得了0.924的AUC值。",
+     "curatedReasonEn": "This retrospective cohort study developed a prognostic nomogram incorporating baseline NIHSS, NLR, and diaphragmatic ultrasound parameters to predict subacute stroke outcomes. Consider incorporating diaphragmatic function alongside standard clinical markers when assessing overall stroke rehabilitation prognosis.",
+     "limitation": "属于单中心回顾性研究，且结局随访时间较短（4至6周），缺乏外部验证。",
+     "limitationEn": "The study is a single-center retrospective design with a short 4 to 6 week outcome window and lacks external validation.",
+     "tags": [
+      "research",
+      "neurological",
+      "stroke"
+     ],
+     "studyDesign": "观察研究"
+    },
+    {
+     "id": "news-1798052936497-2",
+     "title": "Rehabilitation in Paediatric-Onset Multiple Sclerosis: A Scoping Review and Conceptual Rehabilitation Framework.",
+     "summary": "A scoping review of eligible studies in pediatric-onset multiple sclerosis found that cognitive training and structured exercise improved attention, fatigue, mobility, and quality of life, though evidence remains methodologically constrained.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230702/",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "firstSeen": "2026-12-23T19:08:56.497Z",
+     "curatedScore": 72,
+     "curatedReason": "这份 scoping review 梳理了儿童起病多发性硬化的康复文献，提示认知训练与运动干预对改善步态和疲劳有积极迹象。由于纳入研究异质性高，现阶段将其作为制定多学科康复方案的参考，暂不作定论性处方。",
+     "titleZh": "儿童起病型多发性硬化康复：范围综述与概念框架",
+     "summaryZh": "一项针对儿童起病型多发性硬化（POMS）的范围综述纳入符合条件的研究，发现认知训练和结构化运动可改善注意力、疲劳、活动能力及生活质量，但整体证据质量仍受方法学限制。",
+     "curatedReasonEn": "This scoping review synthesizes rehabilitation literature in pediatric-onset multiple sclerosis, indicating emerging benefits of cognitive training and exercise on mobility and fatigue. Given high study heterogeneity, use these findings as a general reference for multidisciplinary planning rather than definitive prescription.",
+     "limitation": "纳入的研究整体方法学受限且缺乏大规模干预试验。",
+     "limitationEn": "The included studies are methodologically constrained and lack large-scale randomized trials.",
+     "tags": [
+      "research",
+      "pediatric",
+      "ms"
+     ],
+     "studyDesign": "综述",
+     "journal": "NeuroRehabilitation"
+    },
+    {
+     "id": "news-1798025944616-20",
+     "title": "Reliability and responsiveness of digital mobility outcomes derived from remote augmented-reality rehabilitation in Parkinson's disease",
+     "summary": "Evaluating 78 people with Parkinson's disease over a 6-week home-based AR rehabilitation program, AR-derived digital mobility outcomes showed moderate-to-excellent reliability (ICC = 0.607-0.993) with minimal detectable change thresholds for tracking heterogeneous individual responses.",
+     "category": "neurological",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371182v1?rss=1",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "firstSeen": "2026-12-23T11:39:04.616Z",
+     "curatedScore": 72,
+     "curatedReason": "这项纳入 78 名帕金森病患者的研究显示，基于增强现实（AR）的居家康复能够产生中到极高信度的数字步态与运动结局（ICC 0.607-0.993），并提供最小可检测变化阈值。在评估帕金森患者远程康复时，可将 AR 衍生指标作为传统临床测试的可靠补充。",
+     "titleZh": "帕金森病患者远程增强现实康复衍生数字步态结局的信度与反应度",
+     "summaryZh": "通过对 78 名帕金森病患者进行 6 周居家 AR 康复的分析，证实了 AR 衍生数字步态结局具有中到极高的信度（ICC 0.607-0.993），并可通过最小可检测变化阈值捕捉个体异质性响应。",
+     "curatedReasonEn": "This study of 78 Parkinson's disease patients demonstrates that augmented-reality home rehabilitation yields moderate-to-excellent reliability for digital mobility outcomes (ICC 0.607-0.993) with established minimal detectable change thresholds. Use AR-derived metrics as a reliable complement to traditional clinical tests when tracking remote rehabilitation progress in Parkinson's disease.",
+     "limitation": "样本量为 78 例帕金森病患者，且随访周期为 6 周，长期依从性与更广泛人群的外推性仍需验证。",
+     "limitationEn": "The study cohort included 78 participants with a 6-week intervention window, and long-term adherence and generalizability require further validation.",
+     "tags": [
+      "research",
+      "parkinson"
+     ],
+     "studyDesign": "观察研究",
+     "tech": true
+    }
+   ]
+  },
+  {
+   "category": "sports",
+   "label": "运动康复",
+   "items": [
+    {
+     "id": "news-1798061595392-27",
+     "title": "Acute effects of diaphragmatic breathing, suboccipital release, and static stretching on hamstring flexibility and functional performance in soccer players: a randomized crossover trial",
+     "summary": "A randomized crossover trial of 70 soccer players compared diaphragmatic breathing, suboccipital muscle inhibition (SMI), and static stretching (SS), finding that SS reduced AKE deficit most (2.01°), followed by SMI (1.49°) and breathing (0.34°), with no improvements in jump or agility performance.",
+     "category": "sports",
+     "source": "BMC Sports Sci Med Rehabil",
+     "sourceUrl": "https://link.springer.com/article/10.1186/s13102-026-02377-2",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "firstSeen": "2026-12-23T21:33:15.392Z",
+     "curatedScore": 81,
+     "curatedReason": "静态拉伸和枕下肌抑制能显著减小腘绳肌紧绷度，且基线柔韧性越差者改善幅度越大，但这些急性柔韧性增加并未转化为爆发力或敏捷性表现的提升。在制定赛前热身时，不要期待单纯的急性柔韧性改善能直接提升运动表现。",
+     "titleZh": "膈肌呼吸、枕下肌释放和静态拉伸对足球运动员腘绳肌柔韧性及功能表现急性影响的随机交叉试验",
+     "summaryZh": "一项针对70名足球运动员的随机交叉试验表明，静态拉伸和枕下肌抑制能显着改善腘绳肌柔韧性，但并未提升纵跳或变向表现。",
+     "curatedReasonEn": "Static stretching and suboccipital inhibition significantly reduce hamstring tightness, with greater baseline deficits predicting larger improvements. However, these acute gains do not translate into enhanced vertical jump or change-of-direction performance. Do not rely on acute flexibility techniques as a substitute for performance training.",
+     "limitation": "本研究仅评估了急性干预后的即时效应，缺乏长期追踪数据。",
+     "limitationEn": "The study only evaluated immediate acute post-intervention effects without long-term tracking.",
+     "tags": [
+      "research",
+      "sports"
+     ],
+     "studyDesign": "RCT",
+     "journal": "BMC Sports Science, Medicine and Rehabilitation"
+    },
+    {
+     "id": "news-1797993386586-19",
+     "title": "Association between sleep quality, recovery strategies, training load and low back pain in powerlifters: A cross-sectional study",
+     "summary": "A cross-sectional study of 390 powerlifters found that poor sleep quality and longer session durations were associated with more severe low back pain, with poor sleepers facing higher odds of severe pain (odds ratio 3.06, 95% confidence interval 1.51-6.19).",
+     "category": "sports",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371179v1?rss=1",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "firstSeen": "2026-12-23T02:36:26.586Z",
+     "curatedScore": 72,
+     "curatedReason": "睡眠质量差与更严重的大重量下背痛显著相关，オ兹比值（OR）为3.06。在评估力量举运动员时，把简短的睡眠筛查纳入常规问诊。",
+     "titleZh": "力量举运动员睡眠质量、恢复策略、训练负荷与下背痛的关系：一项横断面研究",
+     "summaryZh": "一项对390名力量举运动员的横断面研究发现，睡眠质量差和单次训练时间长与更严重的下背痛相关，睡眠差者遭遇严重下背痛的几率更高（比值比3.06，95%置信区间1.51-6.19）。",
+     "curatedReasonEn": "Poor sleep is associated with severe low back pain in powerlifters (OR 3.06). Incorporate brief sleep screening into your assessment for this population.",
+     "limitation": "横断面设计和自我报告数据无法确定因果关系，且效应量较小。",
+     "limitationEn": "Cross-sectional design and self-reported data preclude causal inference, with small effect sizes.",
+     "tags": [
+      "research",
+      "sports"
+     ],
+     "studyDesign": "观察研究"
+    }
+   ]
+  },
+  {
+   "category": "pediatric",
+   "label": "儿童康复",
+   "items": [
+    {
+     "id": "news-1798052936498-25",
+     "title": "Validation of an accelerometry-based step counter in infants with and without Down syndrome",
+     "summary": "Testing 25 typically developing infants and 22 infants with Down syndrome, researchers found that the Modus StepWatch showed excellent step-counting accuracy during natural free play, particularly when filtered for upright posture.",
+     "category": "pediatric",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371283v1?rss=1",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "firstSeen": "2026-12-23T19:08:56.498Z",
+     "curatedScore": 72,
+     "curatedReason": "该研究验证了加速度计（Modus StepWatch）在典型发育和唐氏综合征婴儿自然活动中计步的准确性。在结合直立姿势过滤后，该工具可作为临床与科研中评估婴儿早期步行表现的有效手段。",
+     "titleZh": "基于加速度计的步数计数器在伴或不伴唐氏综合征婴儿中的效度验证",
+     "summaryZh": "通过对25名典型发育婴儿和22名唐氏综合征婴儿的研究发现，Modus StepWatch在自由玩耍期间具有良好的计步准确度，特别是在结合直立姿势过滤后表现更佳。",
+     "curatedReasonEn": "This study validated the accuracy of the Modus StepWatch for measuring stepping in infants with typical development and Down syndrome during natural activity. When combined with upright posture filtering, this tool serves as a valid option for clinical and research stepping performance assessments.",
+     "limitation": "步态分类在非直立运动时存在一定误差，需要结合姿势过滤以提高准确性。",
+     "limitationEn": "The step counter undercounted non-standard steps and overcounted during non-upright locomotion, requiring postural filtering for optimal accuracy.",
+     "tags": [
+      "research",
+      "pediatric"
+     ],
+     "studyDesign": "观察研究"
+    }
+   ]
+  },
+  {
+   "category": "geriatric",
+   "label": "老年康复",
+   "items": [
+    {
+     "id": "news-1797993386587-21",
+     "title": "Temporal changes in early walking initiation after hip fracture surgery from 2022 to 2025 in a multicentre registry",
+     "summary": "A multicenter registry study of 2,312 hip fracture surgery cases in Japan found that early walking initiation on postoperative days 0-2 increased annually from 34.0% in 2022 to 52.3% in 2025, with adjusted odds ratios showing significant upward trends.",
+     "category": "geriatric",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371027v1?rss=1",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "firstSeen": "2026-12-23T02:36:26.587Z",
+     "curatedScore": 75,
+     "curatedReason": "髋部骨折术后早期下地行走的比例在四年内从 34.0% 升至 52.3%，提示临床共识正在发生实质转变。面对这组多中心登记数据，你应该重新审视科室现行的离床标准，把术后 0-2 天步行推进为常规动作，别让保守的卧床惯性拖慢患者的整体康复。",
+     "titleZh": "多中心登记研究中2022至2025年髋部骨折术后早期下地行走的的时间趋势变化",
+     "summaryZh": "一项对日本2312例髋部骨折手术的多中心登记研究发现，术后0-2天内早期下地行走的比例从2022年的34.0%逐年上升至2025年的52.3%，调整后的比值比呈显著上升趋势。",
+     "curatedReasonEn": "The proportion of early ambulation after hip fracture surgery rising from 34.0% to 52.3% over four years signals a real shift in clinical consensus. Look at your own unit's protocols in light of these registry data—push early mobilization on postoperative days 0 to 2 as standard practice, and stop letting conservative bed-rest habits drag down patient recovery.",
+     "limitation": "基于登记数据的观察性设计，各参与医院之间可能存在未控制的混杂因素。",
+     "limitationEn": "Registry-based observational design susceptible to unmeasured confounding across participating hospitals.",
+     "tags": [
+      "research",
+      "geriatric"
+     ],
+     "studyDesign": "观察研究"
+    },
+    {
+     "id": "news-1798052936498-26",
+     "title": "Perceived and Performance Fatigability, and Their Associations With Metacognitive Beliefs, in Older Veterans with Post-COVID-19 Fatigue",
+     "summary": "In an exploratory study of 18 older veterans with and without post-COVID-19 fatigue, participants with fatigue reported higher perceived mental (SMD = 0.93) and physical fatigability (SMD = 0.67) despite similar isotonic performance fatigability, with cognitive confidence correlating with mental fatigability (R^2 = 0.441).",
+     "category": "geriatric",
+     "source": "medRxiv",
+     "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371150v1?rss=1",
+     "publishedAt": "2026-12-23T00:00:00.000Z",
+     "firstSeen": "2026-12-23T19:08:56.498Z",
+     "curatedScore": 70,
+     "curatedReason": "这项针对老兵长新冠疲劳的研究发现，患者的感知疲劳显著高于客观肌肉功能疲劳，且认知信心等心理信念与感知精神疲劳呈正相关。在应对长新冠疲劳时，评估不应局限于外周肌肉表现，需将认知与心理信念纳入考量。",
+     "titleZh": "老年长新冠疲劳退伍军人的感知与表现性疲劳及其与元认知信念的关系",
+     "summaryZh": "在一项针对18名老年退伍军人的探索性研究中发现，伴有长新冠疲劳者的感知精神疲劳（SMD=0.93）和躯体疲劳显著高于对照组，但客观等长运动疲劳无差异，且认知信心与感知精神疲劳相关（R^2=0.441）。",
+     "curatedReasonEn": "This exploratory study in older veterans with post-COVID-19 fatigue found that perceived fatigability far exceeded objective performance fatigability, with cognitive confidence strongly linked to perceived mental fatigue. Address cognitive and metacognitive beliefs alongside physical function when managing persistent fatigue.",
+     "limitation": "样本量较小（共18名老兵）且为探索性横断面设计，外推性有限。",
+     "limitationEn": "The exploratory design involved a small sample size of 18 veterans, limiting broader generalization.",
+     "tags": [
+      "research",
+      "geriatric"
+     ],
+     "studyDesign": "观察研究"
+    }
+   ]
+  },
+  {
+   "category": "practice",
+   "label": "行业与执业",
+   "items": [
+    {
+     "id": "news-1798061595392-28",
+     "title": "Australian Health Practitioner Regulation Agency - Ahpra issues public statement about NDIS provider",
+     "summary": "Ahpra has issued a rare public warning against a Victorian NDIS provider accused of issuing reports using the names of registered health practitioners without their knowledge or consent, warning of potential criminal offenses and public safety risks.",
+     "category": "practice",
+     "source": "AHPRA",
+     "sourceUrl": "https://www.ahpra.gov.au/News/2026-12-22-NDIS-provider-public-statement",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "firstSeen": "2026-12-23T21:33:15.392Z",
+     "curatedScore": 75,
+     "curatedReason": "澳大利亚健康从业者管理局（Ahpra）针对未经授权盗用注册理疗师及相关人员名义出具虚假NDIS报告的行为发布了罕见公开警告。执业者应警惕自身执业身份被盗用，机构和协调员在转诊与核实报告时必须严格通过官方注册名录查验真伪。",
+     "titleZh": "澳大利亚健康从业者管理局（Ahpra）就NDIS提供商发布公开警告",
+     "summaryZh": "Ahpra针对一家涉嫌在未经注册医务人员知情下冒用其名义出具NDIS报告的机构发布了罕见公开警告，提醒公众警惕无证执业风险。",
+     "curatedReasonEn": "Ahpra has issued a rare public warning regarding a provider allegedly issuing disability reports using registered health practitioners' names without consent. Clinicians and coordinators must verify provider credentials directly through the national register to protect public safety.",
+     "tags": [
+      "policy",
+      "regulation"
+     ]
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}
