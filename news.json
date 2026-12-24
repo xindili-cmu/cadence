@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23T21:33:18.883Z",
+    "lastUpdated": "2026-12-24T00:30:33.157Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -20,15 +20,13 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43209058/",
       "category": "neurological",
       "publishedAt": "2026-12-23T00:00:00.000Z",
-      "sourceCount": 7,
+      "sourceCount": 5,
       "sources": [
         "Neurorehabilitation and neural repair",
         "Physiotherapy theory and practice",
-        "Clinical rehabilitation",
-        "NeuroRehabilitation",
         "Disability and rehabilitation",
-        "Gait & posture",
-        "medRxiv"
+        "Clinical rehabilitation",
+        "NeuroRehabilitation"
       ],
       "tag": "stroke",
       "kind": "theme",
@@ -44,6 +42,12 @@
           "journal": "Physiotherapy theory and practice",
           "title": "Balance training for fear of falling after stroke: a systematic review and meta-analysis.",
           "titleZh": "卒中后跌倒恐惧的平衡训练：系统综述与Meta分析"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Disability and rehabilitation",
+          "title": "Therapeutic and orthotic effects of soft robotic exosuits for post-stroke gait recovery: a systematic review.",
+          "titleZh": "软体机器人外骨骼用于卒中步态恢复的治疗和矫形效果：一项系统评价"
         },
         {
           "source": "PubMed",
@@ -65,21 +69,61 @@
         },
         {
           "source": "PubMed",
+          "journal": "NeuroRehabilitation",
+          "title": "Prognostic Factors for Disease Course and Clinical and Functional Outcomes in Multiple Sclerosis: A Narrative Review.",
+          "titleZh": "多发性硬化症病程与临床功能结局预后因素的叙述性综述"
+        },
+        {
+          "source": "PubMed",
           "journal": "Disability and rehabilitation",
-          "title": "Therapeutic and orthotic effects of soft robotic exosuits for post-stroke gait recovery: a systematic review.",
-          "titleZh": "软体机器人外骨骼用于卒中步态恢复的治疗和矫形效果：一项系统评价"
+          "title": "Beyond conventional mobility outcomes: what do non-linear measures reveal about gait and balance in multiple sclerosis? A scoping review.",
+          "titleZh": "超越常规流动性结果：非线性指标揭示了多发性硬化症患者的步态和平衡有什么特点？范围综述"
         },
         {
           "source": "PubMed",
-          "journal": "Gait & posture",
-          "title": "Effects of dynamic neuromuscular stabilization on anticipatory postural adjustments, trunk control, and pulmonary function in patients with subacute stroke: A randomized controlled trial.",
-          "titleZh": "动态神经肌肉稳定训练对亚急性卒中患者预期性姿势调整、躯干控制及肺功能的影响：随机对照试验"
+          "journal": "NeuroRehabilitation",
+          "title": "Rehabilitation in Paediatric-Onset Multiple Sclerosis: A Scoping Review and Conceptual Rehabilitation Framework.",
+          "titleZh": "儿童起病型多发性硬化康复：范围综述与概念框架"
+        }
+      ],
+      "heat": 3.51,
+      "themeZh": "卒中后运动与平衡康复干预策略",
+      "themeEn": "Post-Stroke Motor and Balance Rehabilitation Strategies"
+    },
+    {
+      "id": "news-1797810136752-19",
+      "title": "Hyperbaric oxygen therapy for cognitive impairment in patients with acquired brain injury: A systematic review and meta-analysis of randomized controlled trials.",
+      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01058-0/fulltext?rss=yes",
+      "category": "neurological",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "sourceCount": 5,
+      "sources": [
+        "Archives of Physical Medicine and Rehabilitation",
+        "Archives of physical medicine and rehabilitation",
+        "medRxiv",
+        "Disability and rehabilitation",
+        "American journal of physical medicine & rehabilitation"
+      ],
+      "tag": "brain-injury",
+      "kind": "theme",
+      "members": [
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "Hyperbaric oxygen therapy for cognitive impairment in patients with acquired brain injury: A systematic review and meta-analysis of randomized controlled trials.",
+          "titleZh": "高压氧治疗获得性脑损伤后认知障碍：随机对照试验的系统综述与Meta分析"
         },
         {
           "source": "PubMed",
-          "journal": "Physiotherapy theory and practice",
-          "title": "Effects of lower limb loading during sit-to-stand on mobility of ambulatory individuals with spinal cord injury: a single-session and two-week randomized controlled trial.",
-          "titleZh": "下肢负重辅助站立训练对脊髓损伤可行走个体活动能力的影响：一项单次试验与两周随机对照试验"
+          "journal": "Archives of physical medicine and rehabilitation",
+          "title": "Timing and Content of Rehabilitation in Critically Ill Patients with Acute Disorders of Consciousness: A Retrospective Cohort Study.",
+          "titleZh": "危重意识障碍患者康复时机与内容的队列研究"
+        },
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "A multicenter interpretable machine learning model for tracheostomy decannulation in patients with neurological disorders",
+          "titleZh": "神经系统疾病患者气管切开拔管的多中心可解释机器学习模型"
         },
         {
           "source": "medRxiv",
@@ -87,133 +131,51 @@
           "titleZh": "膈肌功能障碍对亚急性缺血性脑卒中预后的预测价值"
         },
         {
-          "source": "medRxiv",
-          "title": "Greater discouragement about the future is associated with greater walking difficulty than expected from mobility assessments after stroke: an observational study",
-          "titleZh": "卒中后主观步行困难与客观评估的不一致性：情绪因素的影响"
-        },
-        {
           "source": "PubMed",
           "journal": "Disability and rehabilitation",
           "title": "From referral rates to statistical reliability: reporting inconsistencies in bed-substitution rehabilitation in acute stroke and neurology care-a comment on Trussell et al.'s study.",
           "titleZh": "从转诊率到统计可靠性：急性卒中和神经科护理中床位替代性康复的报告不一致性——评论 Trussell 等人的研究。"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Archives of physical medicine and rehabilitation",
+          "title": "Length of Stay and Readiness for Transition to Community Living in Spinal Cord Injury and Disorder Rehabilitation: Clinician Perspectives Across Veterans Health Administration and Private Sector Settings.",
+          "titleZh": "脊髓损伤康复中的住院时长与社区过渡准备：VHA与私立医疗系统临床医师的视角"
+        },
+        {
+          "source": "PubMed",
+          "journal": "American journal of physical medicine & rehabilitation",
+          "title": "Rehab in Rehab: Addressing Substance use Disorder in Acute Traumatic Spinal Cord Injury-Prevalence, Readiness, and Interest in Treatment.",
+          "titleZh": "康复中的康复：急性创伤性脊髓损伤中的物质使用障碍——患病率、准备度和治疗兴趣"
+        },
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "Shared and Unique Predictors of Depressive Symptoms and Wellbeing Among Adults with Spinal Cord Injury",
+          "titleZh": "脊髓损伤成人抑郁症状和健康福祉的共享与独特预测因素"
         }
       ],
-      "heat": 5.13,
-      "themeZh": "卒中后运动功能康复与平衡障碍干预",
-      "themeEn": "Post-stroke motor rehabilitation and balance intervention"
+      "heat": 3.51,
+      "themeZh": "重症神经损伤与急性期康复预后",
+      "themeEn": "Critical Neurological Injury and Acute Rehabilitation Prognosis"
     },
     {
-      "id": "news-1797456769270-0",
-      "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43193260/",
-      "category": "orthopedic",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "sourceCount": 9,
-      "sources": [
-        "Journal of physiotherapy",
-        "BMC musculoskeletal disorders",
-        "Sports medicine (Auckland, N.Z.)",
-        "Clinical biomechanics (Bristol, Avon)",
-        "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine",
-        "Gait & posture",
-        "Musculoskeletal science & practice",
-        "medRxiv",
-        "BMC Sports Science, Medicine and Rehabilitation"
-      ],
-      "tag": "knee",
-      "kind": "theme",
-      "members": [
-        {
-          "source": "PubMed",
-          "journal": "Journal of physiotherapy",
-          "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
-          "titleZh": "监督下运动疗法联合教育改善前交叉韧带重建术后患者的膝关节结局"
-        },
-        {
-          "source": "PubMed",
-          "journal": "BMC musculoskeletal disorders",
-          "title": "Return-to-play rate and time to return to play after anterior cruciate ligament reconstruction in professional football players: a systematic review and meta-analysis.",
-          "titleZh": "职业足球运动员前交叉韧带重建术后重返赛场率与恢复周期的系统评价与Meta分析"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Sports medicine (Auckland, N.Z.)",
-          "title": "Movement Assessment to Inform Rehabilitation After Anterior Cruciate Ligament Injury: from Biomechanical Evidence to Clinical Practice.",
-          "titleZh": "前交叉韧带损伤后康复的动作评估：从生物力学证据到临床实践"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Clinical biomechanics (Bristol, Avon)",
-          "title": "Adaptations in muscle function during Anterior Crucial Ligament rehabilitation: A multi-site wearable ultrasound pilot study.",
-          "titleZh": "前交叉韧带康复期间肌肉功能的适应性变化：多位点可穿戴超声试验研究"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine",
-          "title": "Do hop tests, strength assessments, and limb symmetry indices reflect biomechanical recovery 12 months after ACL reconstruction? An exploratory study of patients discharged from NHS physiotherapy.",
-          "titleZh": "跳跃测试、力量评估与肢体对称指数能否反映前交叉韧带重建术后12个月的生物力学恢复？一项针对NHS物理治疗出院患者的探索性研究"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Gait & posture",
-          "title": "Physiotherapy-induced changes in lower-limb muscle synergies in medial knee osteoarthritis across different walking speeds.",
-          "titleZh": "物理治疗对内侧膝骨关节炎患者不同步行速度下下肢肌肉协同作用的影响"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Musculoskeletal science & practice",
-          "title": "Influence of baseline insomnia symptoms on pain after exercise therapy and patient education for knee or hip osteoarthritis: A cohort study of 6,138 patients from the GLA:D® registry.",
-          "titleZh": "基线失眠症状对膝髋关节骨关节炎运动疗法后疼痛的影响：基于GLA:D®注册库的6138例患者队列研究"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Dorsolateral prefrontal to premotor cortex connectivity predicts movement-evoked chronic musculoskeletal pain",
-          "titleZh": "膝骨关节炎患者运动诱发痛的脑皮层功能连接机制"
-        },
-        {
-          "source": "BMC Sports Sci Med Rehabil",
-          "journal": "BMC Sports Science, Medicine and Rehabilitation",
-          "title": "Acute effects of diaphragmatic breathing, suboccipital release, and static stretching on hamstring flexibility and functional performance in soccer players: a randomized crossover trial",
-          "titleZh": "膈肌呼吸、枕下肌释放和静态拉伸对足球运动员腘绳肌柔韧性及功能表现急性影响的随机交叉试验"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Association between sleep quality, recovery strategies, training load and low back pain in powerlifters: A cross-sectional study",
-          "titleZh": "力量举运动员睡眠质量、恢复策略、训练负荷与下背痛的关系：一项横断面研究"
-        }
-      ],
-      "heat": 4.66,
-      "themeZh": "前交叉韧带重建术后生物力学与康复评估",
-      "themeEn": "Biomechanical recovery and rehabilitation after ACL reconstruction"
-    },
-    {
-      "id": "news-1796968739467-0",
-      "title": "Does idiopathic toe walking severity extend beyond the ankle? Kinematics, kinetics and patient-reported outcomes in children.",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43165921/",
-      "category": "orthopedic",
+      "id": "news-1797032674765-1",
+      "title": "Motor Skills and Health-Related Physical Fitness of School-Aged Children at Risk for Developmental Coordination Disorder and Typically Developing Peers in Rural Indonesia.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43170987/",
+      "category": "pediatric",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "sourceCount": 5,
       "sources": [
-        "Gait & posture",
-        "medRxiv",
         "Physical therapy",
         "Archives of Physical Medicine and Rehabilitation",
-        "Pediatric physical therapy : the official publication of the Section on Pediatrics of the American Physical Therapy Association"
+        "medRxiv",
+        "Pediatric physical therapy : the official publication of the Section on Pediatrics of the American Physical Therapy Association",
+        "Physical & occupational therapy in pediatrics"
       ],
-      "tag": "foot-ankle",
+      "tag": "pediatric",
       "kind": "theme",
       "members": [
-        {
-          "source": "PubMed",
-          "journal": "Gait & posture",
-          "title": "Does idiopathic toe walking severity extend beyond the ankle? Kinematics, kinetics and patient-reported outcomes in children.",
-          "titleZh": "特发性足尖步态的严重程度是否超出踝关节？儿童运动学、动力学及患者自评结局分析"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Validation of an accelerometry-based step counter in infants with and without Down syndrome",
-          "titleZh": "基于加速度计的步数计数器在伴或不伴唐氏综合征婴儿中的效度验证"
-        },
         {
           "source": "PubMed",
           "journal": "Physical therapy",
@@ -227,54 +189,60 @@
           "titleZh": "正常发育儿童下肢运动协调性参考值：一项横断面研究"
         },
         {
+          "source": "medRxiv",
+          "title": "Validation of an accelerometry-based step counter in infants with and without Down syndrome",
+          "titleZh": "基于加速度计的步数计数器在伴或不伴唐氏综合征婴儿中的效度验证"
+        },
+        {
+          "source": "medRxiv",
+          "title": "Causal modeling quantifies drivers of gross motor function in a population-based cerebral palsy registry",
+          "titleZh": "因果建模量化欧洲脑瘫登记数据库中粗大运动功能的驱动因素"
+        },
+        {
           "source": "PubMed",
           "journal": "Pediatric physical therapy : the official publication of the Section on Pediatrics of the American Physical Therapy Association",
           "title": "Standardized Pediatric Outcome Measures in Physical Therapy Part 3: Learning and Practice Expectations.",
           "titleZh": "物理治疗标准儿科结局测量第三部分：学习与执业期望"
         },
         {
-          "source": "medRxiv",
-          "title": "Causal modeling quantifies drivers of gross motor function in a population-based cerebral palsy registry",
-          "titleZh": "因果建模量化欧洲脑瘫登记数据库中粗大运动功能的驱动因素"
+          "source": "PubMed",
+          "journal": "Physical & occupational therapy in pediatrics",
+          "title": "Experiences and Perceptions of Children with Functional Neurologic Disorder Regarding Physical Therapy Services Across the Continuum of Care.",
+          "titleZh": "儿童功能性神经障碍患者对全疗程物理治疗服务的体验与认知"
         }
       ],
-      "heat": 3.66,
-      "themeZh": "儿童发育障碍运动功能评估与物理治疗",
-      "themeEn": "Pediatric motor assessment and physical therapy"
+      "heat": 3.51,
+      "themeZh": "儿童发育障碍与运动功能评估",
+      "themeEn": "Pediatric Developmental Disorders and Motor Assessment"
     },
     {
-      "id": "news-1797087335518-0",
-      "title": "From pain to participation: exploring patients' views of rehabilitation following reverse shoulder arthroplasty.",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43173464/",
+      "id": "news-1797922298531-0",
+      "title": "Influence of baseline insomnia symptoms on pain after exercise therapy and patient education for knee or hip osteoarthritis: A cohort study of 6,138 patients from the GLA:D® registry.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43223090/",
       "category": "orthopedic",
       "publishedAt": "2026-12-22T00:00:00.000Z",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "sources": [
-        "BMC musculoskeletal disorders",
+        "Musculoskeletal science & practice",
         "medRxiv",
-        "Physiotherapy theory and practice",
         "PM & R : the journal of injury, function, and rehabilitation",
-        "Physical therapy"
+        "Physical therapy",
+        "BMC musculoskeletal disorders",
+        "Physiotherapy theory and practice"
       ],
-      "tag": "shoulder",
+      "tag": "knee",
       "kind": "theme",
       "members": [
         {
           "source": "PubMed",
-          "journal": "BMC musculoskeletal disorders",
-          "title": "From pain to participation: exploring patients' views of rehabilitation following reverse shoulder arthroplasty.",
-          "titleZh": "从疼痛到参与：反置肩关节置换术后患者康复体验与视角的质性研究"
+          "journal": "Musculoskeletal science & practice",
+          "title": "Influence of baseline insomnia symptoms on pain after exercise therapy and patient education for knee or hip osteoarthritis: A cohort study of 6,138 patients from the GLA:D® registry.",
+          "titleZh": "基线失眠症状对膝髋关节骨关节炎运动疗法后疼痛的影响：基于GLA:D®注册库的6138例患者队列研究"
         },
         {
           "source": "medRxiv",
-          "title": "Patients perspectives on using the Bedside Exercises for hospital FITness (BE-FIT) - Hospital Recovery App to support surgical recovery: A qualitative descriptive study",
-          "titleZh": "术后患者对“医院体能床边运动”移动应用的体验：一项质性描述研究"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Physiotherapy theory and practice",
-          "title": "Assessment and management of perineal scars and their associated symptoms after vaginal birth: perspectives and clinical practices of pelvic and women's health physiotherapists.",
-          "titleZh": "阴道分娩后会阴瘢痕及其相关症状的评估与管理：盆底与女性健康物理治疗师的实践视角"
+          "title": "Association between sleep quality, recovery strategies, training load and low back pain in powerlifters: A cross-sectional study",
+          "titleZh": "力量举运动员睡眠质量、恢复策略、训练负荷与下背痛的关系：一项横断面研究"
         },
         {
           "source": "PubMed",
@@ -294,72 +262,262 @@
           "titleZh": "物理治疗中肌肉骨骼疼痛患者对共享决策偏好的相关因素"
         },
         {
+          "source": "PubMed",
+          "journal": "BMC musculoskeletal disorders",
+          "title": "From pain to participation: exploring patients' views of rehabilitation following reverse shoulder arthroplasty.",
+          "titleZh": "从疼痛到参与：反置肩关节置换术后患者康复体验与视角的质性研究"
+        },
+        {
           "source": "medRxiv",
-          "title": "Temporal changes in early walking initiation after hip fracture surgery from 2022 to 2025 in a multicentre registry",
-          "titleZh": "多中心登记研究中2022至2025年髋部骨折术后早期下地行走的的时间趋势变化"
+          "title": "Patients perspectives on using the Bedside Exercises for hospital FITness (BE-FIT) - Hospital Recovery App to support surgical recovery: A qualitative descriptive study",
+          "titleZh": "术后患者对“医院体能床边运动”移动应用的体验：一项质性描述研究"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Physiotherapy theory and practice",
+          "title": "Assessment and management of perineal scars and their associated symptoms after vaginal birth: perspectives and clinical practices of pelvic and women's health physiotherapists.",
+          "titleZh": "阴道分娩后会阴瘢痕及其相关症状的评估与管理：盆底与女性健康物理治疗师的实践视角"
         }
       ],
-      "heat": 2.59,
-      "themeZh": "肌肉骨骼疼痛管理与术后康复患者体验",
-      "themeEn": "Musculoskeletal pain management and patient recovery experiences"
+      "heat": 2.98,
+      "themeZh": "肌肉骨骼疼痛与患者管理模式",
+      "themeEn": "Musculoskeletal Pain and Patient Management Approaches"
     },
     {
-      "id": "news-1798061595391-3",
-      "title": "Prognostic Factors for Disease Course and Clinical and Functional Outcomes in Multiple Sclerosis: A Narrative Review.",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230691/",
-      "category": "neurological",
+      "id": "news-1797370322017-20",
+      "title": "IMU-derived gait parameters during preferred-speed walking are associated with fall risk in older adults: a systematic review and meta-analysis",
+      "sourceUrl": "https://link.springer.com/article/10.1186/s12984-026-02200-6",
+      "category": "geriatric",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "sourceCount": 3,
       "sources": [
-        "NeuroRehabilitation",
-        "Disability and rehabilitation",
-        "medRxiv"
+        "Journal of NeuroEngineering and Rehabilitation",
+        "medRxiv",
+        "Disability and rehabilitation"
       ],
-      "tag": "ms",
+      "tag": "geriatric",
       "kind": "theme",
       "members": [
         {
-          "source": "PubMed",
-          "journal": "NeuroRehabilitation",
-          "title": "Prognostic Factors for Disease Course and Clinical and Functional Outcomes in Multiple Sclerosis: A Narrative Review.",
-          "titleZh": "多发性硬化症病程与临床功能结局预后因素的叙述性综述"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Disability and rehabilitation",
-          "title": "Beyond conventional mobility outcomes: what do non-linear measures reveal about gait and balance in multiple sclerosis? A scoping review.",
-          "titleZh": "超越常规流动性结果：非线性指标揭示了多发性硬化症患者的步态和平衡有什么特点？范围综述"
-        },
-        {
-          "source": "PubMed",
-          "journal": "NeuroRehabilitation",
-          "title": "Rehabilitation in Paediatric-Onset Multiple Sclerosis: A Scoping Review and Conceptual Rehabilitation Framework.",
-          "titleZh": "儿童起病型多发性硬化康复：范围综述与概念框架"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Disability and rehabilitation",
-          "title": "Exploring dietary practices and nutrition-related experiences among people living with multiple sclerosis: a qualitative study.",
-          "titleZh": "多发性硬化症患者的饮食习惯和营养相关经验探索：一项定性研究"
+          "source": "J NeuroEng Rehabil",
+          "journal": "Journal of NeuroEngineering and Rehabilitation",
+          "title": "IMU-derived gait parameters during preferred-speed walking are associated with fall risk in older adults: a systematic review and meta-analysis",
+          "titleZh": "惯性传感器步态参数预测老年人跌倒风险：系统综述与Meta分析"
         },
         {
           "source": "medRxiv",
-          "title": "The Clinical Needs of People with Myalgic Encephalomyelitis/ Chronic Fatigue Syndrome; Results of a Mixed Methods Survey",
-          "titleZh": "肌痛性脑脊髓炎/慢性疲劳综合征患者的临床需求：一项混合方法调查结果"
+          "title": "Temporal changes in early walking initiation after hip fracture surgery from 2022 to 2025 in a multicentre registry",
+          "titleZh": "多中心登记研究中2022至2025年髋部骨折术后早期下地行走的的时间趋势变化"
+        },
+        {
+          "source": "medRxiv",
+          "title": "Can we rely on perceived exertion to assess resistance training intensity in geriatric rehabili-tation? Test-retest reliability and construct validity of patient-rated perceived exertion",
+          "titleZh": "我们能否依靠主观用力感觉评估老年康复中的抗阻训练强度？"
+        },
+        {
+          "source": "medRxiv",
+          "title": "Perceived and Performance Fatigability, and Their Associations With Metacognitive Beliefs, in Older Veterans with Post-COVID-19 Fatigue",
+          "titleZh": "老年长新冠疲劳退伍军人的感知与表现性疲劳及其与元认知信念的关系"
         },
         {
           "source": "PubMed",
           "journal": "Disability and rehabilitation",
-          "title": "Excessive daytime sleepiness across rehabilitation populations: a proposed cross-diagnostic screening framework.",
-          "titleZh": "康复人群中的日间过度嗜睡：跨诊断筛查框架构想"
+          "title": "Research structure and emerging frontiers of the ICF generic qualifier and ICF-based measurement tools: a bibliometric analysis (2002-2025).",
+          "titleZh": "ICF通用限定符及测量工具的研究结构与新兴前沿：文献计量学分析（2002-2025）"
         }
       ],
-      "heat": 2.2,
-      "themeZh": "多发性硬化症步态平衡与康复护理评估",
-      "themeEn": "Gait balance and rehabilitation in multiple sclerosis"
+      "heat": 2.11,
+      "themeZh": "老年人群步态分析与跌倒风险评估",
+      "themeEn": "Gait Analysis and Fall Risk in Older Adults"
     }
   ],
   "items": [
+    {
+      "id": "news-1796851329236-3",
+      "title": "Effects of exercise-based interventions on fall-related risk factors in older adults with knee osteoarthritis: A systematic review and meta-analysis.",
+      "summary": "A systematic review and meta-analysis of 24 randomized controlled trials found that exercise significantly improved fall-related risk factors (SMD=0.45), balance (SMD=0.58), and reduced knee pain (SMD=0.43) in older adults with knee osteoarthritis.",
+      "category": "geriatric",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43153902/",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "firstSeen": "2026-12-09T21:22:09.236Z",
+      "curatedScore": 92,
+      "curatedReason": "别再让膝骨关节炎患者光顾着静养了：这篇包含24个RCT的高质量证据表明，针对性运动能实打实地改善平衡（SMD=0.58）并缓解疼痛（SMD=0.43）。立刻把抗阻与多组分运动写进处方，这是对抗跌倒风险最硬核的解法。",
+      "titleZh": "运动干预对膝骨关节炎老年人跌倒相关危险因素影响的系统综述与Meta分析",
+      "summaryZh": "一项纳入24项随机对照试验的系统综述与Meta分析发现，运动显著改善了膝骨关节炎老年人的跌倒相关风险因素（SMD=0.45）与平衡能力（SMD=0.58），并减轻了膝痛（SMD=0.43）。",
+      "curatedReasonEn": "Stop telling knee OA patients to rest: this high-level synthesis of 24 RCTs proves that structured exercise delivers clinically meaningful gains in balance (SMD=0.58) and pain reduction (SMD=0.43). Make resistance and multicomponent training non-negotiable parts of your prescription to drop fall risk.",
+      "limitation": "纳入研究之间存在实质性统计学异质性，证据等级为低至中等。",
+      "limitationEn": "Substantial statistical heterogeneity and low-to-moderate certainty of evidence.",
+      "tags": [
+        "research",
+        "knee",
+        "geriatric"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "Physiotherapy"
+    },
+    {
+      "id": "news-1797258821399-0",
+      "title": "Effectiveness of dynamic neuromuscular stabilization exercises on clinical variables in postoperative rehabilitation of patients with lumbar disc herniation: a randomized controlled trial.",
+      "summary": "An 8-week dynamic neuromuscular stabilization randomized controlled trial in postoperative lumbar disc herniation patients showed significant improvements in disability (ODI), pain, and physical activity levels compared to standard care.",
+      "category": "orthopedic",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43181767/",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "firstSeen": "2026-12-14T14:33:41.399Z",
+      "curatedScore": 90,
+      "curatedReason": "这项8周的动态神经肌肉稳定训练（DNS）RCT显示，腰椎间盘突出症术后患者的残疾程度和疼痛显著降低。建议将核心稳定性与膈肌呼吸整合进术后早期康复方案中。",
+      "titleZh": "动态神经肌肉稳定训练对腰椎间盘突出症术后患者康复效果的随机对照试验",
+      "summaryZh": "一项针对腰椎间盘突出症术后患者的随机对照试验显示，8周动态神经肌肉稳定训练显著降低了患者的功能障碍与疼痛，并提高了身体活动水平。",
+      "curatedReasonEn": "This randomized controlled trial demonstrates that an 8-week dynamic neuromuscular stabilization program significantly reduces disability and pain while improving physical activity in postoperative lumbar disc herniation patients. Integrate core stability and diaphragmatic breathing into early post-op protocols.",
+      "limitation": "单中心研究且随访周期较短。",
+      "limitationEn": "Single-center design with a relatively short follow-up period.",
+      "tags": [
+        "research",
+        "spine"
+      ],
+      "studyDesign": "RCT",
+      "journal": "BMC musculoskeletal disorders"
+    },
+    {
+      "id": "news-1796851945896-5",
+      "title": "Relationship between physical activity and stem cell production: A systematic review.",
+      "summary": "A systematic review of 19 articles found that increased physical activity through endurance or resistance training is associated with enhanced stem cell production and mobilization across children, adults, and the elderly.",
+      "category": "geriatric",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43157347/",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "firstSeen": "2026-12-09T21:32:25.896Z",
+      "curatedScore": 85,
+      "curatedReason": "这篇系统综述表明，规律的有氧与抗阻运动可跨年龄段促进干细胞的生成与动员。建议为老年患者常规处方基于FITT原则的渐进式运动方案，以支持组织修复与健康老龄化。",
+      "titleZh": "身体活动与干细胞生成关系的系统综述",
+      "summaryZh": "一项纳入19篇文章的系统综述发现，无论是耐力训练还是抗阻训练，增加身体活动均可促进儿童、成人及老年人群的干细胞生成与动员。",
+      "curatedReasonEn": "This systematic review demonstrates that regular physical activity enhances stem cell production and mobilization across the lifespan. Prescribe progressive aerobic and resistance exercise based on FITT principles to stimulate tissue repair mechanisms in older adults.",
+      "limitation": "纳入研究所采用的干预方案与干细胞检测指标存在异质性。",
+      "limitationEn": "Inclusion of heterogeneous exercise protocols and stem cell measurement techniques.",
+      "tags": [
+        "research",
+        "geriatric"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "The South African journal of physiotherapy"
+    },
+    {
+      "id": "news-1798072231845-26",
+      "title": "Effects of Zehn-e Khodyar, a Gamified Mobile Self-Management Intervention, on Cognitive Function and Self-Management in Adults with Mild Cognitive Impairment: A Randomized Controlled Trial",
+      "summary": "A randomized controlled trial evaluated the effects of a gamified mobile self-management intervention on cognitive function and self-management in adults with mild cognitive impairment.",
+      "category": "geriatric",
+      "source": "Archives of PM&R",
+      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01031-2/fulltext?rss=yes",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeen": "2026-12-24T00:30:31.845Z",
+      "curatedScore": 84,
+      "curatedReason": "这项RCT显示 gamified 移动端自我管理干预可改善轻度认知障碍（MCI）患者的认知功能。对于有痴呆风险的MCI患者，可将数字认知工具作为传统非药物康复的辅助手段。",
+      "titleZh": "游戏化移动自我管理干预对轻度认知障碍成人认知与自我管理影响的随机对照试验",
+      "summaryZh": "一项随机对照试验评估了游戏化移动自我管理干预对轻度认知障碍成人认知功能与自我管理的影响。",
+      "curatedReasonEn": "This randomized controlled trial shows that a gamified mobile self-management intervention improves cognitive function and self-management in adults with mild cognitive impairment. Consider digital cognitive tools as a useful adjunct in non-pharmacological MCI management.",
+      "limitation": "干预主要集中在数字认知自我管理，长期临床转归仍需验证。",
+      "limitationEn": "Intervention focused on digital cognitive self-management with long-term clinical outcomes requiring further verification.",
+      "tags": [
+        "research",
+        "geriatric"
+      ],
+      "studyDesign": "RCT",
+      "journal": "Archives of Physical Medicine and Rehabilitation",
+      "tech": true
+    },
+    {
+      "id": "news-1797456769270-0",
+      "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
+      "summary": "Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction.",
+      "category": "orthopedic",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43193260/",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeen": "2026-12-16T19:04:13.886Z",
+      "curatedScore": 82,
+      "curatedReason": "这项针对前交叉韧带重建术后年轻成人的研究表明，监督下运动疗法联合健康教育在术后4个月改善了患者报告的膝关节结局。对于术后康复期患者，应该将规范的监督式运动处方作为核心干预手段。",
+      "titleZh": "监督下运动疗法联合教育改善前交叉韧带重建术后患者的膝关节结局",
+      "summaryZh": "监督下的运动疗法联合教育改善了前交叉韧带重建术后持续存在膝关节问题年轻成人在4个月时的患者报告膝关节结局。",
+      "curatedReasonEn": "This trial shows that supervised exercise therapy combined with education improves patient-reported knee outcomes at 4 months post-ACL reconstruction. Incorporate structured supervised exercise programs into standard post-operative rehabilitation protocols.",
+      "limitation": "随访时间较短，且局限于前交叉韧带重建术后的年轻成人人群。",
+      "limitationEn": "The follow-up period is relatively short and restricted to young adults after anterior cruciate ligament reconstruction.",
+      "tags": [
+        "research",
+        "knee"
+      ],
+      "studyDesign": "述评",
+      "journal": "Journal of physiotherapy"
+    },
+    {
+      "id": "news-1798072231845-3",
+      "title": "The lived experience of individuals with chronic multimorbid dizziness with a potential cervical contribution: an interpretative phenomenological analysis.",
+      "summary": "An interpretative phenomenological analysis of ten adults with chronic multimorbid dizziness and potential cervical contributions identified diagnostic uncertainty and fragmented care as key amplifiers of lived disability.",
+      "category": "neurological",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43232260/",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeen": "2026-12-24T00:30:31.845Z",
+      "curatedScore": 72,
+      "curatedReason": "这项质性研究揭示了伴颈椎源性眩晕的慢性多病因眩晕患者的真实体验。临床上应重视患者的疾病不确定感，通过跨学科协作与解释性沟通来降低由症状带来的主观残疾。",
+      "titleZh": "伴颈椎成分的慢性多病因眩晕患者之真实体验：一项解释性现象学分析",
+      "summaryZh": "一项针对伴颈椎潜在成分的慢性多病因眩晕患者的解释性现象学分析表明，诊断的不确定感与碎片化护理会加剧患者的主观残疾体验。",
+      "curatedReasonEn": "This phenomenological analysis explores the lived experience of patients with chronic dizziness and potential cervical contributions. Address diagnostic uncertainty through coordinated interdisciplinary care and clear explanations to mitigate perceived disability.",
+      "limitation": "定性研究样本量小且依赖患者主观访谈，无法直接推导因果关系。",
+      "limitationEn": "Small qualitative sample relying on subjective accounts, limiting causal inference.",
+      "tags": [
+        "research",
+        "vestibular"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Disability and rehabilitation"
+    },
+    {
+      "id": "news-1797258821400-1",
+      "title": "High-grade Obturator Externus Myotendinous Injury in an Active Soccer Player: A Case Report.",
+      "summary": "A case report of a semi-professional soccer player with a high-grade obturator externus myotendinous injury who successfully returned to sport following a structured physical therapy regimen focusing on hip rotators.",
+      "category": "sports",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43182009/",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "firstSeen": "2026-12-14T14:33:41.400Z",
+      "curatedScore": 70,
+      "curatedReason": "这篇个案报告展示了足球运动员闭孔外肌高等级肌腱损伤的康复路径。在处理非典型腹股沟痛时，需将闭孔外肌损伤纳入鉴别诊断，并采用渐进式旋转负荷训练。",
+      "titleZh": "足球运动员高等级闭孔外肌肌腱损伤个案报告",
+      "summaryZh": "报道了一名半职业足球运动员发生高等级闭孔外肌肌腱损伤，通过以髋部旋转肌群为主的结构化物理治疗成功重返赛场的个案。",
+      "curatedReasonEn": "This case report details the successful rehabilitation of a high-grade obturator externus myotendinous injury in a soccer player. Consider rare deep hip rotator injuries in atypical groin pain presentations and utilize progressive rotational loading.",
+      "limitation": "个案报告证据等级较低，无法外推至大众人群。",
+      "limitationEn": "Single case report with inherently low generalizability.",
+      "tags": [
+        "research",
+        "hip"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "American journal of physical medicine & rehabilitation"
+    },
+    {
+      "id": "news-1798072231845-5",
+      "title": "Experiences and Perceptions of Children with Functional Neurologic Disorder Regarding Physical Therapy Services Across the Continuum of Care.",
+      "summary": "A qualitative phenomenological study of nine children with functional neurologic disorder revealed life-altering impacts and identified care gaps and a desire for consistent physical therapy across settings.",
+      "category": "pediatric",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230541/",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeen": "2026-12-24T00:30:31.845Z",
+      "curatedScore": 70,
+      "curatedReason": "这项针对儿童功能性神经障碍（FND）的质性研究表明，患者高度期望获得跨急诊与门诊的连贯物理治疗支持。临床治疗中需倾听患儿诉求，提升FND专项康复的针对性。",
+      "titleZh": "儿童功能性神经障碍患者对全疗程物理治疗服务的体验与认知",
+      "summaryZh": "一项针对9名功能性神经障碍儿童的质性现象学研究表明，该疾病改变了患儿生活，且其对跨急性期与门诊的物理治疗连续性及针对性有明确诉求。",
+      "curatedReasonEn": "This qualitative study explores the perspectives of children with functional neurologic disorder regarding physical therapy. Incorporate patient-centered communication and ensure care continuity across acute and outpatient settings for pediatric FND.",
+      "limitation": "小样本定性研究，患儿年龄跨度较大。",
+      "limitationEn": "Small qualitative sample with a wide pediatric age range.",
+      "tags": [
+        "research",
+        "pediatric"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "Physical & occupational therapy in pediatrics"
+    },
     {
       "id": "news-1797087335519-2",
       "title": "Effectiveness of Joint Mobilization in Patients with Musculoskeletal Thoracic Pain: A Systematic Review and Meta-Analysis.",
@@ -608,29 +766,6 @@
         "geriatric"
       ],
       "studyDesign": "观察研究"
-    },
-    {
-      "id": "news-1797456769270-0",
-      "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
-      "summary": "Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction.",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43193260/",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "firstSeen": "2026-12-16T19:04:13.886Z",
-      "curatedScore": 82,
-      "curatedReason": "这项针对前交叉韧带重建术后年轻成人的研究表明，监督下运动疗法联合健康教育在术后4个月改善了患者报告的膝关节结局。对于术后康复期患者，应该将规范的监督式运动处方作为核心干预手段。",
-      "titleZh": "监督下运动疗法联合教育改善前交叉韧带重建术后患者的膝关节结局",
-      "summaryZh": "监督下的运动疗法联合教育改善了前交叉韧带重建术后持续存在膝关节问题年轻成人在4个月时的患者报告膝关节结局。",
-      "curatedReasonEn": "This trial shows that supervised exercise therapy combined with education improves patient-reported knee outcomes at 4 months post-ACL reconstruction. Incorporate structured supervised exercise programs into standard post-operative rehabilitation protocols.",
-      "limitation": "随访时间较短，且局限于前交叉韧带重建术后的年轻成人人群。",
-      "limitationEn": "The follow-up period is relatively short and restricted to young adults after anterior cruciate ligament reconstruction.",
-      "tags": [
-        "research",
-        "knee"
-      ],
-      "studyDesign": "述评",
-      "journal": "Journal of physiotherapy"
     },
     {
       "id": "news-1798025944616-20",
@@ -1935,164 +2070,6 @@
       "studyDesign": "系统综述",
       "journal": "Journal of NeuroEngineering and Rehabilitation",
       "tech": true
-    },
-    {
-      "id": "news-1797370322015-0",
-      "title": "Refining a national dataset for audit of stroke rehabilitation in acute hospitals in Ireland: a mixed-methods study.",
-      "summary": "A mixed-methods consensus study refined the Irish National Stroke Audit dataset, retaining 10 items, revising 44, and adding 27 new indicators such as post-stroke fatigue and rehabilitation timing.",
-      "category": "neurological",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43190300/",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "firstSeen": "2026-12-15T21:32:02.015Z",
-      "curatedScore": 76,
-      "curatedReason": "爱尔兰全国卒中审计纳入了疲劳管理与康复时机等 27 项新指标。急性期物理治疗科应建立标准化数据采集，将早期转诊和 caregiver 教育纳入日常质控。",
-      "titleZh": "爱尔兰修订全国急性卒中康复审计数据集：一项混合方法研究",
-      "summaryZh": "一项混合方法共识研究修订了爱尔兰国家卒中审计数据集，保留10项、修订44项，并增设了术后疲劳和康复启动时间等27项新指标。",
-      "curatedReasonEn": "The Irish National Stroke Audit has integrated 27 new items, including post-stroke fatigue and rehabilitation timing. Acute stroke care providers should prioritize standardized data collection and routine audit adherence.",
-      "limitation": "基于专家共识与德尔菲法，未直接评估临床干预对患者预后的长期因果效应。",
-      "limitationEn": "Based on expert consensus and Delphi methods without direct evaluation of long-term patient health outcomes.",
-      "tags": [
-        "policy",
-        "stroke",
-        "workforce"
-      ],
-      "journal": "Disability and rehabilitation"
-    },
-    {
-      "id": "news-1797370322017-19",
-      "title": "Dorsolateral prefrontal to premotor cortex connectivity predicts movement-evoked chronic musculoskeletal pain",
-      "summary": "An observational study of 54 knee osteoarthritis patients using fNIRS during a 6-minute walk test demonstrated that movement-evoked pain is associated with dlPFC-PMC connectivity changes, whereas resting pain relates to sensorimotor alterations.",
-      "category": "orthopedic",
-      "source": "medRxiv",
-      "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370260v1?rss=1",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "firstSeen": "2026-12-15T21:32:02.017Z",
-      "curatedScore": 73,
-      "curatedReason": "膝骨关节炎患者在运动诱发痛（MEP）时表现出背外侧前额叶与前运动皮层的连接改变。在解读患者运动耐受时，需区分静息痛与动态功能脑网络机制的不同。",
-      "titleZh": "膝骨关节炎患者运动诱发痛的脑皮层功能连接机制",
-      "summaryZh": "一项针对 54 名膝骨关节炎患者的观察性研究显示，运动诱发痛与背外侧前额叶和前运动皮层连接改变相关，而静息痛则与感觉运动皮层改变相关。",
-      "curatedReasonEn": "Movement-evoked pain in knee osteoarthritis is associated with dlPFC-PMC functional connectivity changes, differing from resting pain mechanisms. Evaluate dynamic pain triggers beyond static rest assessments.",
-      "limitation": "样本量较小（54例膝骨关节炎患者），且为单次步行测试的横断面脑功能成像。",
-      "limitationEn": "Small sample size of 54 knee osteoarthritis patients with cross-sectional functional neuroimaging during a single walking test.",
-      "tags": [
-        "research",
-        "knee",
-        "spine"
-      ],
-      "studyDesign": "观察研究"
-    },
-    {
-      "id": "news-1797370322017-18",
-      "title": "Greater discouragement about the future is associated with greater walking difficulty than expected from mobility assessments after stroke: an observational study",
-      "summary": "An observational study of 176 stroke survivors found that 37.5% demonstrated discordance between perceived and objective walking difficulty, with future discouragement significantly associated with underestimating walking ability (OR 0.38, 95% CI 0.21 to 0.70).",
-      "category": "neurological",
-      "source": "medRxiv",
-      "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.13.26370372v1?rss=1",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "firstSeen": "2026-12-15T21:32:02.017Z",
-      "curatedScore": 72,
-      "curatedReason": "37.5% 的卒中患者存在主观步行困难与客观步行能力的不一致。对表现出未来绝望感的患者，需警惕其低估自身步行功能，应结合情绪状态评估制定康复目标。",
-      "titleZh": "卒中后主观步行困难与客观评估的不一致性：情绪因素的影响",
-      "summaryZh": "一项针对 176 名卒中幸存者的观察性研究发现，37.5% 的患者主观步行困难与客观评估存在不一致，对未来的绝望感显著增加低估步行能力的风险（OR 0.38，95% CI 0.21 至 0.70）。",
-      "curatedReasonEn": "Discordance between perceived and objective walking difficulty occurs in 37.5% of stroke survivors, with future discouragement linked to underestimation. Address psychological barriers alongside physical mobility assessments.",
-      "limitation": "观察性研究设计，样本量为 176 例，且未进行长期前瞻性随访。",
-      "limitationEn": "Observational design with 176 participants and lack of long-term prospective follow-up.",
-      "tags": [
-        "research",
-        "stroke"
-      ],
-      "studyDesign": "观察研究"
-    },
-    {
-      "id": "news-1797339223379-1",
-      "title": "Exploring dietary practices and nutrition-related experiences among people living with multiple sclerosis: a qualitative study.",
-      "summary": "A qualitative study involving 32 adults with MS revealed limited access to MS-specific nutrition information and a tendency for patients to experiment with diets. Findings underscore the need for integrated dietitians in MS care.",
-      "category": "neurological",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43186072/",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "firstSeen": "2026-12-15T12:53:43.379Z",
-      "curatedScore": 75,
-      "curatedReason": "MS 患者在饮食营养上面临巨大盲区，康复团队必须把营养师纳入多学科协作中。不要只盯着运动功能恢复，把患者的饮食自我管理抓起来。",
-      "titleZh": "多发性硬化症患者的饮食习惯和营养相关经验探索：一项定性研究",
-      "titleEn": "Exploring dietary practices and nutrition-related experiences among people living with multiple sclerosis: a qualitative study.",
-      "summaryZh": "一项涉及 32 名多发性硬化症（MS）患者的定性研究发现，患者普遍缺乏 MS 特异性的营养信息，并倾向于自行尝试饮食调整。研究强调了在 MS 护理中整合临床营养师的必要性。",
-      "curatedReasonEn": "This qualitative study highlights the significant unmet need for evidence-based nutrition guidance among individuals with multiple sclerosis (MS). It suggests that rehabilitation teams should integrate dietitians to provide tailored consultations and develop accessible nutrition platforms to support self-management.",
-      "tags": [
-        "research",
-        "neurological"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "Disability and rehabilitation"
-    },
-    {
-      "id": "news-1797283954453-20",
-      "title": "High-intensity focused ultrasound ablation with the Neurolyser XR device of medial branch nerves for the treatment of lumbar zygapophyseal joint pain: a randomized, double-blinded, sham-controlled study",
-      "summary": "A multicenter trial with participants with lumbar facet pain found that Neurolyser XR HIFU ablation achieved a 53% responder rate at 6 months compared with 21% in the sham group, yielding an odds ratio of 4.3 (95% CI 1.6 to 11.9; p=0.004).",
-      "category": "manual-modality",
-      "source": "BJSM",
-      "sourceUrl": "https://rapm.bmj.com/content/early/2026/12/07/rapm-2025-107555",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "firstSeen": "2026-12-14T21:32:34.453Z",
-      "curatedScore": 88,
-      "curatedReason": "高强度聚焦超声（HIFU）神经消融显著提高了腰椎关节突关节痛的 6 个月有效率（53% 对 21%，OR 4.3），为难治性脊柱小关节痛提供了一个极具潜力的非侵入性微创介入选择。",
-      "titleZh": "使用Neurolyser XR设备对内侧支进行高强度聚焦超声消融治疗腰椎关节突关节痛：一项随机双盲假对照研究",
-      "summaryZh": "一项针对腰椎小关节痛患者的多中心试验发现，Neurolyser XR HIFU消融在6个月时的有效率为53%，而假对照组为21%，比值比为4.3（95% CI 1.6至11.9；p=0.004）。",
-      "curatedReasonEn": "High-intensity focused ultrasound (HIFU) ablation of medial branch nerves significantly improves six-month responder rates for lumbar zygapophyseal joint pain (53% vs 21%, OR 4.3). Consider this non-invasive intervention for refractory facet-mediated pain.",
-      "limitation": "允许非应答者在 1 至 3 个月时进行交叉（66.7% 转入有创组），可能对远期盲法和对照组数据产生混杂。",
-      "limitationEn": "High crossover rate in non-responders (66.7% moving to active) potentially unblinding long-term comparative endpoints.",
-      "tags": [
-        "research",
-        "spine",
-        "manual-modality"
-      ],
-      "studyDesign": "RCT",
-      "journal": "British Journal of Sports Medicine"
-    },
-    {
-      "id": "news-1797283954452-3",
-      "title": "Oz-anode/Fpzcathode Transcranial Direct Current Stimulation for Dysphagia after brainstem infarction: A randomized Sham-Controlled Trial with Geniohyoid Ultrasonography.",
-      "summary": "A randomized trial found that adding Oz-anode/Fpz-cathode tDCS to swallowing rehabilitation improved MMASA scores by 2.55 points (95% CI 0.52 to 4.58; P=0.015) and increased geniohyoid velocity after brainstem infarction.",
-      "category": "neurological",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43182801/",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "firstSeen": "2026-12-14T21:32:34.452Z",
-      "curatedScore": 85,
-      "curatedReason": "联合 Oz 阳极/Fpz 阴极 tDCS 可显著提升脑干梗死后吞咽障碍患者的短期 MMASA 评分（组间差 2.55 分）及舌骨运动速度。若你在处理难治性延髓麻痹吞咽障碍，可将此神经调控方案纳入早期尝试。",
-      "titleZh": "Oz阳极/Fpz阴极经颅直流电刺激治疗脑干梗死后吞咽障碍：一项联合舌骨超声的随机假对照试验",
-      "summaryZh": "一项随机试验发现，在吞咽康复中加入Oz阳极/Fpz阴极tDCS可使脑干梗死患者的MMASA评分提高2.55分（95% CI 0.52至4.58；P=0.015），并增加舌骨运动速度。",
-      "curatedReasonEn": "Adding Oz-anode/Fpz-cathode tDCS to dysphagia therapy significantly improves short-term MMASA scores by 2.55 points and geniohyoid velocity after brainstem infarction. Consider this neuromodulation adjunct for refractory post-stroke swallowing dysfunction.",
-      "limitation": "单中心小样本且随访仅两周，运动持续时间结果不够一致。",
-      "limitationEn": "Single-center pilot trial with a short two-week follow-up and inconsistent movement duration findings.",
-      "tags": [
-        "research",
-        "stroke",
-        "neurological"
-      ],
-      "studyDesign": "RCT",
-      "journal": "NeuroRehabilitation"
-    },
-    {
-      "id": "news-1797283954453-21",
-      "title": "Changes to Medicare Provider Enrollment and Revocation: What PTs Need to Know",
-      "summary": "CMS finalized broad Medicare provider enrollment and program integrity policies in the 2027 Home Health rule, effective January 1, 2027, altering criteria for provider revocation across participating practices.",
-      "category": "practice",
-      "source": "APTA",
-      "sourceUrl": "https://www.apta.org/article/2026/12/14/changes-to-medicare-provider-enrollment-and-revocation-what-pts-need-to-know",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "firstSeen": "2026-12-14T21:32:34.453Z",
-      "curatedScore": 79,
-      "curatedReason": "CMS 将于 2027 年 1 月 1 起实施更严格的医疗保险提供者注册与撤销新规。若你在美国独立开诊或经营诊所，务必核对资质合规标准以防执业资格被撤销。",
-      "titleZh": "医疗保险提供者注册与撤销规则的变更：物理治疗师需要了解的内容",
-      "summaryZh": "CMS在2027年家庭健康最终规则中敲定了广泛的医疗保险提供者注册和项目完整性政策，自2027年1月1日起生效，改变了参与诊所提供者资格被撤销的标准。",
-      "curatedReasonEn": "CMS is implementing stricter Medicare provider enrollment and revocation rules starting January 1, 2027. Review compliance policies immediately if you own or operate a therapy practice participating in Medicare.",
-      "tags": [
-        "policy",
-        "reimbursement",
-        "regulation"
-      ]
     }
   ]
 }
