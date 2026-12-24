@@ -1,0 +1,97 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-24T21:32:42.090Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Pelvic Floor Muscle-Centered Stabilization Exercises for Women With Pelvic Girdle Pain: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235523/",
+      "motif": "pelvis",
+      "motifNamedIn": "claim",
+      "motifDrafted": "pelvis",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "pelvis",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "pelvis",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Appraisal of Clinical Practice Guideline: 2026 Guideline for adult stroke rehabilitation and recovery: a guideline from the American Heart Association and American Stroke Association.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234658/",
+      "motif": "clinician",
+      "motifDrafted": "clinician",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "clinician"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Effects of Zehn-e Khodyar, a Gamified Mobile Self-Management Intervention, on Cognitive Function and Self-Management in Adults with Mild Cognitive Impairment: A Randomized Controlled Trial",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01031-2/fulltext?rss=yes",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "app",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 2,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "World Health Organization recommended physical activity: Association with fatigue, depressive symptoms, and sleep disturbances more than 1 year after stroke.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237260/",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Functional Ambulation Category-stratified descriptive values and predictors of 6-minute walk test distance in patients with chronic stroke: A multicenter cross-sectional study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235918/",
+      "motif": "walker",
+      "motifNamedIn": "claim",
+      "motifDrafted": "walker",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "walker",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}

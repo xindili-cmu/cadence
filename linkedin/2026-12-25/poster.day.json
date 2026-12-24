@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-25",
+  "lead": {
+    "categoryId": "orthopedic",
+    "claim": "Pelvic floor exercises ease pregnancy-related girdle pain.",
+    "context": "A meta-analysis of 8 randomized controlled trials with 446 women evaluated pelvic floor muscle-centered stabilization exercises for pregnancy-related pelvic girdle pain.",
+    "journal": "AJPM&R",
+    "motif": "pelvis",
+    "signal": 90,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235523/"
+  },
+  "supporting": [
+    {
+      "categoryId": "neurological",
+      "claim": "Updated AHA/ASA stroke guidelines establish new benchmarks for practice pathways.",
+      "context": "This appraisal reviews the 2026 American Heart Association and American Stroke Association guideline for adult stroke rehabilitation and recovery to highlight key clinical updates.",
+      "journal": "Journal of physiotherapy",
+      "motif": "clinician",
+      "signal": 88,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234658/"
+    },
+    {
+      "categoryId": "geriatric",
+      "claim": "A mobile self-management app improves cognition in mild cognitive impairment.",
+      "context": "A randomized controlled trial evaluated the effects of a gamified mobile self-management intervention on cognitive function and self-management in adults with mild cognitive impairment.",
+      "journal": "Archives of PM&R",
+      "motif": "brain",
+      "tech": true,
+      "signal": 84,
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01031-2/fulltext?rss=yes"
+    },
+    {
+      "categoryId": "neurological",
+      "claim": "Poststroke fatigue links to missing activity goals.",
+      "context": "A cross-sectional survey of 160 community-dwelling individuals at least one year poststroke explored associations between WHO physical activity recommendations and fatigue.",
+      "journal": "PM&R",
+      "motif": "brain",
+      "signal": 78,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237260/"
+    },
+    {
+      "categoryId": "neurological",
+      "claim": "Balance, BMI, and motor recovery predict walking distance in chronic stroke.",
+      "context": "A multicenter cross-sectional study of 341 chronic stroke patients established Functional Ambulation Category-stratified six-minute walk test distances and identified predictors of walking distance.",
+      "journal": "PM&R",
+      "motif": "walker",
+      "signal": 78,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235918/"
+    }
+  ]
+}
