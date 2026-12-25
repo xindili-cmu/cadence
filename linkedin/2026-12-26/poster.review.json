@@ -1,0 +1,104 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-25T21:32:50.975Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Whole-Body Vibration Training Combined With Other Rehabilitation Programs for Lower Limb Recovery in Stroke Patients: A Network Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241274/",
+      "motif": "balance",
+      "motifNamedIn": "claim",
+      "motifDrafted": "balance",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "balance",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Intermittent theta burst stimulation on the cerebellar Hemisphere to imprOve Post-stroke cognitivE impairment (HOPE): a multicentre randomised controlled double-blind trial",
+      "url": "https://svn.bmj.com/content/early/2026/12/22/svn-2026-005263",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Load asymmetry persists despite physical activity and symmetry intervention after total knee arthroplasty: A secondary analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240222/",
+      "motif": "knee",
+      "motifNamedIn": "claim",
+      "motifDrafted": "knee",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "knee",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "knee",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Baseline psychosocial factors do not predict recovery following an education and exercise program for people with persistent low back pain: A prognostic modelling analysis of the prospective UPLIFT cohort.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240284/",
+      "motif": "spine",
+      "motifNamedIn": "claim",
+      "motifDrafted": "spine",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "spine",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "spine",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Association Among Upper-limb Motor Deficits in Hemiparetic Stroke.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241277/",
+      "motif": "armtherapy",
+      "motifNamedIn": "claim",
+      "motifDrafted": "armtherapy",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "armtherapy",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}

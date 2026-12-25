@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-26",
+  "lead": {
+    "categoryId": "neurological",
+    "claim": "Combine vibration with Pilates or VR for post-stroke balance.",
+    "context": "Why this matters: A network meta-analysis of 37 trials evaluated whole-body vibration combined with other rehabilitation programs for lower limb recovery after stroke.",
+    "journal": "AJPM&R",
+    "motif": "balance",
+    "tech": true,
+    "signal": 88,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241274/"
+  },
+  "supporting": [
+    {
+      "categoryId": "neurological",
+      "claim": "Does cerebellar iTBS improve post-stroke cognition?",
+      "context": "Why this matters: A multicenter randomized trial protocol evaluates early contralesional cerebellar iTBS for post-stroke cognitive impairment over 90 days.",
+      "journal": "British Journal of Sports Medicine",
+      "motif": "brain",
+      "signal": 82,
+      "url": "https://svn.bmj.com/content/early/2026/12/22/svn-2026-005263"
+    },
+    {
+      "categoryId": "orthopedic",
+      "claim": "Symmetry training fails to fix load asymmetry after knee replacement.",
+      "context": "Why this matters: A secondary analysis of a pilot trial examined whether a symmetry intervention improved load asymmetry compared to standard rehabilitation.",
+      "journal": "Clin Biomech",
+      "motif": "knee",
+      "signal": 76,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240222/"
+    },
+    {
+      "categoryId": "orthopedic",
+      "claim": "Ignore baseline psychosocial flags when selecting back pain patients.",
+      "context": "Why this matters: A prospective cohort study evaluated whether baseline psychosocial factors predicted outcomes following a back pain education and exercise program.",
+      "journal": "Musculoskeletal science & practice",
+      "motif": "spine",
+      "signal": 75,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240284/"
+    },
+    {
+      "categoryId": "neurological",
+      "claim": "Upper-limb impairment in stroke is tied to abnormal synergy and reflexes.",
+      "context": "This observational study examined how arm lifting and holding difficulty relates to synergistic biceps activation, stretch-reflex amplitude, and Fugl-Meyer scores in chronic stroke survivors.",
+      "journal": "AJPM&R",
+      "motif": "armtherapy",
+      "signal": 75,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241277/"
+    }
+  ]
+}

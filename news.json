@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25T21:23:13.920Z",
+    "lastUpdated": "2026-12-25T21:32:35.045Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -15,26 +15,43 @@
   },
   "hotTopics": [
     {
-      "id": "news-1798213818720-3",
-      "title": "Whole-Body Vibration Training Combined With Other Rehabilitation Programs for Lower Limb Recovery in Stroke Patients: A Network Meta-Analysis.",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43241274/",
-      "category": "neurological",
+      "id": "news-1797258821399-0",
+      "title": "Effectiveness of dynamic neuromuscular stabilization exercises on clinical variables in postoperative rehabilitation of patients with lumbar disc herniation: a randomized controlled trial.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43181767/",
+      "category": "orthopedic",
       "publishedAt": "2026-12-25T00:00:00.000Z",
-      "sourceCount": 9,
+      "sourceCount": 8,
       "sources": [
+        "BMC musculoskeletal disorders",
+        "Gait & posture",
+        "BMC Sports Science, Medicine and Rehabilitation",
         "American journal of physical medicine & rehabilitation",
         "Clinical rehabilitation",
         "Neurorehabilitation and neural repair",
-        "Physiotherapy theory and practice",
-        "medRxiv",
-        "Disability and rehabilitation",
-        "NeuroRehabilitation",
-        "Archives of Physical Medicine and Rehabilitation",
-        "Archives of physical medicine and rehabilitation"
+        "British Journal of Sports Medicine",
+        "Physiotherapy theory and practice"
       ],
-      "tag": "stroke",
+      "tag": "spine",
       "kind": "theme",
       "members": [
+        {
+          "source": "PubMed",
+          "journal": "BMC musculoskeletal disorders",
+          "title": "Effectiveness of dynamic neuromuscular stabilization exercises on clinical variables in postoperative rehabilitation of patients with lumbar disc herniation: a randomized controlled trial.",
+          "titleZh": "动态神经肌肉稳定训练对腰椎间盘突出症术后患者康复效果的随机对照试验"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Gait & posture",
+          "title": "Effects of dynamic neuromuscular stabilization on anticipatory postural adjustments, trunk control, and pulmonary function in patients with subacute stroke: A randomized controlled trial.",
+          "titleZh": "动态神经肌肉稳定训练对亚急性卒中患者预期性姿势调整、躯干控制及肺功能的影响：随机对照试验"
+        },
+        {
+          "source": "BMC Sports Sci Med Rehabil",
+          "journal": "BMC Sports Science, Medicine and Rehabilitation",
+          "title": "Acute effects of diaphragmatic breathing, suboccipital release, and static stretching on hamstring flexibility and functional performance in soccer players: a randomized crossover trial",
+          "titleZh": "膈肌呼吸、枕下肌释放和静态拉伸对足球运动员腘绳肌柔韧性及功能表现急性影响的随机交叉试验"
+        },
         {
           "source": "PubMed",
           "journal": "American journal of physical medicine & rehabilitation",
@@ -54,10 +71,62 @@
           "titleZh": "小脑蚓部间歇性Theta爆发刺激治疗卒中后平衡功能障碍：一项随机对照试验"
         },
         {
+          "source": "BJSM",
+          "journal": "British Journal of Sports Medicine",
+          "title": "Intermittent theta burst stimulation on the cerebellar Hemisphere to imprOve Post-stroke cognitivE impairment (HOPE): a multicentre randomised controlled double-blind trial",
+          "titleZh": "小脑半球间歇性 theta 爆发刺激改善卒中后认知障碍（HOPE）：多中心随机对照双盲试验方案"
+        },
+        {
           "source": "PubMed",
           "journal": "Physiotherapy theory and practice",
           "title": "Balance training for fear of falling after stroke: a systematic review and meta-analysis.",
           "titleZh": "卒中后跌倒恐惧的平衡训练：系统综述与Meta分析"
+        }
+      ],
+      "heat": 5.86,
+      "themeZh": "核心稳定与神经肌肉康复训练",
+      "themeEn": "Neuromuscular stabilization and rehabilitation exercises"
+    },
+    {
+      "id": "news-1797810136752-19",
+      "title": "Hyperbaric oxygen therapy for cognitive impairment in patients with acquired brain injury: A systematic review and meta-analysis of randomized controlled trials.",
+      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01058-0/fulltext?rss=yes",
+      "category": "neurological",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "sourceCount": 6,
+      "sources": [
+        "Archives of Physical Medicine and Rehabilitation",
+        "NeuroRehabilitation",
+        "medRxiv",
+        "American journal of physical medicine & rehabilitation",
+        "Disability and rehabilitation",
+        "Archives of physical medicine and rehabilitation"
+      ],
+      "tag": "brain-injury",
+      "kind": "theme",
+      "members": [
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "Hyperbaric oxygen therapy for cognitive impairment in patients with acquired brain injury: A systematic review and meta-analysis of randomized controlled trials.",
+          "titleZh": "高压氧治疗获得性脑损伤后认知障碍：随机对照试验的系统综述与Meta分析"
+        },
+        {
+          "source": "PubMed",
+          "journal": "NeuroRehabilitation",
+          "title": "Therapeutic Ultrasound for Neurological Disorders: Mechanisms, Translational Evidence, and Emerging Clinical Applications.",
+          "titleZh": "神经系统疾病中的治疗性超声：机制、转化证据及新兴临床应用"
+        },
+        {
+          "source": "medRxiv",
+          "title": "Digital rhythm-based home intervention after acquired brain injury: A randomized controlled trial",
+          "titleZh": "获得性脑损伤后的数字节奏家庭干预：一项随机对照试验"
+        },
+        {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "A multicenter interpretable machine learning model for tracheostomy decannulation in patients with neurological disorders",
+          "titleZh": "神经系统疾病患者气管切开拔管的多中心可解释机器学习模型"
         },
         {
           "source": "PubMed",
@@ -78,6 +147,12 @@
         },
         {
           "source": "PubMed",
+          "journal": "Archives of physical medicine and rehabilitation",
+          "title": "Timing and Content of Rehabilitation in Critically Ill Patients with Acute Disorders of Consciousness: A Retrospective Cohort Study.",
+          "titleZh": "危重意识障碍患者康复时机与内容的队列研究"
+        },
+        {
+          "source": "PubMed",
           "journal": "NeuroRehabilitation",
           "title": "Post-Stroke Neuroprognostication: A Structured Narrative Review and Evidence Synthesis for Rehabilitation Practice.",
           "titleZh": "卒中后神经预后评估：康复实践的结构化叙述性综述与证据综合"
@@ -87,40 +162,11 @@
           "journal": "Disability and rehabilitation",
           "title": "From referral rates to statistical reliability: reporting inconsistencies in bed-substitution rehabilitation in acute stroke and neurology care-a comment on Trussell et al.'s study.",
           "titleZh": "从转诊率到统计可靠性：急性卒中和神经科护理中床位替代性康复的报告不一致性——评论 Trussell 等人的研究。"
-        },
-        {
-          "source": "Archives of PM&R",
-          "journal": "Archives of Physical Medicine and Rehabilitation",
-          "title": "Hyperbaric oxygen therapy for cognitive impairment in patients with acquired brain injury: A systematic review and meta-analysis of randomized controlled trials.",
-          "titleZh": "高压氧治疗获得性脑损伤后认知障碍：随机对照试验的系统综述与Meta分析"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Archives of physical medicine and rehabilitation",
-          "title": "Timing and Content of Rehabilitation in Critically Ill Patients with Acute Disorders of Consciousness: A Retrospective Cohort Study.",
-          "titleZh": "危重意识障碍患者康复时机与内容的队列研究"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Digital rhythm-based home intervention after acquired brain injury: A randomized controlled trial",
-          "titleZh": "获得性脑损伤后的数字节奏家庭干预：一项随机对照试验"
-        },
-        {
-          "source": "PubMed",
-          "journal": "NeuroRehabilitation",
-          "title": "Therapeutic Ultrasound for Neurological Disorders: Mechanisms, Translational Evidence, and Emerging Clinical Applications.",
-          "titleZh": "神经系统疾病中的治疗性超声：机制、转化证据及新兴临床应用"
-        },
-        {
-          "source": "Archives of PM&R",
-          "journal": "Archives of Physical Medicine and Rehabilitation",
-          "title": "A multicenter interpretable machine learning model for tracheostomy decannulation in patients with neurological disorders",
-          "titleZh": "神经系统疾病患者气管切开拔管的多中心可解释机器学习模型"
         }
       ],
-      "heat": 6.61,
-      "themeZh": "卒中后运动功能与平衡康复干预",
-      "themeEn": "Stroke Rehabilitation for Motor and Balance"
+      "heat": 4.4,
+      "themeZh": "获得性脑损伤与神经功能康复",
+      "themeEn": "Neurological rehabilitation for acquired brain injury"
     },
     {
       "id": "news-1798132866123-0",
@@ -212,9 +258,9 @@
           "titleZh": "术后患者对“医院体能床边运动”移动应用的体验：一项质性描述研究"
         }
       ],
-      "heat": 4.15,
-      "themeZh": "骨盆底与肌肉骨骼疼痛康复管理",
-      "themeEn": "Pelvic Floor and Musculoskeletal Pain Management"
+      "heat": 4.14,
+      "themeZh": "骨盆底与肌肉骨骼疼痛的运动康复",
+      "themeEn": "Exercise therapy for musculoskeletal and pelvic pain"
     },
     {
       "id": "news-1797456769270-0",
@@ -270,9 +316,9 @@
           "titleZh": "全膝关节置换术后物理活动与对称性干预未能消除负重不对称：一项二次分析"
         }
       ],
-      "heat": 2.6,
-      "themeZh": "前交叉韧带重建术后康复与功能评估",
-      "themeEn": "ACL Reconstruction Rehabilitation and Biomechanical Recovery"
+      "heat": 2.59,
+      "themeZh": "前交叉韧带重建术后运动康复与生物力学",
+      "themeEn": "Biomechanics and rehabilitation after ACL reconstruction"
     },
     {
       "id": "news-1798132866125-4",
@@ -307,12 +353,35 @@
           "titleZh": "康复人群中的日间过度嗜睡：跨诊断筛查框架构想"
         }
       ],
-      "heat": 1.56,
-      "themeZh": "神经康复中的疲劳与睡眠障碍筛查",
-      "themeEn": "Fatigue and Sleep Screening in Neurorehabilitation"
+      "heat": 1.55,
+      "themeZh": "神经与慢性疾病康复中的疲劳与睡眠管理",
+      "themeEn": "Fatigue and sleep management in chronic rehabilitation"
     }
   ],
   "items": [
+    {
+      "id": "news-1798234353652-20",
+      "title": "Intermittent theta burst stimulation on the cerebellar Hemisphere to imprOve Post-stroke cognitivE impairment (HOPE): a multicentre randomised controlled double-blind trial",
+      "summary": "The HOPE trial is a multicenter, randomized, double-blind, sham-controlled study evaluating early contralesional cerebellar iTBS in 70 adults with post-stroke cognitive impairment, measuring changes in MoCA scores at 90 days.",
+      "category": "neurological",
+      "source": "BJSM",
+      "sourceUrl": "https://svn.bmj.com/content/early/2026/12/22/svn-2026-005263",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "firstSeen": "2026-12-25T21:32:33.652Z",
+      "curatedScore": 82,
+      "curatedReason": "别急着把 iTBS 塞进日常认知康复流程。这只是个 70 人的方案设计，MoCA 改善能否转化为实际生活自理能力还是个未知数，目前只能当探索性干预来看。",
+      "titleZh": "小脑半球间歇性 theta 爆发刺激改善卒中后认知障碍（HOPE）：多中心随机对照双盲试验方案",
+      "summaryZh": "HOPE试验是一项多中心随机双盲对照研究，拟纳入70名卒中后认知障碍患者，评估早期健侧小脑iTBS干预在90天时对MoCA评分的影响及安全性。",
+      "curatedReasonEn": "Don't rush to integrate iTBS into routine cognitive rehab just yet. With only 70 patients, whether MoCA score bumps will translate into real-world functional gains remains entirely unproven; treat this strictly as exploratory.",
+      "limitation": "目前为临床试验方案与设计介绍，最终干预效能需等待试验结果公布。",
+      "limitationEn": "This report outlines a trial protocol and design; definitive efficacy results remain pending.",
+      "tags": [
+        "research",
+        "stroke"
+      ],
+      "studyDesign": "RCT",
+      "journal": "British Journal of Sports Medicine"
+    },
     {
       "id": "news-1797456769270-0",
       "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
@@ -2008,29 +2077,6 @@
         "regulation",
         "telehealth"
       ]
-    },
-    {
-      "id": "news-1797456769272-21",
-      "title": "Subthalamic Deep Brain Stimulation Modulates Disparity-Driven but not Blur-Driven Vergence in Parkinsons Disease",
-      "summary": "In 28 Parkinson's disease participants with bilateral STN DBS, stimulation increased vergence gain and shortened latency under binocular viewing but showed limited effects under monocular blur-only viewing.",
-      "category": "neurological",
-      "source": "medRxiv",
-      "sourceUrl": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370184v1",
-      "publishedAt": "2026-12-13T00:00:00.000Z",
-      "firstSeen": "2026-12-16T21:32:49.272Z",
-      "curatedScore": 72,
-      "curatedReason": "STN DBS 确实能改善双眼视差驱动的辐辏，但对单眼模糊调节几乎无效。给这类患者做视觉运动训练时，别把双眼和单眼视觉刺激混为一谈，必须针对性地设计双眼视差训练。",
-      "titleZh": "丘脑底核深部脑刺激调节帕金森病中视差驱动而非模糊驱动的辐辏功能",
-      "summaryZh": "在28名伴双侧STN DBS的帕金森病患者中，电刺激在双眼视觉下增加了辐辏增益并缩短了潜伏期，但在单眼模糊视觉下无此改变。",
-      "curatedReasonEn": "STN DBS selectively improves disparity-driven vergence while leaving blur-driven vergence largely unaffected. Do not treat binocular and monocular visual demands interchangeably when programming rehabilitation for these patients.",
-      "limitation": "样本量较小（28名患者），且未评估长期功能性视觉结局。",
-      "limitationEn": "Small sample size of 28 participants without evaluation of long-term functional visual outcomes.",
-      "tags": [
-        "research",
-        "parkinson",
-        "vestibular"
-      ],
-      "studyDesign": "观察研究"
     }
   ]
 }
