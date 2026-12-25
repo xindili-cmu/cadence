@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25T15:50:23.246Z",
+    "lastUpdated": "2026-12-25T21:23:13.920Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -118,9 +118,9 @@
           "titleZh": "神经系统疾病患者气管切开拔管的多中心可解释机器学习模型"
         }
       ],
-      "heat": 7.16,
-      "themeZh": "卒中后运动与平衡功能康复干预",
-      "themeEn": "Stroke rehabilitation for motor and balance recovery"
+      "heat": 6.61,
+      "themeZh": "卒中后运动功能与平衡康复干预",
+      "themeEn": "Stroke Rehabilitation for Motor and Balance"
     },
     {
       "id": "news-1798132866123-0",
@@ -212,9 +212,9 @@
           "titleZh": "术后患者对“医院体能床边运动”移动应用的体验：一项质性描述研究"
         }
       ],
-      "heat": 4.5,
-      "themeZh": "骨关节与盆底痛物理治疗及睡眠影响",
-      "themeEn": "Physiotherapy for musculoskeletal pain and sleep factors"
+      "heat": 4.15,
+      "themeZh": "骨盆底与肌肉骨骼疼痛康复管理",
+      "themeEn": "Pelvic Floor and Musculoskeletal Pain Management"
     },
     {
       "id": "news-1797456769270-0",
@@ -270,9 +270,9 @@
           "titleZh": "全膝关节置换术后物理活动与对称性干预未能消除负重不对称：一项二次分析"
         }
       ],
-      "heat": 2.81,
+      "heat": 2.6,
       "themeZh": "前交叉韧带重建术后康复与功能评估",
-      "themeEn": "Rehabilitation and functional assessment after ACL reconstruction"
+      "themeEn": "ACL Reconstruction Rehabilitation and Biomechanical Recovery"
     },
     {
       "id": "news-1798132866125-4",
@@ -307,12 +307,35 @@
           "titleZh": "康复人群中的日间过度嗜睡：跨诊断筛查框架构想"
         }
       ],
-      "heat": 1.69,
-      "themeZh": "神经与康复人群的疲劳及睡眠障碍筛查",
-      "themeEn": "Fatigue and sleep disturbance screening in rehabilitation"
+      "heat": 1.56,
+      "themeZh": "神经康复中的疲劳与睡眠障碍筛查",
+      "themeEn": "Fatigue and Sleep Screening in Neurorehabilitation"
     }
   ],
   "items": [
+    {
+      "id": "news-1797456769270-0",
+      "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
+      "summary": "Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction.",
+      "category": "orthopedic",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43193260/",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeen": "2026-12-16T19:04:13.886Z",
+      "curatedScore": 82,
+      "curatedReason": "这项针对前交叉韧带重建术后年轻成人的研究表明，监督下运动疗法联合健康教育在术后4个月改善了患者报告的膝关节结局。对于术后康复期患者，应该将规范的监督式运动处方作为核心干预手段。",
+      "titleZh": "监督下运动疗法联合教育改善前交叉韧带重建术后患者的膝关节结局",
+      "summaryZh": "监督下的运动疗法联合教育改善了前交叉韧带重建术后持续存在膝关节问题年轻成人在4个月时的患者报告膝关节结局。",
+      "curatedReasonEn": "This trial shows that supervised exercise therapy combined with education improves patient-reported knee outcomes at 4 months post-ACL reconstruction. Incorporate structured supervised exercise programs into standard post-operative rehabilitation protocols.",
+      "limitation": "随访时间较短，且局限于前交叉韧带重建术后的年轻成人人群。",
+      "limitationEn": "The follow-up period is relatively short and restricted to young adults after anterior cruciate ligament reconstruction.",
+      "tags": [
+        "research",
+        "knee"
+      ],
+      "studyDesign": "述评",
+      "journal": "Journal of physiotherapy"
+    },
     {
       "id": "news-1798213818720-3",
       "title": "Whole-Body Vibration Training Combined With Other Rehabilitation Programs for Lower Limb Recovery in Stroke Patients: A Network Meta-Analysis.",
@@ -405,29 +428,6 @@
       ],
       "studyDesign": "观察研究",
       "journal": "Musculoskeletal science & practice"
-    },
-    {
-      "id": "news-1797456769270-0",
-      "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
-      "summary": "Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction.",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43193260/",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "firstSeen": "2026-12-16T19:04:13.886Z",
-      "curatedScore": 82,
-      "curatedReason": "这项针对前交叉韧带重建术后年轻成人的研究表明，监督下运动疗法联合健康教育在术后4个月改善了患者报告的膝关节结局。对于术后康复期患者，应该将规范的监督式运动处方作为核心干预手段。",
-      "titleZh": "监督下运动疗法联合教育改善前交叉韧带重建术后患者的膝关节结局",
-      "summaryZh": "监督下的运动疗法联合教育改善了前交叉韧带重建术后持续存在膝关节问题年轻成人在4个月时的患者报告膝关节结局。",
-      "curatedReasonEn": "This trial shows that supervised exercise therapy combined with education improves patient-reported knee outcomes at 4 months post-ACL reconstruction. Incorporate structured supervised exercise programs into standard post-operative rehabilitation protocols.",
-      "limitation": "随访时间较短，且局限于前交叉韧带重建术后的年轻成人人群。",
-      "limitationEn": "The follow-up period is relatively short and restricted to young adults after anterior cruciate ligament reconstruction.",
-      "tags": [
-        "research",
-        "knee"
-      ],
-      "studyDesign": "述评",
-      "journal": "Journal of physiotherapy"
     },
     {
       "id": "news-1798147943826-3",
