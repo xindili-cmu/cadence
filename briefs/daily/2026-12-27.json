@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-26T21:32:17.183Z",
+ "windowHours": 50,
+ "windowStart": "2026-12-25T21:32:42.952Z",
+ "windowEnd": "2026-12-26T21:32:16.188Z",
+ "lead": {
+  "titleZh": "卒中刚性踝足矫形器研究与烧伤VR康复综述",
+  "titleEn": "Rigid Ankle-Foot Orthoses in Stroke and VR Rehabilitation in Burns",
+  "paragraphZh": "今日共收录2条文献，分属神经康复与骨科与肌骨领域。最高分条目为一篇关于卒中患者刚性踝足矫形器的观察研究，评分75分，重点关注基本活动能力与TUG测试时相。",
+  "paragraphEn": "Today's issue covers 2 items across neurological and musculoskeletal rehabilitation. The highest-scoring entry is an observational study on rigid ankle-foot orthoses in stroke patients scoring 75 points, focusing on basic mobility and TUG test phases."
+ },
+ "stats": {
+  "events": 2,
+  "specialties": 2,
+  "multiSource": 0,
+  "sources": 2,
+  "topScore": 75
+ },
+ "sections": [
+  {
+   "category": "orthopedic",
+   "label": "骨科与肌骨",
+   "items": [
+    {
+     "id": "news-1798320728066-3",
+     "title": "Effects of VR Game-Guided Rehabilitation on Hand Function Recovery in Adolescents With Burns",
+     "summary": "Virtual reality game-guided rehabilitation offers a potential approach for addressing deep tissue injury, prolonged disability, and restricted activities of daily living in adolescents with burns.",
+     "category": "orthopedic",
+     "source": "Archives of PM&R",
+     "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01061-0/fulltext?rss=yes",
+     "publishedAt": "2026-12-26T00:00:00.000Z",
+     "firstSeen": "2026-12-26T21:32:08.066Z",
+     "curatedScore": 65,
+     "curatedReason": "青少年烧伤后的手功能康复需要创新干预手段，虚拟现实游戏引导的训练为手部活动受限提供了潜在的辅助形式。在缺乏大样本对照前，可将其作为传统作业治疗的补充尝试。",
+     "titleZh": "虚拟现实游戏引导的康复对烧伤青少年手功能恢复的影响",
+     "summaryZh": "虚拟现实游戏引导的康复为解决青少年烧伤患者深部组织损伤、长期残疾及日常生活活动受限提供了一种潜在的方法。",
+     "curatedReasonEn": "Hand function rehabilitation in adolescents following burns requires innovative interventions, and virtual reality game-guided training offers a potential adjunct for restricted hand mobility. Consider this as a complementary approach to traditional occupational therapy until larger controlled trials emerge.",
+     "limitation": "摘要文本未提供具体的干预时长与量化效应数据。",
+     "limitationEn": "The abstract text does not provide specific intervention durations or quantified effect data.",
+     "tags": [
+      "research",
+      "hand-wrist"
+     ],
+     "studyDesign": "综述",
+     "journal": "Archives of Physical Medicine and Rehabilitation",
+     "tech": true
+    }
+   ]
+  },
+  {
+   "category": "neurological",
+   "label": "神经康复",
+   "items": [
+    {
+     "id": "news-1798307124435-2",
+     "title": "Effects of rigid ankle-foot orthosis on basic mobility and functional phases of the timed up and go test in patients with stroke.",
+     "summary": "A cross-sectional study of 30 stroke patients evaluated with a rigid AFO showed improved 10-meter walking speed (p < 0.001), shorter TUGT times, and higher STREAM basic mobility scores, though individual speed gains remained small.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43242547/",
+     "publishedAt": "2026-12-26T00:00:00.000Z",
+     "firstSeen": "2026-12-26T17:45:24.435Z",
+     "curatedScore": 75,
+     "curatedReason": "这项横断面研究显示，刚性踝足矫形器显著改善了卒中患者在转移、转弯和下楼梯等动态任务中的表现，但步行速度的提升幅度较小。评估患者佩戴效果时，不要只看单纯步速，应重点考察其动态平衡与日常转移能力的实际改善。",
+     "titleZh": "刚性踝足矫形器对卒中患者基本活动能力及计时起立行走测试功能时相的影响",
+     "summaryZh": "这项针对30名卒中患者的横断面研究评估了刚性踝足矫形器（AFO）的效果，发现患者的总TUGT时间和10米步行速度显著改善，尽管个体速度增幅较小。同时，患者的STREAM基本活动能力总分在使用AFO后也显著提高，特别是在动态任务中表现明显。",
+     "curatedReasonEn": "This cross-sectional study demonstrates that a rigid AFO improves dynamic mobility tasks and STREAM scores in stroke survivors, though walking speed gains remained minimal. Judge orthotic benefit through dynamic transfer performance rather than walking speed alone.",
+     "limitation": "交叉设计和小样本量（30例）限制了其外推性，且仅评估了即时效应。",
+     "limitationEn": "Small sample size (n=30) and cross-sectional design limit generalizability, assessing only immediate effects.",
+     "tags": [
+      "research",
+      "stroke"
+     ],
+     "studyDesign": "观察研究",
+     "journal": "Disability and rehabilitation"
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}

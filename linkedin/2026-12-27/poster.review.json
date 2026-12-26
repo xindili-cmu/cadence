@@ -1,0 +1,41 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-26T21:32:35.026Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Effects of rigid ankle-foot orthosis on basic mobility and functional phases of the timed up and go test in patients with stroke.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242547/",
+      "motif": "afo",
+      "motifNamedIn": "claim",
+      "motifDrafted": "afo",
+      "motifTries": [
+        {
+          "attempt": 2,
+          "motif": "afo",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Effects of VR Game-Guided Rehabilitation on Hand Function Recovery in Adolescents With Burns",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01061-0/fulltext?rss=yes",
+      "motif": "hand",
+      "motifFallback": true,
+      "motifNamedIn": "claim",
+      "motifDrafted": "hand",
+      "motifTries": [
+        {
+          "attempt": 2,
+          "motif": "vr",
+          "named": "claim",
+          "rejected": "adult-on-children"
+        }
+      ]
+    }
+  ]
+}
