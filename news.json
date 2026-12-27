@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-27T09:00:09.513Z",
+    "lastUpdated": "2026-12-27T17:01:47.675Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -75,9 +75,9 @@
           "titleZh": "小脑半球间歇性 theta 爆发刺激改善卒中后认知障碍（HOPE）：多中心随机对照双盲试验方案"
         }
       ],
-      "heat": 3.73,
-      "themeZh": "卒中后运动功能康复与平衡障碍干预",
-      "themeEn": "Stroke rehabilitation and balance intervention"
+      "heat": 3.32,
+      "themeZh": "脑卒中患者运动与平衡功能康复干预",
+      "themeEn": "Rehabilitation interventions for stroke balance and motor recovery"
     },
     {
       "id": "news-1797810136752-19",
@@ -163,9 +163,9 @@
           "titleZh": "脊髓损伤成人抑郁症状和健康福祉的共享与独特预测因素"
         }
       ],
-      "heat": 2.63,
-      "themeZh": "神经系统疾病康复与预后预测模型",
-      "themeEn": "Neurological disorder rehabilitation and prognosis"
+      "heat": 2.35,
+      "themeZh": "神经系统疾病与脑损伤康复评估",
+      "themeEn": "Rehabilitation assessment for neurological disorders and brain injury"
     },
     {
       "id": "news-1798132866123-0",
@@ -247,9 +247,9 @@
           "titleZh": "全膝关节置换术后物理活动与对称性干预未能消除负重不对称：一项二次分析"
         }
       ],
-      "heat": 2.17,
-      "themeZh": "骨关节与盆底康复物理治疗策略",
-      "themeEn": "Orthopedic and pelvic floor physical therapy"
+      "heat": 1.94,
+      "themeZh": "骨盆腰部与下肢运动损伤康复",
+      "themeEn": "Rehabilitation for pelvic lumbar and lower extremity injuries"
     },
     {
       "id": "news-1798132866125-6",
@@ -284,9 +284,9 @@
           "titleZh": "多中心登记研究中2022至2025年髋部骨折术后早期下地行走的的时间趋势变化"
         }
       ],
-      "heat": 1.86,
-      "themeZh": "卒中与骨科术后患者步态及步行能力评估",
-      "themeEn": "Gait and mobility assessment in rehabilitation"
+      "heat": 1.66,
+      "themeZh": "卒中与髋部骨折后步态与步行能力评估",
+      "themeEn": "Gait and mobility evaluation after stroke and hip fracture"
     },
     {
       "id": "news-1797922298531-0",
@@ -352,12 +352,35 @@
           "titleZh": "重新思考腰痛管理：来自丹麦全科医学的视角与未来研讨会研究"
         }
       ],
-      "heat": 1.55,
-      "themeZh": "肌肉骨骼疼痛患者的心理睡眠与康复预后",
-      "themeEn": "Psychosocial factors in musculoskeletal pain"
+      "heat": 1.38,
+      "themeZh": "肌肉骨骼疼痛康复中的心理与睡眠因素",
+      "themeEn": "Psychological and sleep factors in musculoskeletal pain rehabilitation"
     }
   ],
   "items": [
+    {
+      "id": "news-1797456769270-0",
+      "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
+      "summary": "Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction.",
+      "category": "orthopedic",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43193260/",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeen": "2026-12-16T19:04:13.886Z",
+      "curatedScore": 82,
+      "curatedReason": "这项针对前交叉韧带重建术后年轻成人的研究表明，监督下运动疗法联合健康教育在术后4个月改善了患者报告的膝关节结局。对于术后康复期患者，应该将规范的监督式运动处方作为核心干预手段。",
+      "titleZh": "监督下运动疗法联合教育改善前交叉韧带重建术后患者的膝关节结局",
+      "summaryZh": "监督下的运动疗法联合教育改善了前交叉韧带重建术后持续存在膝关节问题年轻成人在4个月时的患者报告膝关节结局。",
+      "curatedReasonEn": "This trial shows that supervised exercise therapy combined with education improves patient-reported knee outcomes at 4 months post-ACL reconstruction. Incorporate structured supervised exercise programs into standard post-operative rehabilitation protocols.",
+      "limitation": "随访时间较短，且局限于前交叉韧带重建术后的年轻成人人群。",
+      "limitationEn": "The follow-up period is relatively short and restricted to young adults after anterior cruciate ligament reconstruction.",
+      "tags": [
+        "research",
+        "knee"
+      ],
+      "studyDesign": "述评",
+      "journal": "Journal of physiotherapy"
+    },
     {
       "id": "news-1798362007984-2",
       "title": "Comparative effects of plantar pressure-based biofeedback, robotic-assisted, and conventional gait training on neuromuscular coordination and gait quality in chronic stroke: A randomized controlled trial.",
@@ -381,29 +404,6 @@
       "studyDesign": "RCT",
       "journal": "Gait & posture",
       "tech": true
-    },
-    {
-      "id": "news-1797456769270-0",
-      "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
-      "summary": "Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction.",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43193260/",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "firstSeen": "2026-12-16T19:04:13.886Z",
-      "curatedScore": 82,
-      "curatedReason": "这项针对前交叉韧带重建术后年轻成人的研究表明，监督下运动疗法联合健康教育在术后4个月改善了患者报告的膝关节结局。对于术后康复期患者，应该将规范的监督式运动处方作为核心干预手段。",
-      "titleZh": "监督下运动疗法联合教育改善前交叉韧带重建术后患者的膝关节结局",
-      "summaryZh": "监督下的运动疗法联合教育改善了前交叉韧带重建术后持续存在膝关节问题年轻成人在4个月时的患者报告膝关节结局。",
-      "curatedReasonEn": "This trial shows that supervised exercise therapy combined with education improves patient-reported knee outcomes at 4 months post-ACL reconstruction. Incorporate structured supervised exercise programs into standard post-operative rehabilitation protocols.",
-      "limitation": "随访时间较短，且局限于前交叉韧带重建术后的年轻成人人群。",
-      "limitationEn": "The follow-up period is relatively short and restricted to young adults after anterior cruciate ligament reconstruction.",
-      "tags": [
-        "research",
-        "knee"
-      ],
-      "studyDesign": "述评",
-      "journal": "Journal of physiotherapy"
     },
     {
       "id": "news-1798320728066-3",
