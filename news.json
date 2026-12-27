@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-26T22:04:11.141Z",
+    "lastUpdated": "2026-12-27T01:41:19.948Z",
     "totalItems": 74,
     "categories": [
       "orthopedic",
@@ -15,27 +15,43 @@
   },
   "hotTopics": [
     {
-      "id": "news-1798213818720-3",
-      "title": "Whole-Body Vibration Training Combined With Other Rehabilitation Programs for Lower Limb Recovery in Stroke Patients: A Network Meta-Analysis.",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43241274/",
-      "category": "neurological",
+      "id": "news-1797258821399-0",
+      "title": "Effectiveness of dynamic neuromuscular stabilization exercises on clinical variables in postoperative rehabilitation of patients with lumbar disc herniation: a randomized controlled trial.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43181767/",
+      "category": "orthopedic",
       "publishedAt": "2026-12-25T00:00:00.000Z",
-      "sourceCount": 10,
+      "sourceCount": 8,
       "sources": [
+        "BMC musculoskeletal disorders",
+        "Gait & posture",
+        "BMC Sports Science, Medicine and Rehabilitation",
         "American journal of physical medicine & rehabilitation",
         "Clinical rehabilitation",
         "Neurorehabilitation and neural repair",
         "British Journal of Sports Medicine",
-        "Physiotherapy theory and practice",
-        "Archives of Physical Medicine and Rehabilitation",
-        "NeuroRehabilitation",
-        "medRxiv",
-        "Disability and rehabilitation",
-        "Archives of physical medicine and rehabilitation"
+        "Physiotherapy theory and practice"
       ],
-      "tag": "stroke",
+      "tag": "spine",
       "kind": "theme",
       "members": [
+        {
+          "source": "PubMed",
+          "journal": "BMC musculoskeletal disorders",
+          "title": "Effectiveness of dynamic neuromuscular stabilization exercises on clinical variables in postoperative rehabilitation of patients with lumbar disc herniation: a randomized controlled trial.",
+          "titleZh": "动态神经肌肉稳定训练对腰椎间盘突出症术后患者康复效果的随机对照试验"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Gait & posture",
+          "title": "Effects of dynamic neuromuscular stabilization on anticipatory postural adjustments, trunk control, and pulmonary function in patients with subacute stroke: A randomized controlled trial.",
+          "titleZh": "动态神经肌肉稳定训练对亚急性卒中患者预期性姿势调整、躯干控制及肺功能的影响：随机对照试验"
+        },
+        {
+          "source": "BMC Sports Sci Med Rehabil",
+          "journal": "BMC Sports Science, Medicine and Rehabilitation",
+          "title": "Acute effects of diaphragmatic breathing, suboccipital release, and static stretching on hamstring flexibility and functional performance in soccer players: a randomized crossover trial",
+          "titleZh": "膈肌呼吸、枕下肌释放和静态拉伸对足球运动员腘绳肌柔韧性及功能表现急性影响的随机交叉试验"
+        },
         {
           "source": "PubMed",
           "journal": "American journal of physical medicine & rehabilitation",
@@ -65,7 +81,30 @@
           "journal": "Physiotherapy theory and practice",
           "title": "Balance training for fear of falling after stroke: a systematic review and meta-analysis.",
           "titleZh": "卒中后跌倒恐惧的平衡训练：系统综述与Meta分析"
-        },
+        }
+      ],
+      "heat": 3.9,
+      "themeZh": "神经肌肉稳定训练与物理因子干预",
+      "themeEn": "Neuromuscular stabilization and physical therapy interventions"
+    },
+    {
+      "id": "news-1797810136752-19",
+      "title": "Hyperbaric oxygen therapy for cognitive impairment in patients with acquired brain injury: A systematic review and meta-analysis of randomized controlled trials.",
+      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01058-0/fulltext?rss=yes",
+      "category": "neurological",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "sourceCount": 6,
+      "sources": [
+        "Archives of Physical Medicine and Rehabilitation",
+        "NeuroRehabilitation",
+        "American journal of physical medicine & rehabilitation",
+        "medRxiv",
+        "Disability and rehabilitation",
+        "Archives of physical medicine and rehabilitation"
+      ],
+      "tag": "brain-injury",
+      "kind": "theme",
+      "members": [
         {
           "source": "Archives of PM&R",
           "journal": "Archives of Physical Medicine and Rehabilitation",
@@ -77,11 +116,6 @@
           "journal": "NeuroRehabilitation",
           "title": "Therapeutic Ultrasound for Neurological Disorders: Mechanisms, Translational Evidence, and Emerging Clinical Applications.",
           "titleZh": "神经系统疾病中的治疗性超声：机制、转化证据及新兴临床应用"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Digital rhythm-based home intervention after acquired brain injury: A randomized controlled trial",
-          "titleZh": "获得性脑损伤后的数字节奏家庭干预：一项随机对照试验"
         },
         {
           "source": "Archives of PM&R",
@@ -125,9 +159,9 @@
           "titleZh": "从转诊率到统计可靠性：急性卒中和神经科护理中床位替代性康复的报告不一致性——评论 Trussell 等人的研究。"
         }
       ],
-      "heat": 5.14,
-      "themeZh": "脑卒中与脑损伤后综合康复干预",
-      "themeEn": "comprehensive rehabilitation after stroke and brain injury"
+      "heat": 2.93,
+      "themeZh": "脑损伤与神经康复预后评估",
+      "themeEn": "Brain injury and neurological rehabilitation prognosis"
     },
     {
       "id": "news-1798132866123-0",
@@ -207,9 +241,9 @@
           "titleZh": "重新思考腰痛管理：来自丹麦全科医学的视角与未来研讨会研究"
         }
       ],
-      "heat": 2.54,
-      "themeZh": "骨盆带痛与脊柱关节运动康复",
-      "themeEn": "exercise rehabilitation for pelvic pain and spinal joints"
+      "heat": 2.42,
+      "themeZh": "骨盆底与肌肉骨骼疼痛康复",
+      "themeEn": "Pelvic floor and musculoskeletal pain rehabilitation"
     },
     {
       "id": "news-1798132866125-6",
@@ -244,9 +278,9 @@
           "titleZh": "多中心登记研究中2022至2025年髋部骨折术后早期下地行走的的时间趋势变化"
         }
       ],
-      "heat": 2.18,
-      "themeZh": "卒中后步态与下肢功能量化评估",
-      "themeEn": "quantification of gait and lower limb function after stroke"
+      "heat": 2.07,
+      "themeZh": "卒中与骨科术后步行能力评估",
+      "themeEn": "Walking capacity assessment in stroke and orthopedic surgery"
     },
     {
       "id": "news-1797456769270-0",
@@ -302,9 +336,9 @@
           "titleZh": "全膝关节置换术后物理活动与对称性干预未能消除负重不对称：一项二次分析"
         }
       ],
-      "heat": 1.82,
-      "themeZh": "前交叉韧带重建术后运动康复与生物力学",
-      "themeEn": "rehabilitation and biomechanics after anterior cruciate ligament reconstruction"
+      "heat": 1.73,
+      "themeZh": "前交叉韧带重建术后康复与功能评估",
+      "themeEn": "Postoperative rehabilitation and functional assessment after ACL reconstruction"
     }
   ],
   "items": [
