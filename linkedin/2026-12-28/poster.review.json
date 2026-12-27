@@ -1,0 +1,24 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-27T21:32:08.552Z",
+  "provider": "gemini",
+  "attempts": 1,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Comparative effects of plantar pressure-based biofeedback, robotic-assisted, and conventional gait training on neuromuscular coordination and gait quality in chronic stroke: A randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242915/",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}
