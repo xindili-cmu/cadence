@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28T06:57:35.333Z",
-    "totalItems": 75,
+    "lastUpdated": "2026-12-28T19:15:17.079Z",
+    "totalItems": 74,
     "categories": [
       "orthopedic",
       "neurological",
@@ -19,8 +19,8 @@
       "title": "Whole-Body Vibration Training Combined With Other Rehabilitation Programs for Lower Limb Recovery in Stroke Patients: A Network Meta-Analysis.",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43241274/",
       "category": "neurological",
-      "publishedAt": "2026-12-27T00:00:00.000Z",
-      "sourceCount": 8,
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "sourceCount": 9,
       "sources": [
         "American journal of physical medicine & rehabilitation",
         "Clinical rehabilitation",
@@ -29,6 +29,7 @@
         "Physiotherapy theory and practice",
         "Neurorehabilitation and neural repair",
         "British Journal of Sports Medicine",
+        "Archives of Physical Medicine and Rehabilitation",
         "Disability and rehabilitation"
       ],
       "tag": "stroke",
@@ -83,6 +84,12 @@
           "titleZh": "小脑半球间歇性 theta 爆发刺激改善卒中后认知障碍（HOPE）：多中心随机对照双盲试验方案"
         },
         {
+          "source": "Archives of PM&R",
+          "journal": "Archives of Physical Medicine and Rehabilitation",
+          "title": "Neuromuscular electrical stimulation improves muscle strength and physical function in adults with advanced chronic disease: a systematic review and meta-analysis",
+          "titleZh": "神经肌肉电刺激改善晚期慢性病成人患者肌肉力量与身体功能的系统评价与Meta分析"
+        },
+        {
           "source": "PubMed",
           "journal": "NeuroRehabilitation",
           "title": "Prognostic Factors for Disease Course and Clinical and Functional Outcomes in Multiple Sclerosis: A Narrative Review.",
@@ -107,9 +114,9 @@
           "titleZh": "脊髓损伤中步态参数作为结局指标的使用及反应性：临床试验的范围综述"
         }
       ],
-      "heat": 5.12,
-      "themeZh": "卒中后运动功能与步态康复干预",
-      "themeEn": "Rehabilitation of Motor Function and Gait after Stroke"
+      "heat": 6.82,
+      "themeZh": "卒中后下肢运动与平衡康复干预",
+      "themeEn": "Stroke Lower Limb Motor and Balance Rehabilitation"
     },
     {
       "id": "news-1797810136752-19",
@@ -183,9 +190,9 @@
           "titleZh": "脊髓损伤成人抑郁症状和健康福祉的共享与独特预测因素"
         }
       ],
-      "heat": 1.92,
-      "themeZh": "脑损伤与神经重症康复预后评估",
-      "themeEn": "Prognostic Evaluation in Brain Injury and Neurocritical Care"
+      "heat": 1.61,
+      "themeZh": "脑损伤与神经重症康复疗效评估",
+      "themeEn": "Brain Injury and Critical Neurorehabilitation Assessment"
     },
     {
       "id": "news-1798132866123-0",
@@ -265,49 +272,35 @@
           "titleZh": "重新思考腰痛管理：来自丹麦全科医学的视角与未来研讨会研究"
         }
       ],
-      "heat": 1.58,
-      "themeZh": "骨关节痛与盆底康复的物理治疗",
-      "themeEn": "Physiotherapy for Musculoskeletal Pain and Pelvic Floor Rehabilitation"
-    },
-    {
-      "id": "news-1798132866125-6",
-      "title": "Functional Ambulation Category-stratified descriptive values and predictors of 6-minute walk test distance in patients with chronic stroke: A multicenter cross-sectional study.",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43235918/",
-      "category": "neurological",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "sourceCount": 3,
-      "sources": [
-        "PM & R : the journal of injury, function, and rehabilitation",
-        "Disability and rehabilitation",
-        "medRxiv"
-      ],
-      "tag": "stroke",
-      "kind": "theme",
-      "members": [
-        {
-          "source": "PubMed",
-          "journal": "PM & R : the journal of injury, function, and rehabilitation",
-          "title": "Functional Ambulation Category-stratified descriptive values and predictors of 6-minute walk test distance in patients with chronic stroke: A multicenter cross-sectional study.",
-          "titleZh": "慢性卒中患者 6 分钟步行距离的功能性步行分级（FAC）分层描述性数值与预测因素：多中心横断面研究"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Disability and rehabilitation",
-          "title": "Effects of rigid ankle-foot orthosis on basic mobility and functional phases of the timed up and go test in patients with stroke.",
-          "titleZh": "刚性踝足矫形器对卒中患者基本活动能力及计时起立行走测试功能时相的影响"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Temporal changes in early walking initiation after hip fracture surgery from 2022 to 2025 in a multicentre registry",
-          "titleZh": "多中心登记研究中2022至2025年髋部骨折术后早期下地行走的的时间趋势变化"
-        }
-      ],
-      "heat": 1.36,
-      "themeZh": "卒中与骨科术后患者的步态评估",
-      "themeEn": "Gait Assessment in Patients Post-Stroke and Orthopedic Surgery"
+      "heat": 1.33,
+      "themeZh": "骨盆带痛与脊柱关节运动康复",
+      "themeEn": "Pelvic Girdle Pain and Musculoskeletal Rehabilitation"
     }
   ],
   "items": [
+    {
+      "id": "news-1798485315690-3",
+      "title": "Neuromuscular electrical stimulation improves muscle strength and physical function in adults with advanced chronic disease: a systematic review and meta-analysis",
+      "summary": "A systematic review and meta-analysis evaluating the effects of neuromuscular electrical stimulation (NMES) on muscle strength, muscle mass, and physical function in adults with advanced chronic diseases.",
+      "category": "cardiopulmonary",
+      "source": "Archives of PM&R",
+      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01067-1/fulltext?rss=yes",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "firstSeen": "2026-12-28T19:15:15.690Z",
+      "curatedScore": 82,
+      "curatedReason": "神经肌肉电刺激对晚期慢性病患者的肌力和身体功能具有明确的改善作用，可作为运动耐量受限患者的辅助干预手段。",
+      "titleZh": "神经肌肉电刺激改善晚期慢性病成人患者肌肉力量与身体功能的系统评价与Meta分析",
+      "summaryZh": "一项系统综述与Meta分析，评估了神经肌肉电刺激（NMES）对晚期慢性病成人患者肌肉力量、肌肉质量及身体功能的影响。",
+      "curatedReasonEn": "Neuromuscular electrical stimulation demonstrates clear improvements in muscle strength and physical function for advanced chronic disease, serving as a viable adjunct for exercise-limited patients.",
+      "limitation": "纳入研究所涉及的慢性病类型与干预方案存在异质性，临床应用时需根据患者耐受度调整参数。",
+      "limitationEn": "Heterogeneity across included chronic disease populations and intervention protocols warrants individualized parameter selection.",
+      "tags": [
+        "research",
+        "electro"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "Archives of Physical Medicine and Rehabilitation"
+    },
     {
       "id": "news-1797456769270-0",
       "title": "Critically appraised paper: Supervised exercise therapy with education improves patient-reported knee outcomes at 4 months in young adults with persistent knee problems after anterior cruciate ligament reconstruction [synopsis].",
@@ -744,29 +737,6 @@
       "journal": "Musculoskeletal science & practice"
     },
     {
-      "id": "news-1797258821399-0",
-      "title": "Effectiveness of dynamic neuromuscular stabilization exercises on clinical variables in postoperative rehabilitation of patients with lumbar disc herniation: a randomized controlled trial.",
-      "summary": "An 8-week dynamic neuromuscular stabilization randomized controlled trial in postoperative lumbar disc herniation patients showed significant improvements in disability (ODI), pain, and physical activity levels compared to standard care.",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43181767/",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "firstSeen": "2026-12-14T14:33:41.399Z",
-      "curatedScore": 90,
-      "curatedReason": "这项8周的动态神经肌肉稳定训练（DNS）RCT显示，腰椎间盘突出症术后患者的残疾程度和疼痛显著降低。建议将核心稳定性与膈肌呼吸整合进术后早期康复方案中。",
-      "titleZh": "动态神经肌肉稳定训练对腰椎间盘突出症术后患者康复效果的随机对照试验",
-      "summaryZh": "一项针对腰椎间盘突出症术后患者的随机对照试验显示，8周动态神经肌肉稳定训练显著降低了患者的功能障碍与疼痛，并提高了身体活动水平。",
-      "curatedReasonEn": "This randomized controlled trial demonstrates that an 8-week dynamic neuromuscular stabilization program significantly reduces disability and pain while improving physical activity in postoperative lumbar disc herniation patients. Integrate core stability and diaphragmatic breathing into early post-op protocols.",
-      "limitation": "单中心研究且随访周期较短。",
-      "limitationEn": "Single-center design with a relatively short follow-up period.",
-      "tags": [
-        "research",
-        "spine"
-      ],
-      "studyDesign": "RCT",
-      "journal": "BMC musculoskeletal disorders"
-    },
-    {
       "id": "news-1798072231845-26",
       "title": "Effects of Zehn-e Khodyar, a Gamified Mobile Self-Management Intervention, on Cognitive Function and Self-Management in Adults with Mild Cognitive Impairment: A Randomized Controlled Trial",
       "summary": "A randomized controlled trial evaluated the effects of a gamified mobile self-management intervention on cognitive function and self-management in adults with mild cognitive impairment.",
@@ -812,29 +782,6 @@
       ],
       "studyDesign": "观察研究",
       "journal": "Disability and rehabilitation"
-    },
-    {
-      "id": "news-1797258821400-1",
-      "title": "High-grade Obturator Externus Myotendinous Injury in an Active Soccer Player: A Case Report.",
-      "summary": "A case report of a semi-professional soccer player with a high-grade obturator externus myotendinous injury who successfully returned to sport following a structured physical therapy regimen focusing on hip rotators.",
-      "category": "sports",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43182009/",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "firstSeen": "2026-12-14T14:33:41.400Z",
-      "curatedScore": 70,
-      "curatedReason": "这篇个案报告展示了足球运动员闭孔外肌高等级肌腱损伤的康复路径。在处理非典型腹股沟痛时，需将闭孔外肌损伤纳入鉴别诊断，并采用渐进式旋转负荷训练。",
-      "titleZh": "足球运动员高等级闭孔外肌肌腱损伤个案报告",
-      "summaryZh": "报道了一名半职业足球运动员发生高等级闭孔外肌肌腱损伤，通过以髋部旋转肌群为主的结构化物理治疗成功重返赛场的个案。",
-      "curatedReasonEn": "This case report details the successful rehabilitation of a high-grade obturator externus myotendinous injury in a soccer player. Consider rare deep hip rotator injuries in atypical groin pain presentations and utilize progressive rotational loading.",
-      "limitation": "个案报告证据等级较低，无法外推至大众人群。",
-      "limitationEn": "Single case report with inherently low generalizability.",
-      "tags": [
-        "research",
-        "hip"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "American journal of physical medicine & rehabilitation"
     },
     {
       "id": "news-1798072231845-5",
