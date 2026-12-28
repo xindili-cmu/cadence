@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-28T21:32:10.463Z",
+ "windowHours": 26,
+ "windowStart": "2026-12-27T21:32:05.949Z",
+ "windowEnd": "2026-12-28T21:32:09.599Z",
+ "lead": {
+  "titleZh": "神经肌肉电刺激改善晚期慢性病肌肉力量与功能",
+  "titleEn": "Neuromuscular Electrical Stimulation Improves Muscle Strength and Physical Function in Advanced Chronic Disease",
+  "paragraphZh": "今日更新 2 条临床证据，分别覆盖心肺康复与神经康复领域。其中最高分 82 分的系统综述显示了神经肌肉电刺激在晚期慢性病成人患者中的应用价值，值得临床医师重点关注。",
+  "paragraphEn": "Today's update covers 2 clinical evidence items across cardiopulmonary and neurological rehabilitation. The top-scoring systematic review at 82 highlights the value of neuromuscular electrical stimulation in adults with advanced chronic disease."
+ },
+ "stats": {
+  "events": 2,
+  "specialties": 2,
+  "multiSource": 0,
+  "sources": 2,
+  "topScore": 82
+ },
+ "sections": [
+  {
+   "category": "neurological",
+   "label": "神经康复",
+   "items": [
+    {
+     "id": "news-1798441053310-2",
+     "title": "Use and responsiveness of gait parameters as outcome measures in spinal cord injury: A scoping review of clinical trials.",
+     "summary": "A scoping review of 27 clinical trials in spinal cord injury identified gait parameters showing responsiveness to treatments, with stride length, gait speed, cadence, and step length being the most frequently used and responsive.",
+     "category": "neurological",
+     "source": "PubMed",
+     "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43243670/",
+     "publishedAt": "2026-12-27T00:00:00.000Z",
+     "firstSeen": "2026-12-28T06:57:33.310Z",
+     "curatedScore": 72,
+     "curatedReason": "步态分析在脊髓损伤临床试验中可提供反应灵敏的结局指标，其中步幅、步速、步频和步长最常使用且对干预反应良好。",
+     "titleZh": "脊髓损伤中步态参数作为结局指标的使用及反应性：临床试验的范围综述",
+     "summaryZh": "一项针对脊髓损伤临床试验的范围综述纳入27项研究，发现步幅、步速、步频和步长是最常用且对干预反应最灵敏的参数。",
+     "curatedReasonEn": "Instrumented gait analysis yields responsive outcome measures in spinal cord injury trials, with stride length, gait speed, cadence, and step length showing the highest frequency of use and treatment responsiveness.",
+     "limitation": "纳入的27项临床试验在干预手段和随访时间上存在异质性。",
+     "limitationEn": "Included clinical trials exhibited heterogeneity in intervention types and follow-up durations.",
+     "tags": [
+      "research",
+      "spinal-cord"
+     ],
+     "studyDesign": "综述",
+     "journal": "Gait & posture"
+    }
+   ]
+  },
+  {
+   "category": "cardiopulmonary",
+   "label": "心肺康复",
+   "items": [
+    {
+     "id": "news-1798485315690-3",
+     "title": "Neuromuscular electrical stimulation improves muscle strength and physical function in adults with advanced chronic disease: a systematic review and meta-analysis",
+     "summary": "A systematic review and meta-analysis evaluating the effects of neuromuscular electrical stimulation (NMES) on muscle strength, muscle mass, and physical function in adults with advanced chronic diseases.",
+     "category": "cardiopulmonary",
+     "source": "Archives of PM&R",
+     "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01067-1/fulltext?rss=yes",
+     "publishedAt": "2026-12-28T00:00:00.000Z",
+     "firstSeen": "2026-12-28T19:15:15.690Z",
+     "curatedScore": 82,
+     "curatedReason": "神经肌肉电刺激对晚期慢性病患者的肌力和身体功能具有明确的改善作用，可作为运动耐量受限患者的辅助干预手段。",
+     "titleZh": "神经肌肉电刺激改善晚期慢性病成人患者肌肉力量与身体功能的系统评价与Meta分析",
+     "summaryZh": "一项系统综述与Meta分析，评估了神经肌肉电刺激（NMES）对晚期慢性病成人患者肌肉力量、肌肉质量及身体功能的影响。",
+     "curatedReasonEn": "Neuromuscular electrical stimulation demonstrates clear improvements in muscle strength and physical function for advanced chronic disease, serving as a viable adjunct for exercise-limited patients.",
+     "limitation": "纳入研究所涉及的慢性病类型与干预方案存在异质性，临床应用时需根据患者耐受度调整参数。",
+     "limitationEn": "Heterogeneity across included chronic disease populations and intervention protocols warrants individualized parameter selection.",
+     "tags": [
+      "research",
+      "electro"
+     ],
+     "studyDesign": "系统综述",
+     "journal": "Archives of Physical Medicine and Rehabilitation"
+    }
+   ]
+  }
+ ],
+ "flashes": []
+}

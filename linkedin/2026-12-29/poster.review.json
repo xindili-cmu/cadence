@@ -1,0 +1,43 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-28T21:32:12.640Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Neuromuscular electrical stimulation improves muscle strength and physical function in adults with advanced chronic disease: a systematic review and meta-analysis",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01067-1/fulltext?rss=yes",
+      "motif": "clinician",
+      "motifDrafted": "clinician",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "legstim",
+          "named": "claim",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 2,
+          "motif": "clinician"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Use and responsiveness of gait parameters as outcome measures in spinal cord injury: A scoping review of clinical trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243670/",
+      "motif": "walker",
+      "motifNamedIn": "claim",
+      "motifDrafted": "walker",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "walker",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}
