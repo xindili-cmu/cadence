@@ -1,0 +1,111 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-29T21:33:21.435Z",
+  "provider": "gemini",
+  "attempts": 3,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Comparison of clinical outcomes, safety, and fNIRS-derived functional network changes between temporal interference stimulation and conventional tACS for cognitive recovery after stroke: a randomized controlled trial",
+      "url": "https://link.springer.com/article/10.1186/s12984-026-02258-2",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Effects of a 12-week T10 exercise program on upper extremity dynamic stability and functional performance in competitive air pistol athletes: a randomized controlled study",
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02368-3",
+      "motif": "hand",
+      "motifFallback": true,
+      "motifNamedIn": "claim",
+      "motifDrafted": "hand",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "shoulder",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 2,
+          "motif": "strength",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 3,
+          "motif": "shoulder",
+          "rejected": "not-named"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Brief face-to-face and online instruction facilitate adequate pelvic floor muscle contraction in women with urinary incontinence: a randomised trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251341/",
+      "motif": "pelvis",
+      "motifNamedIn": "claim",
+      "motifDrafted": "pelvis",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "app",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "pelvis",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Efficacy of pelvic floor physiotherapy and instrumental physical therapy on dyspareunia in women with endometriosis: systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252367/",
+      "motif": "pelvis",
+      "motifNamedIn": "claim",
+      "motifDrafted": "pelvis",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "pelvis",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Total cerebral small vessel disease burden is associated with domain-specific cognitive performance in supratentorial ischemic stroke during subacute rehabilitation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251569/",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "bedside",
+          "named": "context",
+          "rejected": "off-headline"
+        },
+        {
+          "attempt": 2,
+          "motif": "brain",
+          "named": "claim"
+        },
+        {
+          "attempt": 3,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}
