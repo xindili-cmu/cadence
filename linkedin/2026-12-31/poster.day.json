@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-31",
+  "lead": {
+    "categoryId": "neurological",
+    "claim": "Intensive arm training improves stroke motor control.",
+    "context": "This randomized trial of 81 chronic stroke patients evaluated whether a 3-week high-dose upper limb neurorehabilitation program improved reaching kinematics and Fugl-Meyer scores compared to controls.",
+    "journal": "NNR",
+    "motif": "armtherapy",
+    "signal": 90,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254972/"
+  },
+  "supporting": [
+    {
+      "categoryId": "neurological",
+      "claim": "Use PAIC 15, PAINAD, and PASCLAC-D to screen for pain in stroke with aphasia.",
+      "context": "Why this matters: A systematic review evaluated pain screening tools for stroke survivors with aphasia across 18 studies and identified the most promising observational instruments.",
+      "journal": "Disability and rehabilitation",
+      "motif": "clinician",
+      "signal": 85,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254038/"
+    },
+    {
+      "categoryId": "sports",
+      "claim": "Add core exercise to boost youth soccer jump and balance performance.",
+      "context": "Why this matters: A randomized trial of 36 adolescent soccer players tested whether an 8-week core exercise program added to regular training improved jumping and balance.",
+      "journal": "BMC Sports Sci Med Rehabil",
+      "motif": "teen",
+      "signal": 84,
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02355-8"
+    },
+    {
+      "categoryId": "neurological",
+      "claim": "Exercise and rehab alter brain connectivity in MS.",
+      "context": "This trial in progressive MS patients examined how 12 weeks of cognitive rehabilitation and aerobic exercise modulated insular functional connectivity and verbal memory.",
+      "journal": "NNR",
+      "motif": "brain",
+      "tech": true,
+      "signal": 80,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256889/"
+    },
+    {
+      "categoryId": "orthopedic",
+      "claim": "Janda's approach reduces pain and fatigue in UCS.",
+      "context": "This randomized clinical trial compared Janda's approach against instrument-assisted soft tissue mobilization for reducing pain, fatigue, and posture issues in upper cross syndrome.",
+      "journal": "medRxiv",
+      "motif": "manual",
+      "signal": 75,
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371549v1?rss=1"
+    }
+  ]
+}

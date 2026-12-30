@@ -1,0 +1,113 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-30T21:32:45.284Z",
+  "provider": "gemini",
+  "attempts": 3,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "High-Dose High-Intensity Arm Neurorehabilitation in Chronic Stroke Can Improve General Motor Control.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254972/",
+      "motif": "armtherapy",
+      "motifNamedIn": "claim",
+      "motifDrafted": "armtherapy",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "armtherapy",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "armtherapy",
+          "named": "claim"
+        },
+        {
+          "attempt": 3,
+          "motif": "armtherapy",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "A systematic review of pain screening instruments for survivors with aphasia after stroke.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254038/",
+      "motif": "clinician",
+      "motifDrafted": "clinician",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "scale",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 2,
+          "motif": "clinician"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "The effect of an 8-week core exercise program on jumping and balance performance in recreational soccer players aged 14–16 years: a randomized controlled trial",
+      "url": "https://link.springer.com/article/10.1186/s13102-026-02355-8",
+      "motif": "teen",
+      "motifNamedIn": "claim",
+      "motifDrafted": "teen",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "teen",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Cognitive Rehabilitation and Exercise Modulate Insular Functional Connectivity in Progressive Multiple Sclerosis: Insights From the CogEx Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256889/",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "brain",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Effectiveness of Janda's Approach Versus Instrument Assisted Soft Tissue Mobilization on Pain, Fatigue and Posture among Individuals with Upper Cross Syndrome; A Randomized Clinical Trial.",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371549v1?rss=1",
+      "motif": "manual",
+      "motifFallback": true,
+      "motifNamedIn": "context",
+      "motifDrafted": "manual",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "neck",
+          "rejected": "not-named"
+        },
+        {
+          "attempt": 2,
+          "motif": "manual",
+          "named": "context"
+        },
+        {
+          "attempt": 3,
+          "motif": "neck",
+          "rejected": "not-named"
+        }
+      ]
+    }
+  ]
+}
