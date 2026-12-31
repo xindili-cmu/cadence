@@ -1,0 +1,111 @@
+{
+  "status": "draft",
+  "draftedAt": "2026-12-31T21:32:09.239Z",
+  "provider": "gemini",
+  "attempts": 4,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Cognitive functional therapy was at least as effective as manual therapy combined with motor control exercises for disability and pain in people with chronic low back pain: a randomised trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259042/",
+      "motif": "spine",
+      "motifNamedIn": "claim",
+      "motifDrafted": "spine",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "spine",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "spine",
+          "named": "claim"
+        },
+        {
+          "attempt": 3,
+          "motif": "spine",
+          "named": "claim"
+        },
+        {
+          "attempt": 4,
+          "motif": "spine",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Task-oriented training dose and motor recovery in subacute stroke: a systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259357/",
+      "motif": "armtherapy",
+      "motifNamedIn": "claim",
+      "motifDrafted": "armtherapy",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "armtherapy",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Ultrasound-guided bilateral phrenic nerve repetitive peripheral magnetic stimulation for post-stroke respiratory dysfunction: a randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259341/",
+      "motif": "brain",
+      "motifNamedIn": "claim",
+      "motifDrafted": "brain",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "lungs",
+          "named": "title",
+          "rejected": "off-headline"
+        },
+        {
+          "attempt": 2,
+          "motif": "brain",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Severity Percentiles for the Modified Barium Swallow Impairment Profile (MBSImP) From Over 87,000 Patients Evaluated by Videofluoroscopy",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01066-X/fulltext?rss=yes",
+      "motif": "swallow",
+      "motifNamedIn": "claim",
+      "motifDrafted": "swallow",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "swallow",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "A Survey of Overuse Symptoms, Prosthetic Use, and Self-reported Pain and Function in Patients with Upper-Limb Amputation and Congenital Differences in Sweden",
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01068-3/fulltext?rss=yes",
+      "motif": "hand",
+      "motifNamedIn": "claim",
+      "motifDrafted": "hand",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "prosthesis",
+          "named": "claim",
+          "rejected": "ruled-out"
+        },
+        {
+          "attempt": 2,
+          "motif": "hand",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}

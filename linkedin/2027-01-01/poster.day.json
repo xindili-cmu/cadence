@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-01",
+  "lead": {
+    "categoryId": "orthopedic",
+    "claim": "Use cognitive functional therapy for back pain when psychosocial issues are present.",
+    "context": "This randomized trial compared cognitive functional therapy to manual therapy with motor control exercises in 148 participants with chronic low back pain.",
+    "journal": "Journal of physiotherapy",
+    "motif": "spine",
+    "signal": 88,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259042/"
+  },
+  "supporting": [
+    {
+      "categoryId": "neurological",
+      "claim": "Task-oriented training moderately improves upper-limb motor impairment in subacute stroke.",
+      "context": "This systematic review of 18 studies looked at task-oriented training dose and motor recovery in subacute stroke.",
+      "journal": "Physiotherapy theory and practice",
+      "motif": "armtherapy",
+      "signal": 82,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259357/"
+    },
+    {
+      "categoryId": "neurological",
+      "claim": "Phrenic nerve magnetic stimulation boosts inspiratory muscle strength in subacute stroke.",
+      "context": "This randomized controlled trial of 28 subacute stroke patients tested ultrasound-guided bilateral phrenic nerve repetitive peripheral magnetic stimulation combined with conventional rehabilitation.",
+      "journal": "Topics in stroke rehabilitation",
+      "motif": "brain",
+      "signal": 81,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259341/"
+    },
+    {
+      "categoryId": "geriatric",
+      "claim": "New severity percentiles help gauge dysphagia severity from videofluoroscopy evaluations.",
+      "context": "This large-scale retrospective study established severity percentiles for the Modified Barium Swallow Impairment Profile from over 87,000 patients.",
+      "journal": "Archives of PM&R",
+      "motif": "swallow",
+      "signal": 70,
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01066-X/fulltext?rss=yes"
+    },
+    {
+      "categoryId": "orthopedic",
+      "claim": "Understand pain and functional limits in patients with upper-limb amputation.",
+      "context": "This observational study evaluated self-reported musculoskeletal pain, prosthesis use, and functional limitations among individuals with upper-limb amputation and congenital differences.",
+      "journal": "Archives of PM&R",
+      "motif": "hand",
+      "signal": 68,
+      "url": "https://www.archives-pmr.org/article/S0003-9993(26)01068-3/fulltext?rss=yes"
+    }
+  ]
+}
