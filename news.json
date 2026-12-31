@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-31T01:09:29.528Z",
-    "totalItems": 75,
+    "lastUpdated": "2026-12-31T09:36:25.539Z",
+    "totalItems": 74,
     "categories": [
       "orthopedic",
       "neurological",
@@ -101,7 +101,7 @@
           "titleZh": "打破“雷击”：爱尔兰社区年轻出血性卒中幸存者心理社会康复的扎根理论研究"
         }
       ],
-      "heat": 6.26,
+      "heat": 5.54,
       "themeZh": "脑损伤与多发性硬化患者的认知康复",
       "themeEn": "Cognitive rehabilitation in brain injury and multiple sclerosis"
     },
@@ -211,9 +211,9 @@
           "titleZh": "儿童功能性神经障碍患者对全疗程物理治疗服务的体验与认知"
         }
       ],
-      "heat": 5.41,
-      "themeZh": "盆底肌康复与骨关节炎运动疗法",
-      "themeEn": "Pelvic floor rehabilitation and exercise therapy for osteoarthritis"
+      "heat": 4.79,
+      "themeZh": "盆底肌训练与骨关节炎物理治疗",
+      "themeEn": "Pelvic floor training and physical therapy for osteoarthritis"
     },
     {
       "id": "news-1798632027737-0",
@@ -283,25 +283,32 @@
           "titleZh": "神经肌肉电刺激改善晚期慢性病成人患者肌肉力量与身体功能的系统评价与Meta分析"
         }
       ],
-      "heat": 4.87,
-      "themeZh": "卒中后上下肢运动功能与步态康复",
-      "themeEn": "Upper and lower limb motor and gait rehabilitation after stroke"
+      "heat": 4.31,
+      "themeZh": "卒中后上肢与下肢运动功能康复",
+      "themeEn": "Upper and lower limb motor rehabilitation after stroke"
     },
     {
-      "id": "news-1797894546530-22",
-      "title": "Bilateral versus Unilateral Neuromobilization in Severe Unilateral Carpal Tunnel Syndrome: An Assessor-Blinded Randomized Controlled Trial",
-      "sourceUrl": "https://www.archives-pmr.org/article/S0003-9993(26)01059-2/fulltext?rss=yes",
-      "category": "manual-modality",
+      "id": "news-1798709784343-0",
+      "title": "Cognitive functional therapy was at least as effective as manual therapy combined with motor control exercises for disability and pain in people with chronic low back pain: a randomised trial.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259042/",
+      "category": "orthopedic",
       "publishedAt": "2026-12-30T00:00:00.000Z",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "sources": [
+        "Journal of physiotherapy",
         "Archives of Physical Medicine and Rehabilitation",
         "medRxiv",
         "Physical therapy"
       ],
-      "tag": null,
+      "tag": "spine",
       "kind": "theme",
       "members": [
+        {
+          "source": "PubMed",
+          "journal": "Journal of physiotherapy",
+          "title": "Cognitive functional therapy was at least as effective as manual therapy combined with motor control exercises for disability and pain in people with chronic low back pain: a randomised trial.",
+          "titleZh": "认知功能疗法与手法加运动控制治疗慢性腰痛的随机对照试验"
+        },
         {
           "source": "Archives of PM&R",
           "journal": "Archives of Physical Medicine and Rehabilitation",
@@ -320,9 +327,9 @@
           "titleZh": "\"警惕差距\"：AIM-Back集群随机务实试验中双重设计数据采集的描述与评估"
         }
       ],
-      "heat": 2.09,
-      "themeZh": "周围神经卡压与肌筋膜手法松解治疗",
-      "themeEn": "Neuromobilization and soft tissue manual therapy"
+      "heat": 2.46,
+      "themeZh": "慢性腰痛与周围神经卡压手法治疗",
+      "themeEn": "Manual therapy for chronic low back pain and neuropathy"
     },
     {
       "id": "news-1798072231845-26",
@@ -364,12 +371,35 @@
           "titleZh": "帕金森病患者远程增强现实康复衍生数字步态结局的信度与反应度"
         }
       ],
-      "heat": 1.97,
-      "themeZh": "老年神经退行性疾病的数字与机器人干预",
-      "themeEn": "Digital and robotic interventions in geriatric neurorehabilitation"
+      "heat": 1.74,
+      "themeZh": "老年神经退行性疾病的数字与远程康复",
+      "themeEn": "Digital and remote rehabilitation in geriatric neurology"
     }
   ],
   "items": [
+    {
+      "id": "news-1798709784343-0",
+      "title": "Cognitive functional therapy was at least as effective as manual therapy combined with motor control exercises for disability and pain in people with chronic low back pain: a randomised trial.",
+      "summary": "In a 12-week randomized trial of 148 participants with chronic low back pain, cognitive functional therapy produced disability and pain outcomes comparable to manual therapy combined with motor control exercises, with estimated mean differences in disability of -4.1 (95% CI -9.2 to 0.9) at 12 weeks, -2.9 (95% CI -8.0 to 2.2) at 24 weeks, and 1.6 (95% CI -3.2 to 6.3) at 48 weeks, alongside potential advantages in psychosocial outcomes.",
+      "category": "orthopedic",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259042/",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "firstSeen": "2026-12-31T09:36:24.343Z",
+      "curatedScore": 88,
+      "curatedReason": "认知功能疗法在慢性腰痛的长期疼痛与功能改善上不逊于传统手法加运动控制，且在部分心理社会指标上有优势。面对慢性腰痛患者，如果患者伴有明显的疼痛恐惧信念，可以放心将认知功能疗法作为传统手法与运动控制的等效替代甚至优先选择。",
+      "titleZh": "认知功能疗法与手法加运动控制治疗慢性腰痛的随机对照试验",
+      "summaryZh": "一项针对148名慢性腰痛患者的12周随机对照试验表明，认知功能疗法在改善功能障碍和疼痛方面与手法联合运动控制训练效果相当，在12周时功能障碍估计均数差为-4.1（95% CI -9.2至0.9），并在部分心理社会指标上显示出优势。",
+      "curatedReasonEn": "Cognitive functional therapy is at least as effective as manual therapy combined with motor control exercises for chronic low back pain, with potential advantages in psychosocial outcomes. When managing chronic low back pain with prominent fear-avoidance beliefs, you can consider cognitive functional therapy as an effective alternative to traditional manual-and-motor-control approaches.",
+      "limitation": "样本量为148人，且来自单中心及特定招募渠道，长期外推至多元文化背景人群需谨慎。",
+      "limitationEn": "Sample size is limited to 148 participants from specific recruitment sources in a single region, warranting caution when generalizing long-term outcomes to broader populations.",
+      "tags": [
+        "research",
+        "spine"
+      ],
+      "studyDesign": "RCT",
+      "journal": "Journal of physiotherapy"
+    },
     {
       "id": "news-1797643543599-3",
       "title": "Research structure and emerging frontiers of the ICF generic qualifier and ICF-based measurement tools: a bibliometric analysis (2002-2025).",
@@ -604,30 +634,6 @@
       "journal": "Disability and rehabilitation"
     },
     {
-      "id": "news-1797496734126-5",
-      "title": "Adaptations in muscle function during Anterior Crucial Ligament rehabilitation: A multi-site wearable ultrasound pilot study.",
-      "summary": "A single-case pilot study evaluated distributed wearable ultrasound during ACL rehabilitation, finding progressive restoration of vastus lateralis symmetry alongside increased SMFA scores (β = 8.8, p < 0.001).",
-      "category": "sports",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43198316/",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "firstSeen": "2026-12-17T08:38:54.126Z",
-      "curatedScore": 75,
-      "curatedReason": "单病例穿戴式超声初步探索了十字韧带康复中股外侧肌与股内侧肌的位移对称性。样本量极小且为初步阶段，不作为临床改变干预方案的依据。",
-      "titleZh": "前交叉韧带康复中肌肉功能的适应性：多位点穿戴式超声初步研究",
-      "summaryZh": "一项单病例初步研究评估了前交叉韧带康复期间的多位点穿戴式超声系统，发现股外侧肌对称性指数呈积极纵向趋势，并伴随SMFA评分增加（β = 8.8, p < 0.001）。",
-      "curatedReasonEn": "A single-case pilot study evaluates distributed wearable ultrasound for tracking vastus lateralis versus medialis displacement symmetry during ACL rehabilitation. The tiny sample size restricts immediate clinical translation; treat as exploratory technology.",
-      "limitation": "仅包含一名受试者与四个健康对照的单病例设计，外推性极有限。",
-      "limitationEn": "Single-case design with only one injured participant, limiting generalizability.",
-      "tags": [
-        "research",
-        "knee"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "Clinical biomechanics (Bristol, Avon)",
-      "tech": true
-    },
-    {
       "id": "news-1798579967211-7",
       "title": "Comparison of clinical outcomes, safety, and fNIRS-derived functional network changes between temporal interference stimulation and conventional tACS for cognitive recovery after stroke: a randomized controlled trial",
       "summary": "A randomized controlled trial of 34 patients with post-stroke cognitive impairment found that temporal interference stimulation targeting the hippocampus significantly improved task accuracy compared to conventional tACS, with no significant differences in global MoCA improvements.",
@@ -674,29 +680,6 @@
       ],
       "studyDesign": "RCT",
       "journal": "BMC Sports Science, Medicine and Rehabilitation"
-    },
-    {
-      "id": "news-1797470917963-4",
-      "title": "What Makes Physical Therapy Intensive? An Evidence-Informed Redefinition and Framework for Pediatric Physical Therapy Practice.",
-      "summary": "This perspective synthesizes evidence to propose a framework for intensive pediatric physical therapy based on active participation, tailored approaches, intentional intervention types, and appropriate dosing.",
-      "category": "pediatric",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43197882/",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "firstSeen": "2026-12-17T01:28:37.963Z",
-      "curatedScore": 81,
-      "curatedReason": "这篇视角论文为小儿高强度物理治疗提供了基于运动学习与神经可塑性的新框架。在制定高强度康复计划时，可参考其主动参与和个体化剂量分配的原则。",
-      "titleZh": "什么是高强度物理治疗？儿科物理治疗实践的循证重新定义与框架",
-      "summaryZh": "该视角论文综合现有证据，提出了一个基于主动参与、个性化方法、精准干预类型和合适剂量的儿科高强度物理治疗框架。",
-      "curatedReasonEn": "This perspective paper proposes an evidence-informed framework for intensive pediatric physical therapy grounded in motor learning and neuroplasticity. Use its principles of active participation and individualized dosing to structure high-intensity pediatric rehabilitation programs.",
-      "limitation": "属于理论与实践框架构想，尚需大规模前瞻性临床试验验证其长期功能结局。",
-      "limitationEn": "Representing a conceptual and practical framework, it requires large-scale prospective clinical trials to validate long-term functional outcomes.",
-      "tags": [
-        "research",
-        "pediatric"
-      ],
-      "studyDesign": "综述",
-      "journal": "Physical therapy"
     },
     {
       "id": "news-1798579967209-0",
