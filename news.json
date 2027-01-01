@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01T07:15:33.208Z",
+    "lastUpdated": "2027-01-01T16:49:11.421Z",
     "totalItems": 75,
     "categories": [
       "orthopedic",
@@ -20,7 +20,7 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43254972/",
       "category": "neurological",
       "publishedAt": "2026-12-31T00:00:00.000Z",
-      "sourceCount": 9,
+      "sourceCount": 11,
       "sources": [
         "Neurorehabilitation and neural repair",
         "Physiotherapy theory and practice",
@@ -30,7 +30,9 @@
         "Gait & posture",
         "Journal of NeuroEngineering and Rehabilitation",
         "British Journal of Sports Medicine",
-        "Topics in stroke rehabilitation"
+        "Topics in stroke rehabilitation",
+        "NeuroRehabilitation",
+        "medRxiv"
       ],
       "tag": "stroke",
       "kind": "theme",
@@ -103,35 +105,6 @@
         },
         {
           "source": "PubMed",
-          "journal": "Neurorehabilitation and neural repair",
-          "title": "Cognitive Rehabilitation and Exercise Modulate Insular Functional Connectivity in Progressive Multiple Sclerosis: Insights From the CogEx Trial.",
-          "titleZh": "认知康复与运动调节进展性多发性硬化患者岛叶功能连接：CogEx试验的启示"
-        }
-      ],
-      "heat": 5.73,
-      "themeZh": "卒中后肢体运动功能康复训练与干预",
-      "themeEn": "limb motor rehabilitation and training after stroke"
-    },
-    {
-      "id": "news-1798632027738-1",
-      "title": "A systematic review of pain screening instruments for survivors with aphasia after stroke.",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43254038/",
-      "category": "neurological",
-      "publishedAt": "2027-01-01T00:00:00.000Z",
-      "sourceCount": 6,
-      "sources": [
-        "Disability and rehabilitation",
-        "NeuroRehabilitation",
-        "Topics in stroke rehabilitation",
-        "American journal of physical medicine & rehabilitation",
-        "medRxiv",
-        "Archives of physical medicine and rehabilitation"
-      ],
-      "tag": "stroke",
-      "kind": "theme",
-      "members": [
-        {
-          "source": "PubMed",
           "journal": "Disability and rehabilitation",
           "title": "A systematic review of pain screening instruments for survivors with aphasia after stroke.",
           "titleZh": "卒中后失语症患者疼痛筛查工具的系统综述"
@@ -158,28 +131,11 @@
           "source": "medRxiv",
           "title": "Predictive Value of Diaphragmatic Dysfunction for Prognosis in Subacute Ischemic Stroke",
           "titleZh": "膈肌功能障碍对亚急性缺血性脑卒中预后的预测价值"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Archives of physical medicine and rehabilitation",
-          "title": "Perceived needs among patients, family members, and rehabilitation professionals in post-acute intensive rehabilitation.",
-          "titleZh": "急性期后强化康复中患者、家属与康复专业人员感知需求的差异研究"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Disability and rehabilitation",
-          "title": "Recovering from the \"thunderclap\": a grounded theory of psychosocial recovery following haemorrhagic stroke in younger adults living in the community.",
-          "titleZh": "打破“雷击”：爱尔兰社区年轻出血性卒中幸存者心理社会康复的扎根理论研究"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Development and Internal Validation of Prediction Models for Health-Related Quality of Life and Disability at 6 and 12 Months Following Major Trauma",
-          "titleZh": "重度创伤后6个月和12个月健康相关生活质量和残疾的预测模型开发与内部验证"
         }
       ],
-      "heat": 5.4,
-      "themeZh": "卒中后预后评估与临床特征关联分析",
-      "themeEn": "post stroke prognosis assessment and clinical correlates"
+      "heat": 6.1,
+      "themeZh": "卒中患者运动功能康复干预与剂量效应",
+      "themeEn": "Stroke Motor Rehabilitation Interventions and Dose Effects"
     },
     {
       "id": "news-1798787731911-4",
@@ -187,13 +143,15 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263753/",
       "category": "practice",
       "publishedAt": "2027-01-01T00:00:00.000Z",
-      "sourceCount": 5,
+      "sourceCount": 7,
       "sources": [
         "Journal of physiotherapy",
         "Physiotherapy",
         "Musculoskeletal science & practice",
         "The Journal of manual & manipulative therapy",
-        "Physical therapy"
+        "Physical therapy",
+        "medRxiv",
+        "Physical & occupational therapy in pediatrics"
       ],
       "tag": "education",
       "kind": "theme",
@@ -227,33 +185,127 @@
           "journal": "Physical therapy",
           "title": "Factors Associated With Preferred Involvement in Shared Decision Making for Patients With Musculoskeletal Pain Attending Physical Therapy.",
           "titleZh": "肌肉骨骼疼痛患者在物理治疗共同决策中偏好参与程度的相关因素分析"
+        },
+        {
+          "source": "medRxiv",
+          "title": "Validation of an accelerometry-based step counter in infants with and without Down syndrome",
+          "titleZh": "基于加速度计的步数计数器在伴或不伴唐氏综合征婴儿中的效度验证"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Physical & occupational therapy in pediatrics",
+          "title": "Experiences and Perceptions of Children with Functional Neurologic Disorder Regarding Physical Therapy Services Across the Continuum of Care.",
+          "titleZh": "儿童功能性神经障碍患者对全疗程物理治疗服务的体验与认知"
         }
       ],
-      "heat": 4.5,
-      "themeZh": "物理治疗临床实践与卫生专业认知",
-      "themeEn": "physiotherapy clinical practice and professional perception"
+      "heat": 5.49,
+      "themeZh": "物理治疗临床实践与临床推理认知",
+      "themeEn": "Physiotherapy Clinical Practice and Professional Reasoning"
     },
     {
-      "id": "news-1798787731910-1",
-      "title": "Early clinical recovery following corticosteroid injection combined with physical therapy for frozen shoulder: A prospective single-arm clinical longitudinal study.",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43262944/",
+      "id": "news-1798822149276-0",
+      "title": "Effectiveness of High-Intensity Neuromuscular Electrical Stimulation and Eccentric Exercise on Quadriceps Strength Following Anterior Cruciate Ligament Reconstruction: Results From the MiACLR Trial.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263951/",
       "category": "orthopedic",
       "publishedAt": "2027-01-01T00:00:00.000Z",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "sources": [
-        "Musculoskeletal science & practice",
-        "Archives of Physical Medicine and Rehabilitation",
-        "medRxiv",
-        "Physical therapy"
+        "The Journal of orthopaedic and sports physical therapy",
+        "The American journal of sports medicine",
+        "Clinical biomechanics (Bristol, Avon)",
+        "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine",
+        "BMC musculoskeletal disorders",
+        "BMC Sports Science, Medicine and Rehabilitation"
       ],
-      "tag": "shoulder",
+      "tag": "knee",
       "kind": "theme",
       "members": [
         {
           "source": "PubMed",
-          "journal": "Musculoskeletal science & practice",
-          "title": "Early clinical recovery following corticosteroid injection combined with physical therapy for frozen shoulder: A prospective single-arm clinical longitudinal study.",
-          "titleZh": "皮质类固醇注射联合物理治疗对肩凝症早期临床恢复的影响：前瞻性单臂纵向临床研究"
+          "journal": "The Journal of orthopaedic and sports physical therapy",
+          "title": "Effectiveness of High-Intensity Neuromuscular Electrical Stimulation and Eccentric Exercise on Quadriceps Strength Following Anterior Cruciate Ligament Reconstruction: Results From the MiACLR Trial.",
+          "titleZh": "MiACLR 试验：高强度神经肌肉电刺激联合离心训练对前交叉重建术后股四头肌力量恢复的效果评估"
+        },
+        {
+          "source": "PubMed",
+          "journal": "The American journal of sports medicine",
+          "title": "Blood Flow Restriction Therapy Does Not Improve Quadriceps Strength After Anterior Cruciate Ligament Reconstruction With a Quadriceps Tendon Autograft: A Randomized Controlled Trial.",
+          "titleZh": "血流限制训练未能改善股四头肌肌腱自体移植前交叉重建术后的股四头肌力量：一项随机对照试验"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Clinical biomechanics (Bristol, Avon)",
+          "title": "Load asymmetry persists despite physical activity and symmetry intervention after total knee arthroplasty: A secondary analysis.",
+          "titleZh": "全膝关节置换术后物理活动与对称性干预未能消除负重不对称：一项二次分析"
+        },
+        {
+          "source": "PubMed",
+          "journal": "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine",
+          "title": "Do hop tests, strength assessments, and limb symmetry indices reflect biomechanical recovery 12 months after ACL reconstruction? An exploratory study of patients discharged from NHS physiotherapy.",
+          "titleZh": "跳跃测试、力量评估与肢体对称指数能否反映前交叉韧带重建术后12个月的生物力学恢复？一项针对NHS物理治疗出院患者的探索性研究"
+        },
+        {
+          "source": "PubMed",
+          "journal": "The American journal of sports medicine",
+          "title": "Preoperative Menstrual Dysfunction Is Associated With Impaired Neuromuscular Outcomes in Adolescent Female Athletes 6 Months After Anterior Cruciate Ligament Reconstruction.",
+          "titleZh": "术前月经功能障碍与青少年女性前交叉韧带重建术后6个月神经肌肉力量受损相关"
+        },
+        {
+          "source": "PubMed",
+          "journal": "The American journal of sports medicine",
+          "title": "Return-to-Sport Outcomes After Hook of Hamate Excision in Baseball Players: A Systematic Review.",
+          "titleZh": "棒球运动员钩骨切除术后重返赛场结局：一项系统综述"
+        },
+        {
+          "source": "PubMed",
+          "journal": "BMC musculoskeletal disorders",
+          "title": "Return-to-play rate and time to return to play after anterior cruciate ligament reconstruction in professional football players: a systematic review and meta-analysis.",
+          "titleZh": "职业足球运动员前交叉韧带重建术后重返赛场率及时间的系统综述与Meta分析"
+        },
+        {
+          "source": "BMC Sports Sci Med Rehabil",
+          "journal": "BMC Sports Science, Medicine and Rehabilitation",
+          "title": "Effects of a 12-week T10 exercise program on upper extremity dynamic stability and functional performance in competitive air pistol athletes: a randomized controlled study",
+          "titleZh": "12周T10运动项目对竞技气手枪运动员上肢动态稳定性和功能表现的影响：一项随机对照研究"
+        },
+        {
+          "source": "BMC Sports Sci Med Rehabil",
+          "journal": "BMC Sports Science, Medicine and Rehabilitation",
+          "title": "The effect of an 8-week core exercise program on jumping and balance performance in recreational soccer players aged 14–16 years: a randomized controlled trial",
+          "titleZh": "8周核心运动方案对14-16岁业余足球运动员跳跃和平衡表现的影响：一项随机对照试验"
+        },
+        {
+          "source": "BMC Sports Sci Med Rehabil",
+          "journal": "BMC Sports Science, Medicine and Rehabilitation",
+          "title": "Acute effects of diaphragmatic breathing, suboccipital release, and static stretching on hamstring flexibility and functional performance in soccer players: a randomized crossover trial",
+          "titleZh": "膈肌呼吸、枕下肌释放和静态拉伸对足球运动员腘绳肌柔韧性及功能表现急性影响的随机交叉试验"
+        }
+      ],
+      "heat": 4.71,
+      "themeZh": "前交叉韧带重建术后康复与对称性评估",
+      "themeEn": "Post-ACL Reconstruction Rehabilitation and Symmetry Assessment"
+    },
+    {
+      "id": "news-1798709784343-0",
+      "title": "Cognitive functional therapy was at least as effective as manual therapy combined with motor control exercises for disability and pain in people with chronic low back pain: a randomised trial.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43259042/",
+      "category": "orthopedic",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "sourceCount": 4,
+      "sources": [
+        "Journal of physiotherapy",
+        "Archives of Physical Medicine and Rehabilitation",
+        "medRxiv",
+        "Musculoskeletal science & practice"
+      ],
+      "tag": "spine",
+      "kind": "theme",
+      "members": [
+        {
+          "source": "PubMed",
+          "journal": "Journal of physiotherapy",
+          "title": "Cognitive functional therapy was at least as effective as manual therapy combined with motor control exercises for disability and pain in people with chronic low back pain: a randomised trial.",
+          "titleZh": "认知功能疗法与手法加运动控制治疗慢性腰痛的随机对照试验"
         },
         {
           "source": "Archives of PM&R",
@@ -268,79 +320,195 @@
         },
         {
           "source": "PubMed",
-          "journal": "Physical therapy",
-          "title": "\"Mind the Gap\": Description and Evaluation of Dual-Design Data Collection in the AIM-Back Cluster-Randomized Pragmatic Trial.",
-          "titleZh": "\"警惕差距\"：AIM-Back集群随机务实试验中双重设计数据采集的描述与评估"
+          "journal": "Musculoskeletal science & practice",
+          "title": "Early clinical recovery following corticosteroid injection combined with physical therapy for frozen shoulder: A prospective single-arm clinical longitudinal study.",
+          "titleZh": "皮质类固醇注射联合物理治疗对肩凝症早期临床恢复的影响：前瞻性单臂纵向临床研究"
         }
       ],
-      "heat": 3.6,
-      "themeZh": "骨关节与周围神经卡压手法物理治疗",
-      "themeEn": "manual physical therapy for musculoskeletal disorders"
+      "heat": 3.14,
+      "themeZh": "筋膜松解与手法治疗对脊柱关节痛的疗效",
+      "themeEn": "Manual Therapy and Soft Tissue Mobilization for Spinal Pain"
     },
     {
-      "id": "news-1798132866125-4",
-      "title": "World Health Organization recommended physical activity: Association with fatigue, depressive symptoms, and sleep disturbances more than 1 year after stroke.",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43237260/",
+      "id": "news-1798787731910-2",
+      "title": "Perceived needs among patients, family members, and rehabilitation professionals in post-acute intensive rehabilitation.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263367/",
       "category": "neurological",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "sourceCount": 5,
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "sourceCount": 4,
       "sources": [
-        "PM & R : the journal of injury, function, and rehabilitation",
-        "Musculoskeletal science & practice",
-        "Journal of geriatric physical therapy (2001)",
-        "Archives of Physical Medicine and Rehabilitation",
-        "medRxiv"
+        "Archives of physical medicine and rehabilitation",
+        "Disability and rehabilitation",
+        "medRxiv",
+        "Archives of Physical Medicine and Rehabilitation"
       ],
       "tag": "stroke",
       "kind": "theme",
       "members": [
         {
           "source": "PubMed",
-          "journal": "PM & R : the journal of injury, function, and rehabilitation",
-          "title": "World Health Organization recommended physical activity: Association with fatigue, depressive symptoms, and sleep disturbances more than 1 year after stroke.",
-          "titleZh": "世界卫生组织推荐的身体活动：卒中后 1 年以上疲劳、抑郁症状及睡眠障碍的相关性研究"
+          "journal": "Archives of physical medicine and rehabilitation",
+          "title": "Perceived needs among patients, family members, and rehabilitation professionals in post-acute intensive rehabilitation.",
+          "titleZh": "急性期后强化康复中患者、家属与康复专业人员感知需求的差异研究"
         },
         {
           "source": "PubMed",
-          "journal": "Musculoskeletal science & practice",
-          "title": "Influence of baseline insomnia symptoms on pain after exercise therapy and patient education for knee or hip osteoarthritis: A cohort study of 6,138 patients from the GLA:D® registry.",
-          "titleZh": "基线失眠症状对膝髋关节骨关节炎运动疗法后疼痛的影响：基于GLA:D®注册库的6138例患者队列研究"
+          "journal": "Disability and rehabilitation",
+          "title": "Recovering from the \"thunderclap\": a grounded theory of psychosocial recovery following haemorrhagic stroke in younger adults living in the community.",
+          "titleZh": "打破“雷击”：爱尔兰社区年轻出血性卒中幸存者心理社会康复的扎根理论研究"
+        },
+        {
+          "source": "medRxiv",
+          "title": "Development and Internal Validation of Prediction Models for Health-Related Quality of Life and Disability at 6 and 12 Months Following Major Trauma",
+          "titleZh": "重度创伤后6个月和12个月健康相关生活质量和残疾的预测模型开发与内部验证"
         },
         {
           "source": "PubMed",
-          "journal": "Journal of geriatric physical therapy (2001)",
-          "title": "Physical Activity and Exercise Are Not Associated With Reported Falls in Community-Dwelling Older Adults Using Clinically Accessible Tools: A Machine Learning Approach.",
-          "titleZh": "社区老年人的身体活动与运动量与自报跌倒史无关联：一项机器学习方法研究"
+          "journal": "Disability and rehabilitation",
+          "title": "The lived experience of individuals with chronic multimorbid dizziness with a potential cervical contribution: an interpretative phenomenological analysis.",
+          "titleZh": "伴颈椎成分的慢性多病因眩晕患者之真实体验：一项解释性现象学分析"
+        },
+        {
+          "source": "medRxiv",
+          "title": "The Clinical Needs of People with Myalgic Encephalomyelitis/ Chronic Fatigue Syndrome; Results of a Mixed Methods Survey",
+          "titleZh": "肌痛性脑脊髓炎/慢性疲劳综合征患者的临床需求：一项混合方法调查结果"
+        },
+        {
+          "source": "medRxiv",
+          "title": "Perceived and Performance Fatigability, and Their Associations With Metacognitive Beliefs, in Older Veterans with Post-COVID-19 Fatigue",
+          "titleZh": "老年长新冠疲劳退伍军人的感知与表现性疲劳及其与元认知信念的关系"
         },
         {
           "source": "Archives of PM&R",
           "journal": "Archives of Physical Medicine and Rehabilitation",
-          "title": "Aerobic Activity Below Guideline Levels and Symptom-Related Activity Limitation in US Adults With Arthritis: Two Population-Based Surveys",
-          "titleZh": "美国关节炎成年人低于指南水平的有氧活动与症状相关活动受限"
-        },
-        {
-          "source": "PubMed",
-          "journal": "Musculoskeletal science & practice",
-          "title": "Baseline psychosocial factors do not predict recovery following an education and exercise program for people with persistent low back pain: A prognostic modelling analysis of the prospective UPLIFT cohort.",
-          "titleZh": "基线心理社会因素无法预测慢性腰痛患者教育与运动干预的恢复情况：UPLIFT 前瞻性队列预后建模分析"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Association between sleep quality, recovery strategies, training load and low back pain in powerlifters: A cross-sectional study",
-          "titleZh": "力量举运动员睡眠质量、恢复策略、训练负荷与下背痛的关系：一项横断面研究"
-        },
-        {
-          "source": "medRxiv",
-          "title": "Patients perspectives on using the Bedside Exercises for hospital FITness (BE-FIT) - Hospital Recovery App to support surgical recovery: A qualitative descriptive study",
-          "titleZh": "术后患者对“医院体能床边运动”移动应用的体验：一项质性描述研究"
+          "title": "Severity Percentiles for the Modified Barium Swallow Impairment Profile (MBSImP) From Over 87,000 Patients Evaluated by Videofluoroscopy",
+          "titleZh": "基于超过 87,000 例患者改良钡餐吞咽障碍评定量表（MBSImP）的严重程度百分位数"
         }
       ],
-      "heat": 2.25,
-      "themeZh": "身体活动与慢性疼痛及睡眠障碍的关联",
-      "themeEn": "physical activity association with chronic pain and sleep"
+      "heat": 3.14,
+      "themeZh": "重症与慢性康复中的患者体验及需求评估",
+      "themeEn": "Patient Experience and Needs in Long-Term Rehabilitation"
     }
   ],
   "items": [
+    {
+      "id": "news-1798822149276-0",
+      "title": "Effectiveness of High-Intensity Neuromuscular Electrical Stimulation and Eccentric Exercise on Quadriceps Strength Following Anterior Cruciate Ligament Reconstruction: Results From the MiACLR Trial.",
+      "summary": "A randomized controlled trial of 113 patients undergoing ACLR found that high-intensity NMES combined with eccentric exercise showed no significant differences in peak isokinetic quadriceps strength symmetry compared to low-intensity delivery at 4 or 9 months postoperatively.",
+      "category": "orthopedic",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263951/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "firstSeen": "2027-01-01T16:49:09.276Z",
+      "curatedScore": 90,
+      "curatedReason": "高强度神经肌肉电刺激联合离心训练未能带来额外的股四头肌力量恢复优势。术后康复方案不必盲目追求高强度电刺激，常规强度足以达到同等效果。",
+      "titleZh": "MiACLR 试验：高强度神经肌肉电刺激联合离心训练对前交叉重建术后股四头肌力量恢复的效果评估",
+      "summaryZh": "一项针对113例前交叉韧带重建术后患者的随机对照试验发现，高强度神经肌肉电刺激联合离心训练在术后4个月或9个月时，在股四头肌等速肌力对称性方面并未显示出优于低强度方案的额外优势。",
+      "curatedReasonEn": "High-intensity NMES combined with eccentric exercise provided no additional benefit over low-intensity protocols for quadriceps strength recovery after ACLR. Standard rehabilitation without aggressive high-intensity electrical stimulation remains sufficient.",
+      "limitation": "样本量为113例患者，且随访集中在4个月和9个月。",
+      "limitationEn": "The trial included 113 patients with follow-up restricted to 4 and 9 months postsurgery.",
+      "tags": [
+        "research",
+        "knee",
+        "orthopedic"
+      ],
+      "studyDesign": "RCT",
+      "journal": "The Journal of orthopaedic and sports physical therapy"
+    },
+    {
+      "id": "news-1798822149278-2",
+      "title": "Blood Flow Restriction Therapy Does Not Improve Quadriceps Strength After Anterior Cruciate Ligament Reconstruction With a Quadriceps Tendon Autograft: A Randomized Controlled Trial.",
+      "summary": "A randomized controlled trial of 60 patients undergoing ACLR with a quadriceps tendon autograft found no significant group-by-time interactions for quadriceps strength, muscle volume, or patient-reported outcomes when BFR was added to progressive strengthening.",
+      "category": "sports",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263928/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "firstSeen": "2027-01-01T16:49:09.278Z",
+      "curatedScore": 90,
+      "curatedReason": "在这项针对股四头肌肌腱自体移植的 RCT 中，附加 BFR 并没有带来额外收益。别盲目把 BFR 神话成万能增肌工具，常规渐进抗阻训练依然是核心。",
+      "titleZh": "血流限制训练未能改善股四头肌肌腱自体移植前交叉重建术后的股四头肌力量：一项随机对照试验",
+      "summaryZh": "一项纳入60例采用股四头肌肌腱自体移植的前交叉重建患者的随机对照试验发现，在渐进性强化训练中加入血流限制训练，并未对股四头肌力量、肌肉体积或患者报告结局产生显著的改善作用。",
+      "curatedReasonEn": "Adding BFR provided no extra benefit in this RCT focusing on quadriceps tendon autografts. Do not mythicize BFR as a universal hypertrophy tool, as conventional progressive resistance training remains the core.",
+      "limitation": "单中心研究，且在16周时因疼痛等原因有部分病例脱落，最终分析样本量为45例。",
+      "limitationEn": "Single-center trial with attrition leading to a final primary analysis cohort of 45 patients.",
+      "tags": [
+        "research",
+        "sports"
+      ],
+      "studyDesign": "RCT",
+      "journal": "The American journal of sports medicine"
+    },
+    {
+      "id": "news-1798822149278-1",
+      "title": "Preoperative Menstrual Dysfunction Is Associated With Impaired Neuromuscular Outcomes in Adolescent Female Athletes 6 Months After Anterior Cruciate Ligament Reconstruction.",
+      "summary": "A case-control study of adolescent female athletes demonstrated that preoperative oligo/amenorrhea was associated with significantly weaker bilateral quadriceps (mean difference, -0.69 N·m/kg) and hamstring strength 6 months post-ACLR.",
+      "category": "orthopedic",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263931/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "firstSeen": "2027-01-01T16:49:09.278Z",
+      "curatedScore": 85,
+      "curatedReason": "术前月经稀少或闭经提示青少年女性在 ACLR 后可能面临肌力恢复劣势。面对年轻女性患者，评估时必须将能量缺乏（REDs）作为潜在风险筛查，不能只盯着膝关节局部。",
+      "titleZh": "术前月经功能障碍与青少年女性前交叉韧带重建术后6个月神经肌肉力量受损相关",
+      "summaryZh": "一项针对青少年女性运动员的病例对照研究表明，术前闭经或月经稀少与前交叉韧带重建术后6个月双侧股四头肌（均值差-0.69 N·m/kg）及腘绳肌力量显著减弱相关。",
+      "curatedReasonEn": "Preoperative oligo/amenorrhea points to a potential disadvantage in muscle recovery following ACLR in adolescent females. Screen young female patients for energy deficiency (REDs) during initial evaluation rather than focusing solely on the knee joint.",
+      "limitation": "病例对照设计限制了对能量相对缺乏与神经肌肉缺陷之间因果关系的推断。",
+      "limitationEn": "Case-control design limits causal inference regarding relative energy deficiency and neuromuscular deficits.",
+      "tags": [
+        "research",
+        "knee",
+        "orthopedic"
+      ],
+      "studyDesign": "观察研究",
+      "journal": "The American journal of sports medicine"
+    },
+    {
+      "id": "news-1798822149278-3",
+      "title": "Return-to-Sport Outcomes After Hook of Hamate Excision in Baseball Players: A Systematic Review.",
+      "summary": "A systematic review of 7 studies involving 534 baseball players demonstrated an 84% to 100% return-to-sport rate following hook of hamate excision, with a mean time to return ranging from 5 to 9 weeks and minimal complications.",
+      "category": "sports",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263913/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "firstSeen": "2027-01-01T16:49:09.278Z",
+      "curatedScore": 82,
+      "curatedReason": "棒球运动员钩骨切除术后基本都能在 5 到 9 周内以极低的并发症率重返赛场。面对手部钩骨钩骨折，大胆直接建议手术切除，不必因保守治疗耽误赛季。",
+      "titleZh": "棒球运动员钩骨切除术后重返赛场结局：一项系统综述",
+      "summaryZh": "一项纳入7项研究共534名棒球运动员的系统综述表明，钩骨切除术后重返赛场率在84%至100%之间，平均恢复时间为5至9周，且并发症极少。",
+      "curatedReasonEn": "Baseball players consistently return to sport within 5 to 9 weeks with minimal complications following hook of hamate excision. Confidently recommend surgical excision for hook of hamate fractures without letting conservative treatment stall the season.",
+      "limitation": "纳入的研究多为回顾性和观察性设计，证据等级偏低。",
+      "limitationEn": "Systematic review limited by the retrospective and observational nature of the included studies.",
+      "tags": [
+        "research",
+        "hand-wrist",
+        "sports"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "The American journal of sports medicine"
+    },
+    {
+      "id": "news-1797868117141-2",
+      "title": "Return-to-play rate and time to return to play after anterior cruciate ligament reconstruction in professional football players: a systematic review and meta-analysis.",
+      "summary": "A meta-analysis of 20 studies involving 1,992 professional football players reported a pooled return-to-sport rate of 92% following ACL reconstruction, with a mean recovery time of 261 days.",
+      "category": "sports",
+      "source": "PubMed",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43218439/",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeen": "2026-12-21T15:48:37.141Z",
+      "curatedScore": 82,
+      "curatedReason": "职业球员 ACLR 后的重返赛场率高达 92%，但长达 261 天的平均恢复期击碎了激进复出的幻想。跟运动员沟通时，直接用 9 个月左右的客观时间周期去对齐心理预期。",
+      "titleZh": "职业足球运动员前交叉韧带重建术后重返赛场率及时间的系统综述与Meta分析",
+      "summaryZh": "一项纳入20项研究共1992名职业足球运动员的Meta分析显示，前交叉韧带重建术后的合并重返赛场率为92%，平均恢复时间为261天。",
+      "curatedReasonEn": "Professional footballers achieve a 92% return-to-sport rate post-ACLR, yet the 261-day mean recovery shatters illusions of aggressive comebacks. Align patient expectations using this realistic nine-month benchmark during your clinical communications.",
+      "limitation": "纳入研究之间存在较高的异质性（I² = 82% 至 99%）。",
+      "limitationEn": "High heterogeneity across the included studies (I² = 82% to 99%).",
+      "tags": [
+        "research",
+        "sports"
+      ],
+      "studyDesign": "系统综述",
+      "journal": "BMC musculoskeletal disorders"
+    },
     {
       "id": "news-1798787731908-0",
       "title": "Effectiveness of percutaneous electrical stimulation of peripheral nerves for musculoskeletal pain: A systematic review and meta-analysis.",
@@ -718,30 +886,6 @@
       "studyDesign": "RCT",
       "journal": "Neurorehabilitation and neural repair",
       "tech": true
-    },
-    {
-      "id": "news-1797611134377-0",
-      "title": "Characteristics and health service use of adolescents with low back pain: Retrospective analysis of a national dataset.",
-      "summary": "Analysis of 144,404 adolescents with low back pain shows common initial treatments include NSAIDs, chiropractic care, and lumbar radiographs, with physical therapy used by 13% over 1 year; opioid prescriptions, though initially low, increased longitudinally.",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43207368/",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "firstSeen": "2026-12-18T16:25:34.377Z",
-      "curatedScore": 75,
-      "curatedReason": "面对青少年低腰痛患者，别把物理治疗（仅13%使用率）和阿片类药物长期处方当成常规；赶紧把患者引导至物理治疗和规范的保守治疗路径上来。",
-      "titleZh": "青少年低腰痛的特征与医疗服务利用：一项全国性数据集的回顾性分析",
-      "summaryZh": "对144,404名青少年低腰痛患者的分析显示，初步治疗常包括NSAIDs、脊柱手法治疗和腰椎X光检查；一年内物理治疗使用率为13%；阿片类处方虽然初始量低，但纵向随访中有所增加。",
-      "curatedReasonEn": "This retrospective analysis of a national dataset highlights current treatment patterns for adolescents with low back pain, noting a high reliance on conservative care but also an increase in opioid prescriptions over longitudinal follow-up. It underscores the need for optimized, guideline-concordant care pathways.",
-      "limitation": "回顾性设计限制了因果推断，且依赖于现有数据，可能无法捕捉所有相关因素。",
-      "limitationEn": "Retrospective design limits causal inference and relies on available data which may not capture all relevant factors.",
-      "tags": [
-        "research",
-        "orthopedic",
-        "spine"
-      ],
-      "studyDesign": "观察研究",
-      "journal": "PM & R : the journal of injury, function, and rehabilitation"
     },
     {
       "id": "news-1798659953581-2",
@@ -1985,92 +2129,6 @@
         "workforce"
       ],
       "journal": "Physical therapy"
-    },
-    {
-      "id": "news-1797894546530-24",
-      "title": "Breaking News: Senate Passes Pay Offset for Providers, Medicare Advantage Reforms",
-      "summary": "The U.S. Senate passed legislation featuring provider pay offsets and Medicare Advantage reforms, signaling potential shifts in healthcare reimbursement and regulatory oversight.",
-      "category": "practice",
-      "source": "WebPT",
-      "sourceUrl": "https://www.webpt.com/blog/senate-passes-pay-offset-for-providers-medicare-advantage-reforms",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "firstSeen": "2026-12-21T23:09:06.530Z",
-      "curatedScore": 75,
-      "curatedReason": "美国参议院通过的医疗服务提供者薪酬调整与联邦医疗保险优势计划改革，将直接影响物理治疗诊所的报销与运营现金流。执业者需密切跟进后续具体费率细则落地并调整合规与收费策略。",
-      "titleZh": "美国参议院通过医疗服务提供者薪酬抵消与Medicare Advantage改革法案",
-      "summaryZh": "美国参议院通过了包含医疗服务提供者薪酬抵消及Medicare Advantage改革的新法案，预示着相关医疗报销与监管政策将迎来调整。",
-      "curatedReasonEn": "The U.S. Senate's passage of provider pay offsets and Medicare Advantage reforms directly impacts physical therapy clinic reimbursement and billing workflows. Monitor upcoming federal fee schedule adjustments to adapt your practice's compliance and revenue strategies.",
-      "tags": [
-        "policy",
-        "reimbursement",
-        "regulation"
-      ]
-    },
-    {
-      "id": "news-1797888740969-0",
-      "title": "\"Mind the Gap\": Description and Evaluation of Dual-Design Data Collection in the AIM-Back Cluster-Randomized Pragmatic Trial.",
-      "summary": "A dual-design data collection method combining electronic health records and patient surveys (n = 1817 and n = 996 respectively) demonstrated that integrating patient-reported surveys reduced 3-month loss to follow-up from 50.6% to 15.8% and improved data completeness in a pragmatic physical therapy back pain trial.",
-      "category": "orthopedic",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43220491/",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "firstSeen": "2026-12-21T21:32:20.969Z",
-      "curatedScore": 82,
-      "curatedReason": "别再放任腰痛临床试验的随访流失率不管了。把患者自填调查直接内嵌进电子病历系统，能把 3 个月失访率降到 15.8%，这是保障真实世界数据不崩盘的硬道理。",
-      "titleZh": "\"警惕差距\"：AIM-Back集群随机务实试验中双重设计数据采集的描述与评估",
-      "summaryZh": "这项针对下腰痛物理治疗的务实试验对比了电子病历与患者调查的双重数据采集方法（n=1817与n=996）。结果表明，结合调查数据可将3个月随访流失率从50.6%降至15.8%，显著增强了真实世界干预研究的证据稳健性。",
-      "curatedReasonEn": "Stop letting follow-up attrition in back pain trials go unaddressed. Embedding patient surveys directly into electronic health records slashes 3-month loss to follow-up down to 15.8%, making it a non-negotiable standard for safeguarding real-world data integrity.",
-      "limitation": "试验随访流失率较高且依从性存在差异，提示务实性研究在真实世界数据完整性上仍面临挑战。",
-      "limitationEn": "High attrition rates in the electronic health record cohort highlight the ongoing challenge of missing data in pragmatic clinical trial designs.",
-      "tags": [
-        "research",
-        "spine"
-      ],
-      "studyDesign": "RCT",
-      "journal": "Physical therapy"
-    },
-    {
-      "id": "news-1797888740970-4",
-      "title": "A Competency-Based Opportunity: Preparing Entry-Level Physical Therapists for an Aging Nation.",
-      "summary": "This manuscript examines the alignment between Competency-Based Education frameworks and revised entry-level geriatric physical therapy competencies, advocating for a shift toward observable performance standards in managing aging populations.",
-      "category": "geriatric",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43221248/",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "firstSeen": "2026-12-21T21:32:20.970Z",
-      "curatedScore": 76,
-      "curatedReason": "能力本位教育（CBE）的推行为老年物理治疗教育设定了新的实体标准。应将老年核心胜任力深度嵌入日常大纲，以应对人口老龄化带来的临床挑战。",
-      "titleZh": "基于能力的机遇：为老龄化国家培养入门级物理治疗师",
-      "summaryZh": "本文探讨了能力本位教育（CBE）框架与老年物理治疗入门核心胜任力的协同作用，倡导将教育重点从知识累积转向可观察的临床表现，以确保毕业生具备妥善照护老年群体的胜任力。",
-      "curatedReasonEn": "The integration of Competency-Based Education and revised geriatric competencies establishes a new benchmark for entry-level physical therapist training. Curricula should transition from knowledge accumulation to observable performance to meet the complex demands of an aging population.",
-      "tags": [
-        "policy",
-        "education"
-      ],
-      "journal": "Journal of geriatric physical therapy (2001)"
-    },
-    {
-      "id": "news-1797888740970-3",
-      "title": "Beyond conventional mobility outcomes: what do non-linear measures reveal about gait and balance in multiple sclerosis? A scoping review.",
-      "summary": "A scoping review of 45 reports mapped Lyapunov- and entropy-based non-linear measures of gait and postural control in multiple sclerosis, finding that while they distinguish patients from healthy controls, limited measurement-property evidence and methodological heterogeneity preclude routine clinical adoption.",
-      "category": "neurological",
-      "source": "PubMed",
-      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43219916/",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "firstSeen": "2026-12-21T21:32:20.970Z",
-      "curatedScore": 75,
-      "curatedReason": "非线性步态与姿势控制指标在区分多发性硬化患者与健康人方面表现出潜力，但缺乏纵向信度与外部验证。现阶段不宜将其直接作为临床常规评估依据。",
-      "titleZh": "超越常规流动性结果：非线性指标揭示了多发性硬化症患者的步态和平衡有什么特点？范围综述",
-      "summaryZh": "这篇范围综述纳入45项研究，评估了多发性硬化患者的步态与姿势控制非线性指标。结果表明，Lyapunov和熵等指标虽能反映动力学特征并区分患者，但由于方法学异质性高且缺乏信效度证据，暂无法常规用于临床监测。",
-      "curatedReasonEn": "Non-linear gait and postural control measures show potential in distinguishing individuals with multiple sclerosis from healthy controls, but lack longitudinal reliability and external validation. Avoid adopting these metrics for routine clinical monitoring until standardized measurement properties are established.",
-      "limitation": "纳入研究多为小样本、实验室环境下的横断面设计，且多发性硬化患者多为轻中度残疾。",
-      "limitationEn": "Included studies were predominantly small, laboratory-based cross-sectional cohorts involving patients with mild-to-moderate disability.",
-      "tags": [
-        "research",
-        "ms"
-      ],
-      "studyDesign": "综述",
-      "journal": "Disability and rehabilitation"
     }
   ]
 }
