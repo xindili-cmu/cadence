@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "lead": {
+    "categoryId": "orthopedic",
+    "claim": "High-intensity NMES and eccentric exercise don't boost ACLR strength.",
+    "context": "This randomized trial of 113 patients evaluated whether high-intensity neuromuscular electrical stimulation combined with eccentric exercise improved quadriceps strength symmetry at 4 and 9 months postsurgery.",
+    "journal": "JOSPT",
+    "motif": "legstim",
+    "signal": 90,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263951/"
+  },
+  "supporting": [
+    {
+      "categoryId": "sports",
+      "claim": "Adding BFR to progressive strengthening does not improve strength after ACLR.",
+      "context": "This trial examined whether blood flow restriction therapy enhanced quadriceps strength, muscle volume, or patient outcomes in 60 patients who had ACL reconstruction with a quadriceps tendon autograft.",
+      "journal": "AJSM",
+      "motif": "strength",
+      "signal": 90,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263928/"
+    },
+    {
+      "categoryId": "orthopedic",
+      "claim": "Percutaneous electrical nerve stimulation reduces musculoskeletal pain.",
+      "context": "This systematic review and meta-analysis of 9 trials with 474 participants assessed the impact of percutaneous electrical nerve stimulation on musculoskeletal pain intensity and muscle strength.",
+      "journal": "Musculoskeletal science & practice",
+      "motif": "estim",
+      "signal": 88,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262945/"
+    },
+    {
+      "categoryId": "orthopedic",
+      "claim": "Preoperative menstrual dysfunction impairs strength after ACLR.",
+      "context": "This case-control study of adolescent female athletes investigated whether preoperative oligo/amenorrhea was associated with weaker quadriceps and hamstring strength 6 months after ACLR.",
+      "journal": "AJSM",
+      "motif": "knee",
+      "signal": 85,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263931/"
+    },
+    {
+      "categoryId": "orthopedic",
+      "claim": "Multimodal care rapidly improves frozen shoulder.",
+      "context": "This prospective single-arm study of 54 patients examined recovery following a multimodal intervention combining corticosteroid injection, manual therapy, and exercise.",
+      "journal": "Musculoskeletal science & practice",
+      "motif": "shoulder",
+      "signal": 82,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262944/"
+    }
+  ]
+}

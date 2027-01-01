@@ -1,0 +1,101 @@
+{
+  "status": "draft",
+  "draftedAt": "2027-01-01T21:31:56.311Z",
+  "provider": "gemini",
+  "attempts": 2,
+  "note": "Claims/context are LLM drafts. Review against the source titles below; edit poster.day.json if needed, re-render with `node scripts/linkedin-poster.js <date>` (rewrites the PNGs, the PDF and the .pdf.png together), commit linkedin/<date>/ and PUSH — the morning task attaches what is on origin — then set status to \"approved\".",
+  "sources": [
+    {
+      "slide": 1,
+      "title": "Effectiveness of High-Intensity Neuromuscular Electrical Stimulation and Eccentric Exercise on Quadriceps Strength Following Anterior Cruciate Ligament Reconstruction: Results From the MiACLR Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263951/",
+      "motif": "legstim",
+      "motifNamedIn": "claim",
+      "motifDrafted": "legstim",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "legtest",
+          "named": "context",
+          "rejected": "off-headline"
+        },
+        {
+          "attempt": 2,
+          "motif": "legstim",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "title": "Blood Flow Restriction Therapy Does Not Improve Quadriceps Strength After Anterior Cruciate Ligament Reconstruction With a Quadriceps Tendon Autograft: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263928/",
+      "motif": "strength",
+      "motifNamedIn": "claim",
+      "motifDrafted": "strength",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "strength",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "title": "Effectiveness of percutaneous electrical stimulation of peripheral nerves for musculoskeletal pain: A systematic review and meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262945/",
+      "motif": "estim",
+      "motifNamedIn": "title",
+      "motifDrafted": "estim",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "estim",
+          "named": "title"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "title": "Preoperative Menstrual Dysfunction Is Associated With Impaired Neuromuscular Outcomes in Adolescent Female Athletes 6 Months After Anterior Cruciate Ligament Reconstruction.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263931/",
+      "motif": "knee",
+      "motifNamedIn": "claim",
+      "motifDrafted": "knee",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "teen",
+          "named": "context",
+          "rejected": "population-clash"
+        },
+        {
+          "attempt": 2,
+          "motif": "knee",
+          "named": "claim"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "title": "Early clinical recovery following corticosteroid injection combined with physical therapy for frozen shoulder: A prospective single-arm clinical longitudinal study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262944/",
+      "motif": "shoulder",
+      "motifNamedIn": "claim",
+      "motifDrafted": "shoulder",
+      "motifTries": [
+        {
+          "attempt": 1,
+          "motif": "shoulder",
+          "named": "claim"
+        },
+        {
+          "attempt": 2,
+          "motif": "shoulder",
+          "named": "claim"
+        }
+      ]
+    }
+  ]
+}
